@@ -133,6 +133,11 @@ app.include_router(super_admin.router)      # /api/super/*  SuperAdmin only
 app.include_router(takedown.router)         # /api/super/sources/*/purge|reinstate (Slice 2.5)
 
 
+@app.get("/", tags=["meta"])
+def root():
+    return {"status": "ok", "service": "PaperDesk API", "version": "0.6.0-slice6"}
+
+
 @app.get("/api/config", tags=["meta"])
 def public_config() -> dict:
     """What the sign-in page may show before anyone is signed in.
