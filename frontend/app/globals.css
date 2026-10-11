@@ -52,3 +52,36 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .sticky-action { animation: none; }
 }
+
+/* ---------------------------------------------------------------------------
+   Premium Selection Cards & Interactive Generator Styles
+--------------------------------------------------------------------------- */
+.premium-card {
+  @apply relative overflow-hidden rounded-xl border border-gray-200/80 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md cursor-pointer;
+}
+
+.premium-card-active {
+  @apply border-brand-600 bg-brand-50/40 shadow-sm ring-2 ring-brand-600/30;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark-glass-panel {
+  background: rgba(17, 24, 39, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.92; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s infinite ease-in-out;
+}
+

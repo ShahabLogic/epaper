@@ -312,6 +312,20 @@ export const api = {
     cognitive_mode?: 'strict' | 'inclusive';
   }) => request<Paper>('/api/papers/generate', { method: 'POST', body: JSON.stringify(payload) }),
 
+  customPaper: (payload: {
+    board: string;
+    class_level: number;
+    subject: string;
+    title_en?: string;
+    school_name: string;
+    session_label: string;
+    watermark_text?: string;
+    show_answer_key: boolean;
+    duration_minutes?: number;
+    questions: { question_id: number; marks?: number }[];
+  }) => request<Paper>('/api/papers/custom', { method: 'POST', body: JSON.stringify(payload) }),
+
+
   papers: () => request<Paper[]>('/api/papers'),
 
   paper: (id: number) => request<Paper>(`/api/papers/${id}`),

@@ -21,12 +21,13 @@ from app.export.docx import render_paper_docx
 from app.export.obligations import item_removed
 from app.export.qti import render_paper_qti
 from app.generator import GeneratorError, VariantError, generate_paper, generate_variants
-from app.models import VARIANT_LETTERS, BoardPattern, Paper, PaperSection
+from app.models import VARIANT_LETTERS, BoardPattern, Paper, PaperSection, PaperQuestion
 from app.pdf.renderer import render_paper_pdf
 from app import revisions
 from app.models import User
-from app.repository import PaperRepository, PatternRepository
+from app.repository import PaperRepository, PatternRepository, QuestionRepository
 from app.schemas import (
+    CreateCustomPaperRequest,
     GeneratePaperRequest,
     PaperEdit,
     PaperOut,
@@ -88,6 +89,135 @@ def generate(
     revisions.record(db, paper, "create", note=f"Generated from {pattern.code}", actor=actor)
     db.commit()
     return _to_out(_load_paper(scope, db, paper.id))
+
+
+@router.post("/papers/custom", response_model=PaperOut, status_code=status.HTTP_201_CREATED)
+def create_custom_paper(
+    payload: CreateCustomPaperRequest,
+    scope: TenantScope = Depends(require_teacher),
+    db: Session = Depends(get_db),
+):
+    """Create a customized examination paper from teacher-selected questions."""
+    import secrets
+    import random
+    from app.invitations import audit
+
+    if not payload.questions:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "At least one question is required.")
+
+    # 1. Fetch each question scoped
+    questions_ordered = []
+    for item in payload.questions:
+        q = QuestionRepository.get_scoped(scope, db, item.question_id)
+        effective_marks = (
+            item.marks
+            if item.marks and item.marks > 0
+            else (q.marks or (1 if q.item_type == "mcq" else (2 if q.item_type == "short" else 5)))
+        )
+        questions_ordered.append((q, effective_marks))
+
+    # 2. Find pattern for foreign key requirement
+    pattern = db.execute(
+        select(BoardPattern).where(
+            BoardPattern.class_level == payload.class_level,
+            BoardPattern.subject == payload.subject,
+        )
+    ).scalars().first()
+    if not pattern:
+        pattern = db.execute(select(BoardPattern).order_by(BoardPattern.id)).scalars().first()
+    if not pattern:
+        raise HTTPException(status.HTTP_500_INTERNAL_SERVER_ERROR, "No board pattern available.")
+
+    # 3. Partition into sections:
+    # A -> MCQs, B -> Short, C -> Long
+    grouped: dict[str, list[tuple]] = {"mcq": [], "short": [], "long": []}
+    for q, m in questions_ordered:
+        t = q.item_type if q.item_type in grouped else "short"
+        grouped[t].append((q, m))
+
+    sections_to_add = []
+    sec_meta = [
+        ("mcq", "A", "Section A: Multiple Choice Questions", "Choose the correct option for each question.", 1),
+        ("short", "B", "Section B: Short Answer Questions", "Write short answers to the following questions.", 2),
+        ("long", "C", "Section C: Long / Detailed Questions", "Answer the following detailed questions.", 5),
+    ]
+
+    total_marks = 0
+    sort_idx = 0
+    for itype, code, sec_title, instr, default_m in sec_meta:
+        sec_items = grouped[itype]
+        if not sec_items:
+            continue
+        sec_marks = sum(m for _, m in sec_items)
+        total_marks += sec_marks
+        psec = PaperSection(
+            code=code,
+            title_en=sec_title,
+            instruction_en=instr,
+            items_to_attempt=len(sec_items),
+            marks_per_item=sec_items[0][1] if sec_items else default_m,
+            section_marks=sec_marks,
+            sort_order=sort_idx,
+        )
+        for order, (q, m) in enumerate(sec_items):
+            psec.items.append(
+                PaperQuestion(
+                    question_id=q.id,
+                    sort_order=order,
+                    marks=m,
+                    block_label=f"Q.{order + 1}" if itype != "mcq" else None,
+                    block_sort=0,
+                    block_attempt=len(sec_items),
+                )
+            )
+            q.usage_count = (q.usage_count or 0) + 1
+            q.last_used_at = datetime.now(timezone.utc)
+        sections_to_add.append(psec)
+        sort_idx += 1
+
+    has_tier_b = any(q.tier == "B" for q, _ in questions_ordered)
+    title_en = payload.title_en or f"{payload.board} · Class {payload.class_level} {payload.subject} Examination"
+    duration = payload.duration_minutes or max(30, min(180, int(total_marks * 1.5)))
+
+    paper = Paper(
+        code=f"PAP-{secrets.token_hex(4).upper()}",
+        school_id=scope.school_id,
+        created_by=scope.user_id,
+        pattern_id=pattern.id,
+        class_level=payload.class_level,
+        subject=payload.subject,
+        title_en=title_en,
+        title_ur=None,
+        school_name=payload.school_name,
+        session_label=payload.session_label,
+        watermark_text=payload.watermark_text,
+        duration_minutes=duration,
+        total_marks=total_marks,
+        show_answer_key=payload.show_answer_key,
+        shuffle_seed=random.randint(1000, 9999),
+        chapter_filter=None,
+        tier_b_enabled=bool(scope.allows_tier_b),
+        contains_tier_b=has_tier_b,
+    )
+    paper.sections = sections_to_add
+
+    db.add(paper)
+    db.flush()
+
+    actor = db.get(User, scope.user_id)
+    revisions.record(db, paper, "create", note=f"Custom paper created with {len(payload.questions)} questions", actor=actor)
+    audit(
+        db,
+        action="paper.generated",
+        school_id=scope.school_id,
+        actor=actor,
+        entity="paper",
+        entity_id=str(paper.id),
+        detail={"type": "custom", "marks": total_marks, "board": payload.board, "questions": len(payload.questions)},
+    )
+    db.commit()
+    return _to_out(_load_paper(scope, db, paper.id))
+
 
 
 def _load_paper(scope: TenantScope, db: Session, paper_id: int) -> Paper:

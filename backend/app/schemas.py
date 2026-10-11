@@ -499,7 +499,26 @@ class GeneratePaperRequest(BaseModel):
     cognitive_mode: Literal["strict", "inclusive"] = "inclusive"
 
 
+class CustomQuestionItem(BaseModel):
+    question_id: int
+    marks: Optional[int] = None
+
+
+class CreateCustomPaperRequest(BaseModel):
+    board: str = "BISE Lahore"
+    class_level: int = 9
+    subject: str = "Physics"
+    title_en: Optional[str] = None
+    school_name: str = "[ SCHOOL / ACADEMY NAME ]"
+    session_label: str = "1st Term Examination"
+    watermark_text: Optional[str] = None
+    show_answer_key: bool = True
+    duration_minutes: Optional[int] = None
+    questions: list[CustomQuestionItem] = Field(min_length=1)
+
+
 TokenResponse.model_rebuild()
+
 
 
 # ===========================================================================
