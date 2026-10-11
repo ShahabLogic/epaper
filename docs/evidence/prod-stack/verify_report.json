@@ -1,0 +1,60 @@
+{
+  "base": "https://localhost",
+  "results": [
+    {
+      "check": "fastapi runs as non-root",
+      "ok": true,
+      "detail": "uid=10001"
+    },
+    {
+      "check": "nextjs runs as non-root",
+      "ok": true,
+      "detail": "uid=10001"
+    },
+    {
+      "check": "GET /api/health = 200 via Caddy",
+      "ok": true,
+      "detail": "status=200 body=b'{\"status\":\"ok\",\"slice\":6}'"
+    },
+    {
+      "check": "GET /login renders the sign-in form",
+      "ok": true,
+      "detail": "status=200 type=text/html; charset=utf-8"
+    },
+    {
+      "check": "GET / redirects to /login with a Location header",
+      "ok": true,
+      "detail": "status=307 location='/login'"
+    },
+    {
+      "check": "bad password is refused (401)",
+      "ok": true,
+      "detail": "status=401"
+    },
+    {
+      "check": "teacher signs in with the real password (200 + JWT)",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "the seeded patterns are visible to the teacher",
+      "ok": true,
+      "detail": "count=3"
+    },
+    {
+      "check": "paper generation returns 201",
+      "ok": true,
+      "detail": "status=201 pattern=PB-BISE-C9-PHY"
+    },
+    {
+      "check": "PDF downloads with application/pdf",
+      "ok": true,
+      "detail": "status=200 type=application/pdf"
+    },
+    {
+      "check": "PDF bytes start with %PDF- and are non-trivial",
+      "ok": true,
+      "detail": "222056 bytes"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+
+> ptb-paper-generator-frontend@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/20) ...
+   Generating static pages (5/20) 
+   Generating static pages (10/20) 
+   Generating static pages (15/20) 
+ ✓ Generating static pages (20/20)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ƒ /                                    138 B          87.5 kB
+├ ○ /_not-found                          873 B          88.2 kB
+├ ○ /admin                               4.7 kB          105 kB
+├ ○ /admin/analytics                     2.75 kB         103 kB
+├ ○ /admin/review                        10.4 kB         110 kB
+├ ○ /ai                                  5.09 kB         105 kB
+├ ○ /dashboard                           178 B           106 kB
+├ ƒ /invite/[token]                      2.45 kB        92.9 kB
+├ ○ /library                             3.78 kB        94.2 kB
+├ ○ /licenses                            1.81 kB         102 kB
+├ ○ /login                               2.4 kB         92.8 kB
+├ ƒ /paper/[id]                          6.92 kB         107 kB
+├ ○ /question-bank                       10.1 kB         110 kB
+├ ○ /question-bank/import                3.67 kB         104 kB
+├ ○ /super                               3.02 kB         103 kB
+├ ○ /super/purges                        2.17 kB         102 kB
+├ ○ /super/review                        4.62 kB         105 kB
+├ ƒ /super/schools/[id]                  2.94 kB        93.4 kB
+├ ○ /super/sources                       3.56 kB         103 kB
+├ ○ /teacher                             178 B           106 kB
+└ ○ /tools/omr                           2.81 kB         103 kB
++ First Load JS shared by all            87.3 kB
+  ├ chunks/117-2ad9c8f9464b79c0.js       31.7 kB
+  ├ chunks/fd9d1056-06f7001a4828dc0e.js  53.6 kB
+  └ other shared chunks (total)          1.95 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

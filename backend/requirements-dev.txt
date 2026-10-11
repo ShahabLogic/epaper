@@ -1,0 +1,8 @@
+# Test-only dependencies. Not shipped to production; requirements.txt is the production set.
+# Install both:  pip install -r requirements.txt -r requirements-dev.txt
+#
+# pytest: runs the whole suite (backend/tests).
+pytest>=8.0
+# playwright: used only by tests/test_ui_*.py (browser tests). The non-UI suite does not need it.
+# After installing, the Chromium browser is fetched separately:  python -m playwright install chromium
+playwright>=1.45

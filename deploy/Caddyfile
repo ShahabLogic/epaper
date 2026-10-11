@@ -1,0 +1,22 @@
+# HTTPS for PAPERDESK_DOMAIN. With a real public domain, Caddy obtains a Let's Encrypt
+# certificate automatically (ports 80 and 443 must reach this host). With "localhost" it uses
+# Caddy's internal CA, which is what the local verification uses.
+{$PAPERDESK_DOMAIN:localhost} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	# The API keeps its /api prefix, so the path reaches FastAPI unchanged.
+	handle /api/* {
+		reverse_proxy fastapi:8000
+	}
+
+	# Everything else is the Next.js app.
+	handle {
+		reverse_proxy nextjs:3000
+	}
+}

@@ -1,0 +1,18 @@
+{
+  "pdf_files": 144,
+  "pages_total": 1021,
+  "pages_by_source": {
+    "ocr": 941,
+    "text_layer": 80
+  },
+  "pages_by_status": {
+    "text_unavailable": 290,
+    "ok": 731
+  },
+  "ocr_conf_median": 65.8,
+  "ocr_conf_min": 31.1,
+  "ocr_conf_max": 90.3,
+  "gate": "mean word confidence >= 60 -> status ok; otherwise text_unavailable",
+  "files_with_no_ok_page": 20,
+  "files_with_some_ok_page": 124
+}

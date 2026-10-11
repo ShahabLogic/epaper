@@ -1,0 +1,132 @@
+{
+  "note": "Licence facts, stated once. Question COUNTS and enable/disable state are read live from the database and merged in by /api/admin/sources and /api/licenses — this file must never carry numbers that can drift.",
+  "generated_by": "Phase 2 (question-bank acquisition) + Slice 3",
+  "last_reviewed": "2026-10-07",
+  "sources": [
+    {
+      "key": "urdummlu",
+      "name": "MBZUAI/UrduMMLU",
+      "what": "26,431 Urdu multiple-choice questions with provenance metadata; the seed-bank backbone.",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "attribution_text": "Contains questions from UrduMMLU (CC-BY-4.0). See /licenses/urdummlu.",
+      "tier": "A+B",
+      "statement_of_limitation": "CC-BY-4.0 covers the dataset's compilation, annotation and metadata. It may not clear the underlying question text, which originates with the boards (Tier A) or third-party MCQ sites (Tier B).",
+      "display_name": "UrduMMLU"
+    },
+    {
+      "key": "fbise",
+      "name": "FBISE — Federal Board past papers",
+      "what": "Board-released past-paper MCQs (via UrduMMLU's Tier A slice).",
+      "license": "Publicly released board paper — no formal licence granted",
+      "license_url": null,
+      "source_url": "https://www.fbise.edu.pk",
+      "attribution_text": "Original source: FBISE past papers (publicly released).",
+      "tier": "A",
+      "statement_of_limitation": "Copyright Ordinance 1962 s.57(1)(h) exempts reproduction by a teacher or pupil for instruction; that protects the end user, not the platform. Kept low-volume, attributed, and subject to a 72-hour takedown procedure."
+    },
+    {
+      "key": "ustad360",
+      "name": "Ustad 360",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.ustad360.com",
+      "attribution_text": "Tier B (third-party source, not board-verified): Ustad 360.",
+      "tier": "B",
+      "statement_of_limitation": "The CC-BY-4.0 grant comes from the dataset aggregator, not from this site. Exposed only after a per-school liability acknowledgement."
+    },
+    {
+      "key": "mcqtimes",
+      "name": "MCQ Times",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.mcqtimes.com",
+      "attribution_text": "Tier B (third-party source, not board-verified): MCQ Times.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "testpoint",
+      "name": "TestPoint PK",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.testpoint.pk",
+      "attribution_text": "Tier B (third-party source, not board-verified): TestPoint PK.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "etest",
+      "name": "eTest",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.etest.pk",
+      "attribution_text": "Tier B (third-party source, not board-verified): eTest.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "examaunty",
+      "name": "ExamAunty",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.examaunty.com",
+      "attribution_text": "Tier B (third-party source, not board-verified): ExamAunty.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "gotest",
+      "name": "GoTest",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.gotest.pk",
+      "attribution_text": "Tier B (third-party source, not board-verified): GoTest.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "pakmcqs",
+      "name": "PakMCQs",
+      "what": "Third-party MCQ website; questions included ONLY in the quarantined Tier B pool.",
+      "license": "No licence granted to us — third-party authored text",
+      "license_url": null,
+      "source_url": "https://www.pakmcqs.org",
+      "attribution_text": "Tier B (third-party source, not board-verified): PakMCQs.",
+      "tier": "B",
+      "statement_of_limitation": "Same as Ustad 360."
+    },
+    {
+      "key": "biseatd",
+      "name": "BISE Attock — SLO model paper, Table of Specification, marking scheme (Physics 9)",
+      "what": "Board document used as the PRIMARY reference for pattern PB-BISE-C9-PHY-SLO. No question text is copied from it.",
+      "license": "Board-published document — cited, not reproduced",
+      "license_url": null,
+      "source_url": "https://www.biseatd.edu.pk/",
+      "attribution_text": "Pattern verified against the BISE Attock Class 9 Physics SLO model paper and Table of Specification.",
+      "tier": "reference",
+      "statement_of_limitation": "Used for pattern arithmetic and chapter weightage only."
+    }
+  ],
+  "excluded_sources": [
+    {
+      "key": "pctb",
+      "name": "PCTB (Punjab Curriculum and Textbook Board)",
+      "reason": "Site notice restricts content to \"viewing purposes / personal use only\" and the imprint forbids preparing test papers. Hard blocker — never ingested.",
+      "source_url": "https://pctb.punjab.gov.pk/download_books"
+    },
+    {
+      "key": "model-paper.com",
+      "name": "model-paper.com",
+      "reason": "PSEB Mohali — Indian Punjab board. Wrong jurisdiction; never cite.",
+      "source_url": null
+    }
+  ]
+}

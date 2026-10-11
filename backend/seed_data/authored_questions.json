@@ -1,0 +1,815 @@
+{
+  "_meta": {
+    "tier": "C",
+    "description": "Authored, original questions (Tier C). Created for this project; no third-party source. Class 9 Physics, English medium, aligned to PTB/PECTAA chapter titles.",
+    "source_type": "authored",
+    "source_dataset": "Authored content (this project)",
+    "source_url": null,
+    "license": "original",
+    "license_url": null,
+    "attribution_text": "Authored content (original) — this project",
+    "requires_attribution_footer": false,
+    "class_level": 9,
+    "subject": "Physics",
+    "language": "en",
+    "chapter_titles": {
+      "1": "Physical Quantities and Measurements",
+      "2": "Kinematics",
+      "3": "Dynamics",
+      "4": "Turning Effect of Forces",
+      "5": "Gravitation",
+      "6": "Work and Energy",
+      "7": "Properties of Matter",
+      "8": "Thermal Properties of Matter",
+      "9": "Transfer of Heat"
+    },
+    "slice_1_5_note": "Slice 1.5: +23 authored short questions so the verified BISE pattern's 'attempt N of M' baskets have real choice in every chapter."
+  },
+  "short_questions": [
+    {
+      "code": "C-S-001",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define base quantities and derived quantities, giving one example of each.",
+      "answer_en": "Base quantities are independent quantities that cannot be derived from others and are defined by international agreement — e.g. length (metre), mass (kilogram), time (second). Derived quantities are formed by combining base quantities — e.g. speed = length/time, measured in m s⁻¹."
+    },
+    {
+      "code": "C-S-002",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the least count of a measuring instrument? State the least count of a Vernier callipers.",
+      "answer_en": "The least count is the smallest measurement an instrument can read reliably. For a Vernier callipers with 10 divisions on the vernier scale matching 9 mm on the main scale, the least count = 1 mm ÷ 10 = 0.1 mm."
+    },
+    {
+      "code": "C-S-003",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Express 0.000 000 000 35 m in scientific notation.",
+      "answer_en": "3.5 × 10⁻¹⁰ m."
+    },
+    {
+      "code": "C-S-004",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "Why is a Vernier callipers preferred over a metre rule for measuring the thickness of a metal plate?",
+      "answer_en": "Because its least count (0.1 mm) is much smaller than that of a metre rule (1 mm), so it measures very small thicknesses with far greater precision and lower percentage error."
+    },
+    {
+      "code": "C-S-005",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define displacement and write its SI unit.",
+      "answer_en": "Displacement is the shortest straight-line distance between a body's initial and final positions, together with its direction. It is a vector quantity; its SI unit is the metre (m)."
+    },
+    {
+      "code": "C-S-006",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Differentiate between distance and displacement.",
+      "answer_en": "Distance is the total path length covered; it is a scalar, always positive, and depends on the route taken. Displacement is the straight-line change of position with direction; it is a vector and can be zero even when distance is not."
+    },
+    {
+      "code": "C-S-007",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by uniform acceleration? Give one example.",
+      "answer_en": "Uniform acceleration means the velocity of a body changes by equal amounts in equal intervals of time, so acceleration is constant. Example: a freely falling body near the Earth's surface accelerates uniformly at about 9.8 m s⁻²."
+    },
+    {
+      "code": "C-S-008",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "A body moves in a circle with constant speed. Is its velocity constant? Explain briefly.",
+      "answer_en": "No. Velocity is speed together with direction. In circular motion the direction of motion changes continuously, so although the speed is constant the velocity is changing — the body is therefore accelerating."
+    },
+    {
+      "code": "C-S-009",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What does the slope of a distance–time graph represent?",
+      "answer_en": "The slope of a distance–time graph gives the speed of the body. A steeper slope means a greater speed; a horizontal line means the body is at rest."
+    },
+    {
+      "code": "C-S-010",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "State Newton's first law of motion.",
+      "answer_en": "A body at rest remains at rest, and a body moving with uniform velocity continues to move with the same velocity in a straight line, unless acted upon by an unbalanced (net) external force."
+    },
+    {
+      "code": "C-S-011",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define inertia and give one example.",
+      "answer_en": "Inertia is the property of a body by virtue of which it resists any change in its state of rest or of uniform motion. Example: passengers lurch forward when a moving bus brakes suddenly, because their bodies tend to keep moving."
+    },
+    {
+      "code": "C-S-012",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define momentum and write its SI unit.",
+      "answer_en": "Momentum is the product of a body's mass and its velocity: p = m v. It is a vector quantity and its SI unit is the kilogram metre per second (kg m s⁻¹), also called the newton second (N s)."
+    },
+    {
+      "code": "C-S-013",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "medium",
+      "stem_en": "State the law of conservation of momentum.",
+      "answer_en": "In an isolated system (no net external force), the total momentum of the system before an interaction equals the total momentum after it — the total momentum remains constant."
+    },
+    {
+      "code": "C-S-014",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Why is it easier to catch a fast-moving ball if you move your hands backward as it arrives?",
+      "answer_en": "Moving the hands backward increases the time over which the ball's momentum is reduced to zero. Since force = change in momentum ÷ time, a longer stopping time means a smaller force on the hands, so the catch is less painful."
+    },
+    {
+      "code": "C-S-015",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is the difference between the coefficient of static friction and the coefficient of kinetic friction?",
+      "answer_en": "The coefficient of static friction relates to the maximum friction before motion starts and is generally larger; the coefficient of kinetic friction relates to friction while the surfaces are already sliding and is smaller. Both are dimensionless."
+    },
+    {
+      "code": "C-S-016",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define torque and write its formula.",
+      "answer_en": "Torque is the turning effect produced by a force about a pivot: τ = F × L, where L is the perpendicular distance (moment arm) from the pivot to the line of action of the force. Its SI unit is the newton metre (N m)."
+    },
+    {
+      "code": "C-S-017",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "What is meant by the centre of gravity of a body?",
+      "answer_en": "The centre of gravity is the point through which the whole weight of a body appears to act, whatever the orientation of the body. For a uniform symmetrical body it coincides with its geometrical centre."
+    },
+    {
+      "code": "C-S-018",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Why does a tightrope walker carry a long heavy pole?",
+      "answer_en": "The pole lowers the walker's overall centre of gravity and increases the rotational inertia of the system. Both effects make it harder for the body to rotate about the rope, so balance is much easier to maintain."
+    },
+    {
+      "code": "C-S-019",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "State the two conditions necessary for a body to be in equilibrium.",
+      "answer_en": "First, the vector sum of all forces acting on the body must be zero (ΣF = 0) — translational equilibrium. Second, the sum of all torques about any point must be zero (Στ = 0) — rotational equilibrium."
+    },
+    {
+      "code": "C-S-020",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "State Newton's law of universal gravitation.",
+      "answer_en": "Every particle of matter attracts every other particle with a force proportional to the product of their masses and inversely proportional to the square of the distance between their centres: F = G m₁m₂ / r², where G = 6.67 × 10⁻¹¹ N m² kg⁻²."
+    },
+    {
+      "code": "C-S-021",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Why does the weight of a body change from place to place while its mass does not?",
+      "answer_en": "Mass is the quantity of matter in a body and is constant everywhere. Weight is the gravitational force on that mass (W = mg) and therefore depends on the local value of g, which varies with altitude, latitude and the body on whose surface the object stands."
+    },
+    {
+      "code": "C-S-022",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "medium",
+      "stem_en": "Define gravitational field strength and write its SI unit.",
+      "answer_en": "Gravitational field strength at a point is the gravitational force acting per unit mass placed at that point: g = F/m. Its SI unit is the newton per kilogram (N kg⁻¹), numerically equal to m s⁻²."
+    },
+    {
+      "code": "C-S-023",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Why is the value of g slightly greater at the poles than at the equator?",
+      "answer_en": "Two reasons: the Earth is flattened at the poles, so the poles are nearer the centre (smaller r, hence larger g); and the Earth's rotation produces a small outward centrifugal effect at the equator that reduces the effective value of g there."
+    },
+    {
+      "code": "C-S-024",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define work and write its SI unit.",
+      "answer_en": "Work is done when a force moves a body in the direction of the force: W = F × d (for force along the displacement). It is a scalar; its SI unit is the joule (J), where 1 J = 1 N m."
+    },
+    {
+      "code": "C-S-025",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "What is kinetic energy? Write its formula.",
+      "answer_en": "Kinetic energy is the energy a body possesses because of its motion. For a body of mass m moving with speed v, K.E. = ½ m v². Its SI unit is the joule."
+    },
+    {
+      "code": "C-S-026",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define power and write its SI unit.",
+      "answer_en": "Power is the rate of doing work: P = W/t. Its SI unit is the watt (W), where 1 W = 1 J s⁻¹."
+    },
+    {
+      "code": "C-S-027",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "A man carries a suitcase and walks horizontally along a road. Is any work done against gravity? Justify your answer.",
+      "answer_en": "No work is done against gravity. The weight acts vertically downward while the displacement is horizontal; since force and displacement are perpendicular, the component of force along the displacement is zero, so W = 0. (He does do work against friction, which is a different force.)"
+    },
+    {
+      "code": "C-S-028",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define density and write its SI unit.",
+      "answer_en": "Density is the mass per unit volume of a substance: ρ = m/V. Its SI unit is the kilogram per cubic metre (kg m⁻³)."
+    },
+    {
+      "code": "C-S-029",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "medium",
+      "stem_en": "State Hooke's law.",
+      "answer_en": "The extension produced in an elastic material is directly proportional to the applied force, provided the elastic limit is not exceeded: F = k x, where k is the spring constant."
+    },
+    {
+      "code": "C-S-030",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Why does a large steel ship float on water while a small steel nail sinks?",
+      "answer_en": "The ship's hollow shape gives it a very large volume for its mass, so its average density is less than that of water and it displaces water equal to its own weight (upthrust balances weight). A nail is solid, its density exceeds that of water, so the upthrust is too small to support its weight."
+    },
+    {
+      "code": "C-S-031",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define pressure and write its formula and SI unit.",
+      "answer_en": "Pressure is the force acting normally per unit area: P = F/A. Its SI unit is the pascal (Pa), where 1 Pa = 1 N m⁻²."
+    },
+    {
+      "code": "C-S-032",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Define specific heat capacity and write its SI unit.",
+      "answer_en": "The specific heat capacity of a substance is the amount of heat required to raise the temperature of 1 kg of it by 1 K (or 1 °C). Its SI unit is the joule per kilogram per kelvin, J kg⁻¹ K⁻¹."
+    },
+    {
+      "code": "C-S-033",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the latent heat of fusion?",
+      "answer_en": "The latent heat of fusion is the quantity of heat required to change 1 kg of a solid completely into liquid at its melting point without any change in temperature. For ice it is about 3.34 × 10⁵ J kg⁻¹."
+    },
+    {
+      "code": "C-S-034",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "Why does water heat up and cool down more slowly than sand?",
+      "answer_en": "Because the specific heat capacity of water (4 200 J kg⁻¹ K⁻¹) is much greater than that of sand. For the same mass and the same heat supplied, water's temperature rises less; on cooling it likewise releases heat slowly, so its temperature falls more slowly."
+    },
+    {
+      "code": "C-S-035",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "easy",
+      "stem_en": "Convert 37 °C into kelvin.",
+      "answer_en": "T(K) = 37 + 273 = 310 K."
+    },
+    {
+      "code": "C-S-036",
+      "chapter_no": 9,
+      "marks": 1,
+      "bloom_level": 1,
+      "difficulty": "easy",
+      "stem_en": "Name the three modes of heat transfer and state which of them can occur in a vacuum.",
+      "answer_en": "Conduction, convection and radiation. Only radiation can transfer heat through a vacuum, because it does not require a material medium."
+    },
+    {
+      "code": "C-S-037",
+      "chapter_no": 9,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "Why are cooking pans made of metal while their handles are made of wood or plastic?",
+      "answer_en": "Metals are good conductors of heat, so heat passes quickly from the stove to the food. Wood and plastic are poor conductors (insulators), so the handle stays relatively cool and can be held safely."
+    },
+    {
+      "code": "C-S-038",
+      "chapter_no": 9,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the greenhouse effect?",
+      "answer_en": "The greenhouse effect is the warming of the Earth's surface caused by certain atmospheric gases (carbon dioxide, water vapour, methane) that transmit incoming short-wavelength solar radiation but absorb and re-emit outgoing long-wavelength infrared radiation, trapping heat in the atmosphere."
+    },
+    {
+      "code": "C-S-101",
+      "chapter_no": 1,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Write the names of any four base quantities along with their SI units.",
+      "answer_en": "Length — metre (m); mass — kilogram (kg); time — second (s); electric current — ampere (A). (Also: thermodynamic temperature — kelvin (K), amount of substance — mole (mol), luminous intensity — candela (cd).)"
+    },
+    {
+      "code": "C-S-102",
+      "chapter_no": 1,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the volume of a body? Write its SI unit.",
+      "answer_en": "The volume of a body is the space occupied by it. Its SI unit is the cubic metre (m³). For liquids and gases the litre (1 L = 10⁻³ m³) is also commonly used."
+    },
+    {
+      "code": "C-S-103",
+      "chapter_no": 1,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "What is the difference between a base unit and a derived unit? Give one example of each.",
+      "answer_en": "A base unit is defined independently and forms the foundation of the system — e.g. the metre (m). A derived unit is obtained by combining base units — e.g. the newton (N = kg m s⁻²), which comes from mass × acceleration."
+    },
+    {
+      "code": "C-S-104",
+      "chapter_no": 2,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by uniform velocity? State whether a body moving with uniform velocity can be accelerating.",
+      "answer_en": "Uniform velocity means equal displacements in equal intervals of time in the same direction. A body with uniform velocity has zero acceleration, because its speed and direction are both constant."
+    },
+    {
+      "code": "C-S-105",
+      "chapter_no": 3,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "easy",
+      "stem_en": "Define force and write its SI unit. Is force a vector quantity?",
+      "answer_en": "Force is an agent that changes or tends to change the state of rest or of uniform motion of a body, or its shape. Its SI unit is the newton (N) = kg m s⁻². Yes, force is a vector quantity because it has both magnitude and direction."
+    },
+    {
+      "code": "C-S-106",
+      "chapter_no": 3,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Define a scalar quantity and a vector quantity. Give one example of each.",
+      "answer_en": "A scalar quantity is completely described by its magnitude alone — e.g. mass, speed, time, energy. A vector quantity needs both magnitude and direction for a complete description — e.g. displacement, velocity, acceleration, force."
+    },
+    {
+      "code": "C-S-107",
+      "chapter_no": 4,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "State the conditions under which a force produces no turning effect on a body.",
+      "answer_en": "A force produces no turning effect when its line of action passes through the pivot (so the moment arm is zero), or when the forces acting on the body balance so the sum of their moments about every point is zero."
+    },
+    {
+      "code": "C-S-108",
+      "chapter_no": 4,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is a couple? Write the formula for its moment.",
+      "answer_en": "A couple is a pair of equal, opposite and parallel forces whose lines of action do not coincide, so together they produce rotation only — no translation. Its moment (torque) is τ = F × L, where L is the perpendicular distance between the two lines of action."
+    },
+    {
+      "code": "C-S-109",
+      "chapter_no": 4,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "easy",
+      "stem_en": "What is meant by a stable equilibrium? Give one example of a body in stable equilibrium.",
+      "answer_en": "A body is in stable equilibrium when, on being slightly displaced, it tends to return to its original position because its centre of gravity rises. Example: a book lying flat on a table, or a cone resting on its base."
+    },
+    {
+      "code": "C-S-110",
+      "chapter_no": 5,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the mass of a body? Write its SI unit and state whether it changes from place to place.",
+      "answer_en": "Mass is the quantity of matter contained in a body. Its SI unit is the kilogram (kg). It is a scalar and remains constant everywhere; only weight (W = mg) changes with the local value of g."
+    },
+    {
+      "code": "C-S-111",
+      "chapter_no": 5,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the weight of a body? Write its SI unit.",
+      "answer_en": "Weight is the gravitational force with which the Earth attracts a body towards its centre: W = mg. Its SI unit is the newton (N). Unlike mass it is a vector and varies with the value of g at that place."
+    },
+    {
+      "code": "C-S-112",
+      "chapter_no": 5,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Explain why the value of gravitational field strength g decreases with increasing altitude above the Earth's surface.",
+      "answer_en": "Because g = GM/r², where r is the distance from the Earth's centre. As altitude increases, r increases, so g falls as the inverse square of that distance. At a height equal to the Earth's radius, g becomes one-quarter of its surface value."
+    },
+    {
+      "code": "C-S-113",
+      "chapter_no": 6,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Define gravitational potential energy and write its formula for a body raised to a height h.",
+      "answer_en": "Gravitational potential energy is the energy a body possesses by virtue of its position in the Earth's gravitational field. For a body of mass m raised through a height h, P.E. = mgh. Its SI unit is the joule."
+    },
+    {
+      "code": "C-S-114",
+      "chapter_no": 6,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the efficiency of a machine? Can it ever be 100%? Give a reason.",
+      "answer_en": "Efficiency is the ratio of useful output energy to total input energy, usually expressed as a percentage: (useful output ÷ total input) × 100%. It can never be 100% in practice, because some energy is always lost as heat or sound due to friction."
+    },
+    {
+      "code": "C-S-115",
+      "chapter_no": 7,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Define elasticity and write the name of the law that relates the extension of an elastic material to the applied force.",
+      "answer_en": "Elasticity is the property of a material by which it restores its original shape and size when the deforming force is removed. The relationship is given by Hooke's law: the extension is directly proportional to the applied force, up to the elastic limit (F = kx)."
+    },
+    {
+      "code": "C-S-116",
+      "chapter_no": 7,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the pressure of a liquid? Write its formula for a point at depth h.",
+      "answer_en": "Liquid pressure is the normal force exerted by the liquid per unit area on a surface. At depth h it is given by P = hρg, where ρ is the density of the liquid and g is the gravitational field strength. It acts equally in all directions."
+    },
+    {
+      "code": "C-S-117",
+      "chapter_no": 7,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "State Pascal's law and give one practical application of it.",
+      "answer_en": "Pascal's law states that pressure applied to an enclosed liquid is transmitted equally in all directions throughout the liquid. Application: a hydraulic press (or hydraulic car brakes), where a small force on a small piston produces a large force on a larger piston."
+    },
+    {
+      "code": "C-S-118",
+      "chapter_no": 8,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "How much heat is required to raise the temperature of 1 kg of water by 1 K? Explain what this tells you about water.",
+      "answer_en": "4 200 J, because the specific heat capacity of water is 4 200 J kg⁻¹ K⁻¹. This is unusually high, which is why water heats up and cools down slowly and is used as a coolant in car radiators."
+    },
+    {
+      "code": "C-S-119",
+      "chapter_no": 8,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by the latent heat of vaporisation? Write its SI unit.",
+      "answer_en": "The latent heat of vaporisation is the quantity of heat required to change 1 kg of a liquid completely into vapour at its boiling point without any change in temperature. Its SI unit is J kg⁻¹; for water it is about 2.26 × 10⁶ J kg⁻¹."
+    },
+    {
+      "code": "C-S-120",
+      "chapter_no": 8,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Explain why the temperature of a substance does not change while it is melting, even though heat is being supplied.",
+      "answer_en": "The heat supplied is used as latent heat of fusion to overcome the intermolecular forces holding the solid structure together, converting solid into liquid. Since it changes the state rather than the average kinetic energy of the molecules, the temperature stays at the melting point until all the solid has melted."
+    },
+    {
+      "code": "C-S-121",
+      "chapter_no": 9,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "What is meant by convection? Give one everyday example.",
+      "answer_en": "Convection is the transfer of heat by the actual movement of the heated fluid (liquid or gas) itself — warmer, less dense fluid rises while cooler, denser fluid sinks, setting up a convection current. Example: heating water in a pan, or a room heater warming a room."
+    },
+    {
+      "code": "C-S-122",
+      "chapter_no": 9,
+      "marks": 2,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "Why are the pipes of a refrigerator's cooling unit painted black? Explain briefly.",
+      "answer_en": "Black is a good absorber and a good emitter of thermal radiation. Painting the pipes black helps them radiate heat away to the surroundings more quickly, which improves the efficiency of the refrigerator."
+    },
+    {
+      "code": "C-S-123",
+      "chapter_no": 9,
+      "marks": 2,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "Explain why a metal spoon left in a hot cup of tea soon becomes hot to touch, while a wooden spoon does not.",
+      "answer_en": "Metals are good conductors of heat: their free electrons and closely packed atoms pass kinetic energy along the spoon quickly from the hot end to the handle. Wood is a poor conductor (insulator) — it has no free electrons and traps air in its structure — so heat travels through it very slowly."
+    }
+  ],
+  "long_questions": [
+    {
+      "code": "C-L-001",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define base quantities and derived quantities. (b) Write the SI units of length, mass and time, and derive the unit of force from them.",
+      "answer_en": "(a) Base quantities are independent and defined by agreement (length, mass, time, current, temperature, amount of substance, luminous intensity). Derived quantities are obtained by combining base quantities, e.g. speed, force, density. (b) Length — metre (m); mass — kilogram (kg); time — second (s). Force = mass × acceleration, so its unit is kg m s⁻², named the newton (N)."
+    },
+    {
+      "code": "C-L-002",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "(a) What is the least count of a measuring instrument? (b) Describe briefly how a Vernier callipers is used to measure the diameter of a small cylinder.",
+      "answer_en": "(a) The least count is the smallest measurement an instrument can read. (b) Close the jaws on the cylinder and read the main scale (MSR) at the vernier zero. Find the vernier division that coincides with a main-scale division and multiply its number by the least count (VSR × LC). The diameter = MSR + (VSR × LC), with the zero error added or subtracted as appropriate."
+    },
+    {
+      "code": "C-L-003",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define speed, velocity and acceleration. (b) A car starts from rest and reaches 20 m s⁻¹ in 5 s. Calculate its acceleration and the distance covered.",
+      "answer_en": "(a) Speed is distance per unit time (scalar); velocity is displacement per unit time (vector); acceleration is the rate of change of velocity. (b) a = (v − u)/t = (20 − 0)/5 = 4 m s⁻². Distance s = ut + ½at² = 0 + ½(4)(5²) = 50 m."
+    },
+    {
+      "code": "C-L-004",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) Draw and explain the distance–time and speed–time graphs for a body moving with uniform acceleration. (b) Show how the area under a speed–time graph gives distance travelled.",
+      "answer_en": "(a) For uniform acceleration the distance–time graph is a curve of increasing slope, while the speed–time graph is a straight line sloping upward (constant slope = constant acceleration). (b) Area under a speed–time graph = average speed × time = distance. For a straight-line graph the area is a trapezium: ½(u + v) × t, which reproduces s = ut + ½at²."
+    },
+    {
+      "code": "C-L-005",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) State Newton's three laws of motion. (b) Explain why a cricketer moves his hands backward while catching a fast ball.",
+      "answer_en": "(a) First law: a body keeps its state of rest or uniform motion unless a net external force acts. Second law: the rate of change of momentum is proportional to the applied force and takes place in its direction (F = ma). Third law: to every action there is an equal and opposite reaction. (b) See short answer C-S-014 — extending the stopping time reduces the force on the hands."
+    },
+    {
+      "code": "C-L-006",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) Define momentum and state the law of conservation of momentum. (b) Two bodies of masses 2 kg and 3 kg move towards each other with speeds 4 m s⁻¹ and 2 m s⁻¹ respectively and stick together after collision. Find their common velocity.",
+      "answer_en": "(a) p = mv; in an isolated system total momentum stays constant. (b) Taking the 2 kg body's direction as positive: (2)(4) + (3)(−2) = (5)v → 8 − 6 = 5v → v = 0.4 m s⁻¹ in the original direction of the 2 kg body."
+    },
+    {
+      "code": "C-L-007",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define torque and give its SI unit. (b) Explain how the principle of moments is applied in a see-saw.",
+      "answer_en": "(a) τ = F × L, unit N m. (b) For balance about the pivot, the clockwise moment must equal the anticlockwise moment (Στ = 0). A lighter child therefore sits farther from the pivot so that his smaller weight acts with a longer moment arm, producing the same turning effect as the heavier child nearer the pivot."
+    },
+    {
+      "code": "C-L-008",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "(a) State the two conditions of equilibrium. (b) Define the centre of gravity and explain why a racing car is built very low.",
+      "answer_en": "(a) ΣF = 0 and Στ = 0. (b) The centre of gravity is the point at which the entire weight appears to act. A low centre of gravity increases stability, because the restoring torque that brings the car back to equilibrium after a tilt is larger, reducing the chance of overturning on a turn."
+    },
+    {
+      "code": "C-L-009",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) State Newton's law of universal gravitation and write the value of G with its unit. (b) Explain why the weight of an astronaut decreases on the Moon.",
+      "answer_en": "(a) F = G m₁m₂/r²; G = 6.67 × 10⁻¹¹ N m² kg⁻². (b) The Moon's mass is much smaller than the Earth's, so g on the Moon is about 1.6 N kg⁻¹ against 9.8 N kg⁻¹ on Earth. Since W = mg, the astronaut's weight is roughly one-sixth, although the mass stays the same."
+    },
+    {
+      "code": "C-L-010",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) Define gravitational field strength and show that it equals the acceleration due to gravity. (b) Calculate the weight of a 60 kg student on the Earth (g = 10 N kg⁻¹) and on the Moon (g = 1.6 N kg⁻¹).",
+      "answer_en": "(a) g = F/m by definition; but F = mg and also F = ma for a freely falling body, so g has the same magnitude and units as the acceleration due to gravity. (b) On Earth W = 60 × 10 = 600 N. On the Moon W = 60 × 1.6 = 96 N."
+    },
+    {
+      "code": "C-L-011",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define work, energy and power with their SI units. (b) A machine raises a 200 N load through 5 m in 10 s. Calculate the work done and the power developed.",
+      "answer_en": "(a) Work = force × distance (J); energy is the capacity to do work (J); power is the rate of doing work (W = J s⁻¹). (b) W = F × d = 200 × 5 = 1000 J. P = W/t = 1000/10 = 100 W."
+    },
+    {
+      "code": "C-L-012",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) State the law of conservation of energy. (b) Describe the energy transformations for a stone thrown vertically upward, from the moment of release until it returns.",
+      "answer_en": "(a) Energy can neither be created nor destroyed; it only changes from one form to another, so the total energy of an isolated system is constant. (b) At release the stone has maximum kinetic energy and minimum potential energy. As it rises, kinetic energy is converted into gravitational potential energy; at the highest point K.E. = 0 and P.E. is maximum. On the way down the reverse conversion occurs, so on returning to the starting level the kinetic energy equals its initial value (ignoring air resistance)."
+    },
+    {
+      "code": "C-L-013",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define density, pressure and upthrust. (b) State Archimedes' principle.",
+      "answer_en": "(a) Density = mass/volume (kg m⁻³); pressure = normal force/area (Pa); upthrust is the net upward force exerted by a fluid on a body immersed in it. (b) Archimedes' principle: when a body is wholly or partly immersed in a fluid, it experiences an upthrust equal to the weight of the fluid displaced."
+    },
+    {
+      "code": "C-L-014",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) State Hooke's law and draw a force–extension graph, marking the elastic limit. (b) A spring extends by 4 cm under a load of 8 N. Find its spring constant and the extension under a 14 N load (within the elastic limit).",
+      "answer_en": "(a) F = kx up to the elastic limit; the graph is a straight line through the origin whose slope is k, then curves beyond the elastic limit. (b) k = F/x = 8/0.04 = 200 N m⁻¹. For F = 14 N, x = F/k = 14/200 = 0.07 m = 7 cm."
+    },
+    {
+      "code": "C-L-015",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Define specific heat capacity and latent heat of vaporisation. (b) Why does steam at 100 °C cause a more severe burn than boiling water at the same temperature?",
+      "answer_en": "(a) See C-S-032 and its analogue — the latent heat of vaporisation is the heat needed to convert 1 kg of liquid into vapour at its boiling point without a temperature change. (b) When steam condenses on the skin it releases its large latent heat of vaporisation (about 2.26 × 10⁶ J kg⁻¹) in addition to cooling from 100 °C. Boiling water releases only the much smaller sensible heat on cooling, so steam causes a worse burn."
+    },
+    {
+      "code": "C-L-016",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) Explain thermal expansion of solids with an example. (b) Calculate the heat needed to raise the temperature of 2 kg of water from 20 °C to 70 °C (c = 4200 J kg⁻¹ K⁻¹).",
+      "answer_en": "(a) On heating, the amplitude of vibration of the atoms increases so the average separation increases and the solid expands. Railway lines are laid with small gaps so that they do not buckle in summer. (b) Q = mcΔθ = 2 × 4200 × 50 = 420 000 J = 4.2 × 10⁵ J."
+    },
+    {
+      "code": "C-L-017",
+      "chapter_no": 9,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Explain conduction, convection and radiation. (b) Why is a vacuum flask able to keep both hot and cold liquids near their original temperature?",
+      "answer_en": "(a) Conduction is heat transfer by molecular vibration without bulk movement (mainly in solids); convection is heat transfer by the actual movement of a heated fluid; radiation is heat transfer by electromagnetic waves and needs no medium. (b) Its double glass walls are silvered to reflect radiation, the space between them is evacuated to stop conduction and convection, and the stopper prevents convection and evaporation at the top. Since all three modes are suppressed, both hot and cold contents change temperature very slowly."
+    },
+    {
+      "code": "C-L-018",
+      "chapter_no": 9,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "(a) What are land and sea breezes? (b) Explain how they are caused.",
+      "answer_en": "(a) A sea breeze blows from sea to land during the day; a land breeze blows from land to sea at night. (b) During the day land heats up faster than the sea, so air over the land rises and cooler air from the sea moves in to replace it, producing a sea breeze. At night the land cools faster; the sea is now relatively warmer, so air over the sea rises and cooler air from the land flows out, producing a land breeze."
+    },
+    {
+      "code": "C-L-019",
+      "chapter_no": 1,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "(a) What is meant by significant figures? (b) Write 0.004 560 and 23 400 (to 3 significant figures) correctly, and explain why significant figures matter in measurement.",
+      "answer_en": "(a) Significant figures are the reliably known digits in a measurement, including the last estimated digit. (b) 0.004 560 has 4 significant figures; 23 400 to 3 significant figures is 2.34 × 10⁴. They matter because they communicate how precise a measurement actually is and limit how many digits a calculated result may honestly claim."
+    },
+    {
+      "code": "C-L-020",
+      "chapter_no": 2,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "(a) Derive the equation v = u + at for uniformly accelerated motion. (b) A bus decelerates uniformly from 15 m s⁻¹ and stops in 6 s. Find its deceleration and the distance travelled.",
+      "answer_en": "(a) By definition a = (v − u)/t. Rearranging gives v = u + at. (b) a = (0 − 15)/6 = −2.5 m s⁻² (a deceleration of 2.5 m s⁻²). Distance s = ½(u + v)t = ½(15 + 0)(6) = 45 m."
+    },
+    {
+      "code": "C-L-021",
+      "chapter_no": 3,
+      "marks": 1,
+      "bloom_level": 2,
+      "difficulty": "medium",
+      "stem_en": "(a) Write Newton's second law in terms of momentum and hence obtain F = ma. (b) A force of 20 N acts on a 5 kg mass initially at rest. Find its acceleration and its speed after 3 s.",
+      "answer_en": "(a) F = Δp/Δt = Δ(mv)/Δt. For constant mass this becomes F = m Δv/Δt = ma. (b) a = F/m = 20/5 = 4 m s⁻². v = u + at = 0 + 4 × 3 = 12 m s⁻¹."
+    },
+    {
+      "code": "C-L-022",
+      "chapter_no": 4,
+      "marks": 1,
+      "bloom_level": 4,
+      "difficulty": "hard",
+      "stem_en": "(a) Define moment arm and explain why a long spanner loosens a tight nut more easily. (b) State what happens to the torque if the force is applied exactly along the line of the moment arm.",
+      "answer_en": "(a) The moment arm is the perpendicular distance from the pivot to the line of action of the force. A longer spanner increases the moment arm, so the same effort produces a much larger torque (τ = F × L) and the nut turns more easily. (b) If the force acts along the line of the moment arm, the perpendicular distance is zero, so the torque is zero and no turning effect is produced."
+    },
+    {
+      "code": "C-L-023",
+      "chapter_no": 5,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "(a) Explain why an artificial satellite does not fall to the Earth. (b) State how the orbital speed of a satellite depends on the radius of its orbit.",
+      "answer_en": "(a) A satellite is in free fall towards the Earth, but it also has a large tangential velocity. The Earth's surface curves away beneath it at the same rate as it falls, so it continuously falls around the Earth instead of into it. (b) The required centripetal force is supplied by gravity, giving v = √(GM/r): the greater the orbital radius, the smaller the orbital speed."
+    },
+    {
+      "code": "C-L-024",
+      "chapter_no": 6,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "(a) Define efficiency and express it as a formula. (b) An electric motor supplies 800 J of useful energy for every 1000 J of electrical energy it consumes. Find its efficiency and the energy wasted.",
+      "answer_en": "(a) Efficiency = (useful output energy ÷ total input energy) × 100%. (b) Efficiency = (800/1000) × 100% = 80%. Energy wasted = 1000 − 800 = 200 J, mostly as heat and sound."
+    },
+    {
+      "code": "C-L-025",
+      "chapter_no": 7,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "hard",
+      "stem_en": "(a) Explain how the pressure of a liquid varies with depth. (b) A water tank has a depth of 3 m. Calculate the pressure at its bottom (ρ = 1000 kg m⁻³, g = 10 N kg⁻¹).",
+      "answer_en": "(a) Pressure at a point in a liquid is given by P = hρg, so it increases linearly with depth because the weight of liquid above the point increases. It is independent of the shape or cross-sectional area of the container. (b) P = 3 × 1000 × 10 = 30 000 Pa = 3.0 × 10⁴ Pa (about 30 kPa)."
+    },
+    {
+      "code": "C-L-026",
+      "chapter_no": 8,
+      "marks": 1,
+      "bloom_level": 3,
+      "difficulty": "medium",
+      "stem_en": "(a) Explain why a clinical thermometer has a narrow bore and a constriction near the bulb. (b) Explain why the wall of a mercury thermometer is made of thin glass.",
+      "answer_en": "(a) The narrow bore makes even a small expansion of mercury produce a large, easily readable movement of the thread; the constriction prevents the mercury from flowing back into the bulb before the reading is taken, so the temperature can be read after removing the thermometer. (b) Thin glass conducts heat quickly from the body to the mercury, so the thermometer responds rapidly and reaches the body temperature in a short time."
+    }
+  ]
+}

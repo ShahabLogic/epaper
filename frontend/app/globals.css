@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'Nastaliq';
+  src: url('/fonts/NotoNastaliqUrdu.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Naskh';
+  src: url('/fonts/NotoNaskhArabic.ttf') format('truetype');
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+body {
+  background: #f6f7f9;
+  color: #111827;
+}
+
+.urdu {
+  font-family: 'Nastaliq', serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.35;
+  font-size: 1.05rem;
+}
+
+.card { @apply bg-white border border-gray-200 rounded-lg; }
+.btn  { @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold transition; }
+.btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed; }
+.btn-ghost { @apply btn border border-gray-300 bg-white hover:bg-gray-50; }
+.input { @apply w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none focus:ring-1 focus:ring-brand-600; }
+.label { @apply block text-xs font-semibold uppercase tracking-wide text-gray-600 mb-1; }
+.badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold; }
+
+/* ---------------------------------------------------------------------------
+   Sticky action bar (A2).
+   Slides up once so its arrival is legible, and not at all for anyone who has
+   asked the OS for reduced motion — a bar that animates in is decoration, and
+   decoration is exactly what that preference is asking us to drop.
+--------------------------------------------------------------------------- */
+@keyframes sticky-rise {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+.sticky-action {
+  animation: sticky-rise 160ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticky-action { animation: none; }
+}

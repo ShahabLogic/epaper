@@ -1,0 +1,6 @@
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0019_mt6_auto_open_drafts -> 0020_urdummlu_options, MEGA production turn Phase 1 (R-77): give the 1,410 UrduMMLU drafts their answer options.
+INFO  [alembic.runtime.migration] Running upgrade 0020_urdummlu_options -> 0021_class_policy_tags, MEGA production turn Phases 2 and 3 (R-76, R-80): class policy and curriculum tags.
+[0020] options written for 1410 drafts; flagged needs_review 0; already had options 0
+[0021] primary pool 6222; needs passage 139; us-benchmark 1712. Class and status unchanged.

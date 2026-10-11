@@ -1,0 +1,9 @@
+head: 0018_marks_guard_and_alignment
+total rows: 1580
+global drafts (school_id NULL, draft): 1431
+drafts all: 1431
+marker rows by status: [('draft', 1431)]
+archived total: 0
+physics9 approved marks: [('long', 9, 26), ('mcq', 1, 50), ('short', 2, 61)]
+marks_original set: 64
+approved total: 137

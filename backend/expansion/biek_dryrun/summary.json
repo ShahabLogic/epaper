@@ -1,0 +1,61 @@
+{
+  "mode": "from-text",
+  "started_at": "2026-10-10T14:16:11.624996+00:00",
+  "write": false,
+  "manifest_fetched": 144,
+  "selected": 0,
+  "skipped": [
+    {
+      "sha8": "c0930349",
+      "board": "BIEK",
+      "year": 2026,
+      "session": null,
+      "doc_type": "model_paper",
+      "source_type": "model_paper",
+      "source_url": "https://biek.edu.pk/ModelPaper/2026/Model%20Paper%202026.pdf",
+      "subject": null,
+      "class_level": null,
+      "chars": 197974,
+      "pages_total": 82,
+      "pages_ok": 77,
+      "pages_unavailable": 5,
+      "reason": "subject not identified"
+    },
+    {
+      "sha8": "a3cd2a04",
+      "board": "BIEK",
+      "year": 2026,
+      "session": null,
+      "doc_type": "model_paper",
+      "source_type": "model_paper",
+      "source_url": "https://biek.edu.pk/ModelPaper/2026/SCI%20GENERAL%20Mathematics-II-NEW-BOOK%20MODEL%20PAPER%202026.pdf",
+      "subject": "Mathematics",
+      "class_level": null,
+      "chars": 7785,
+      "pages_total": 4,
+      "pages_ok": 4,
+      "pages_unavailable": 0,
+      "reason": "class not identified (pass --class-level to set it)"
+    },
+    {
+      "sha8": "908560bd",
+      "board": "BIEK",
+      "year": 2017,
+      "session": null,
+      "doc_type": "model_paper",
+      "source_type": "model_paper",
+      "source_url": "https://biek.edu.pk/ModelPaper/ModelPAPER2017.pdf",
+      "subject": null,
+      "class_level": null,
+      "chars": 105834,
+      "pages_total": 74,
+      "pages_ok": 42,
+      "pages_unavailable": 32,
+      "reason": "subject not identified"
+    }
+  ],
+  "papers": [],
+  "drafts_total": 0,
+  "rejected_total": 0,
+  "provider": "offline"
+}

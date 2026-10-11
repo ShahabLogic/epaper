@@ -1,0 +1,150 @@
+== 1. fresh temp database: /tmp/ui_suite.db
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+============================= test session starts ==============================
+platform linux -- Python 3.13.16, pytest-9.0.3, pluggy-1.6.0
+rootdir: /home/user/backend
+plugins: anyio-4.15.1, platformdirs-4.12.3
+collected 275 items
+
+tests/test_auth_hardening.py ........                                    [  2%]
+tests/test_create_user.py .....                                          [  4%]
+tests/test_export_obligations_single_source.py ..............            [  9%]
+tests/test_migrations.py .......                                         [ 12%]
+tests/test_package_b_cognitive.py ..................                     [ 18%]
+tests/test_school_created_at.py .                                        [ 19%]
+tests/test_slice1.py .........................                           [ 28%]
+tests/test_slice2_tenancy.py ..............                              [ 33%]
+tests/test_slice3_import.py ............                                 [ 37%]
+tests/test_slice4_crud.py ......................                         [ 45%]
+tests/test_slice5_export.py ...............                              [ 51%]
+tests/test_slice5_variants.py ..................                         [ 57%]
+tests/test_slice6_ai.py ...........................                      [ 67%]
+tests/test_slice7_history.py .............                               [ 72%]
+tests/test_slo_certification.py ......                                   [ 74%]
+tests/test_stale_slo_tags.py ...                                         [ 75%]
+tests/test_takedown_end_to_end.py ..........                             [ 79%]
+tests/test_tier_b.py ............                                        [ 83%]
+tests/test_ui_auth_session.py .....                                      [ 85%]
+tests/test_ui_generator.py .............                                 [ 90%]
+tests/test_ui_package_b.py ......FF                                      [ 93%]
+tests/test_ui_question_bank.py ...                                       [ 94%]
+tests/test_ui_takedown_notice.py ....                                    [ 95%]
+tests/test_ui_urdu_fonts.py ............                                 [100%]
+
+=================================== FAILURES ===================================
+_______ test_review_queue_renders_inferred_badges_and_the_untagged_list ________
+
+    @needs_browser
+    def test_review_queue_renders_inferred_badges_and_the_untagged_list():
+        pw, b, page = _browser(width=1366, height=768)
+        try:
+            _login(page, PRINCIPAL)
+            page.goto(f"{UI}/admin/review", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            panel = page.locator("[data-testid=slo-tagging-panel]")
+            assert panel.count() == 1
+            assert "Inferred SLO · not board-certified" in panel.inner_text()
+            badge = page.locator("[data-slo-source=inferred]").first
+            assert badge.get_attribute("title") == INFERRED_TIP
+            assert page.locator("[data-testid=queue-row]").count() > 0
+            page.locator("[data-testid=tab-ambiguous]").click()
+            page.wait_for_timeout(600)
+            assert "Untagged is not the same as wrongly tagged" in panel.inner_text()
+            page.locator("[data-testid=slo-tagging-panel]").screenshot(
+                path=str(BACKEND.parent / "docs/evidence/ui-walk/pkg-b-review-untagged-1366.png"))
+            page.locator("[data-testid=tab-tier_a]").click()
+            page.wait_for_timeout(600)
+>           page.locator("[data-testid=slo-tagging-panel]").screenshot(
+                path=str(BACKEND.parent / "docs/evidence/ui-walk/pkg-b-review-tier-a-1366.png"))
+
+tests/test_ui_package_b.py:164: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py:20007: in screenshot
+    self._sync(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:587: in screenshot
+    return await self._with_element(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:118: in _with_element
+    return await task(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_element_handle.py:352: in screenshot
+    encoded_binary = await self._channel.send(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7fc6fcd47450>
+cb = <function Channel.send.<locals>.<lambda> at 0x7fc6f173c4a0>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        parsed_st = _attach_api_call_information(
+            getattr(task, "__pw_stack__", None) or _capture_stack_trace(),
+            is_internal,
+            title,
+        )
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Locator.screenshot: Target crashed 
+E           Call log:
+E             - taking element screenshot
+E             - waiting for fonts to load...
+E             - fonts loaded
+E             - attempting scroll into view action
+E               - waiting for element to be stable
+
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: Error
+_____ test_generating_with_matching_shows_the_shortfall_on_the_paper_page ______
+
+    @needs_browser
+    def test_generating_with_matching_shows_the_shortfall_on_the_paper_page():
+        """The honest starting state: no tags are committed yet, so every section falls back, and
+        the paper page must say so in words, not leave the teacher to infer it from the numbers."""
+        pw, b, page = _browser()
+        try:
+            _login(page, TEACHER)
+            page.goto(f"{UI}/dashboard", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            page.locator("div[role=radio]", has_text="65 theory").first.click()
+            page.wait_for_timeout(400)
+            page.get_by_label("Match cognitive quotas (SLO)").check()
+            page.wait_for_timeout(300)
+            page.get_by_role("button", name="Generate paper").first.click()
+            page.wait_for_url(lambda u: "/paper/" in u, timeout=60000)
+            page.wait_for_load_state("networkidle")
+            panel = page.locator("[data-testid=cognitive-report]")
+>           assert panel.count() == 1
+E           AssertionError: assert 0 == 1
+E            +  where 0 = count()
+E            +    where count = <Locator frame=<Frame name= url='http://127.0.0.1:3001/paper/4'> selector='[data-testid=cognitive-report]'>.count
+
+tests/test_ui_package_b.py:188: AssertionError
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ui_package_b.py::test_review_queue_renders_inferred_badges_and_the_untagged_list
+FAILED tests/test_ui_package_b.py::test_generating_with_matching_shows_the_shortfall_on_the_paper_page
+============ 2 failed, 273 passed, 6 warnings in 241.48s (0:04:01) =============

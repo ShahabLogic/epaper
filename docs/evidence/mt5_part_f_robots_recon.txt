@@ -1,0 +1,53 @@
+== fbise.edu.pk HTTP 403
+== bisemultan.edu.pk HTTP 200
+<meta http-equiv="Refresh" content="0; url=https://web.bisemultan.edu.pk" />
+
+== bisrawalpindi.edu.pk HTTP 000
+== bisefsd.edu.pk HTTP 403
+== bisesargodha.edu.pk HTTP 404
+== bisegrw.edu.pk HTTP 403
+== bisesahiwal.edu.pk HTTP 403
+== bisebwp.edu.pk HTTP 404
+== bisedgk.edu.pk HTTP 000
+== biek.edu.pk HTTP 200
+User-agent: *
+Disallow: adminit.biek.edu.pk
+
+User-agent: *
+Disallow: institute.biek.edu.pk
+
+User-agent: *
+Disallow: /cgi-bin/
+
+User-agent: *
+Disallow: /aspnet_client/ 
+
+User-agent: *
+Disallow: /database
+
+User-agent: *
+Disallow: /css
+
+User-agent: *
+Disallow: /Results-2020
+
+User-agent: *
+Disallow: /datesheet
+
+
+User-agent: *
+Disallow: /images
+
+
+User-agent: *
+Disallow: /BIEK_Admin
+
+
+fbise.edu.pk home HTTP 403
+bisrawalpindi.edu.pk home HTTP 000
+bisefsd.edu.pk home HTTP 403
+bisesargodha.edu.pk home HTTP 200
+bisegrw.edu.pk home HTTP 403
+bisesahiwal.edu.pk home HTTP 403
+bisebwp.edu.pk home HTTP 200
+bisedgk.edu.pk home HTTP 000

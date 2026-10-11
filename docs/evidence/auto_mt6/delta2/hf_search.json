@@ -1,0 +1,112 @@
+{
+ "Pakistan education": [
+  {
+   "id": "opendoc-pakistan/pakistan-education-statistics",
+   "likes": 1,
+   "tags": []
+  }
+ ],
+ "Urdu MCQ": [
+  {
+   "id": "Abdullah08/Urdu-MCQ-Exam",
+   "likes": 0,
+   "tags": [
+    "license:mit"
+   ]
+  }
+ ],
+ "Urdu math": [
+  {
+   "id": "large-traversaal/math500_urdu_final",
+   "likes": 0,
+   "tags": []
+  },
+  {
+   "id": "azherali/UrduMathReasoning",
+   "likes": 0,
+   "tags": []
+  },
+  {
+   "id": "azherali/UrduMath",
+   "likes": 0,
+   "tags": []
+  },
+  {
+   "id": "nassimjp/UrduMath",
+   "likes": 0,
+   "tags": []
+  }
+ ],
+ "Urdu QA": [
+  {
+   "id": "oddadmix/qaari-0.1-ocr-urdu-news-dataset-small",
+   "likes": 1,
+   "tags": [
+    "license:mit"
+   ]
+  },
+  {
+   "id": "Redgerd/roman-urdu-alpaca-qa-mix",
+   "likes": 0,
+   "tags": [
+    "license:apache-2.0"
+   ]
+  },
+  {
+   "id": "Qasim522/Roman-Urdu-Parl-split",
+   "likes": 0,
+   "tags": [
+    "license:apache-2.0",
+    "urdu"
+   ]
+  },
+  {
+   "id": "hassan7272/urdu-finance-qa",
+   "likes": 0,
+   "tags": [
+    "urdu",
+    "pakistan"
+   ]
+  },
+  {
+   "id": "Safwanahmad619/adaption-urdu-agri-qa",
+   "likes": 0,
+   "tags": []
+  },
+  {
+   "id": "Safwanahmad619/adaption-urdu-agri-qa-v1",
+   "likes": 0,
+   "tags": []
+  },
+  {
+   "id": "mariasaif20/Urdu_MultiHop_QA",
+   "likes": 0,
+   "tags": [
+    "license:mit"
+   ]
+  }
+ ],
+ "Urdu grade school": [],
+ "Punjab education": [],
+ "Urdu cultural reasoning": [
+  {
+   "id": "abdullah693/adaption-urdu-edu-cultural-reasoning",
+   "likes": 0,
+   "tags": [
+    "license:cc-by-sa-4.0",
+    "urdu"
+   ]
+  },
+  {
+   "id": "nassimjp/adaption-urdu-edu-cultural-reasoning",
+   "likes": 0,
+   "tags": [
+    "license:cc-by-sa-4.0",
+    "urdu"
+   ]
+  }
+ ],
+ "Pakistan exam": [],
+ "Urdu question answering": [],
+ "Pakistan curriculum": []
+}

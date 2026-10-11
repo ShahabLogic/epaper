@@ -1,0 +1,47 @@
+<html><head><meta charset='utf-8'><style>
+body{background:#0b1020;color:#d7e2ff;font:14px/1.45 monospace;padding:24px;width:1100px}
+h3{color:#8fb4ff;font:600 15px sans-serif;margin:18px 0 6px}
+pre{background:#111a33;padding:12px;border-radius:6px;white-space:pre-wrap;color:#e8eeff}
+</style></head><body><h2 style='font:700 18px sans-serif;color:#fff'>Production guard — uvicorn startup output</h2><h3>A. JWT_SECRET=changeme (APP_ENV=production)</h3><pre>  File &quot;/usr/local/lib/python3.13/contextlib.py&quot;, line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/home/user/backend/app/main.py&quot;, line 58, in lifespan
+    check_secrets()
+    ~~~~~~~~~~~~~^^
+  File &quot;/home/user/backend/app/startup_guard.py&quot;, line 35, in check_secrets
+    raise UnsafeProductionConfig(
+    ...&lt;2 lines&gt;...
+    )
+app.startup_guard.UnsafeProductionConfig: APP_ENV=production but JWT_SECRET is the development key or shorter than 32 characters. Set a random JWT_SECRET of at least 32 characters.
+ERROR:    Application startup failed. Exiting.</pre><h3>B. Database still holds a seed account with a dev password</h3><pre>  File &quot;/usr/local/lib/python3.13/contextlib.py&quot;, line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/home/user/backend/app/main.py&quot;, line 60, in lifespan
+    check_database_passwords(db)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File &quot;/home/user/backend/app/startup_guard.py&quot;, line 67, in check_database_passwords
+    raise UnsafeProductionConfig(
+    ...&lt;2 lines&gt;...
+    )
+app.startup_guard.UnsafeProductionConfig: APP_ENV=production but account super@paperdesk.pk still has a known development password. Change it before starting the server.
+ERROR:    Application startup failed. Exiting.</pre><h3>C. python -m app.seed with dev default passwords</h3><pre>        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        TEACHER_EMAIL: TEACHER_PASSWORD, STUDENT_EMAIL: STUDENT_PASSWORD,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        OTHER_TEACHER_EMAIL: OTHER_TEACHER_PASSWORD,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+  File &quot;/home/user/backend/app/startup_guard.py&quot;, line 51, in check_seed_passwords
+    raise UnsafeProductionConfig(
+    ...&lt;2 lines&gt;...
+    )
+app.startup_guard.UnsafeProductionConfig: APP_ENV=production and the password for seed account super@paperdesk.pk is a known development password. Choose another.</pre><h3>D. Positive control: strong secret, non-default passwords, server starts</h3><pre>INFO:     Started server process [11081]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8124 (Press CTRL+C to quit)
+INFO:     127.0.0.1:43170 - &quot;GET /api/config HTTP/1.1&quot; 200 OK
+INFO:     127.0.0.1:43174 - &quot;GET /api/config HTTP/1.1&quot; 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11081]</pre></body></html>

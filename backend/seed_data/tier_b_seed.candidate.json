@@ -1,0 +1,593 @@
+{
+  "dataset": "MBZUAI/UrduMMLU — Tier B slice (third-party MCQ sites)",
+  "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "ingested_at": "2026-10-07T16:39:23+00:00",
+  "generated_by": "scripts/build_seed.py --tier-b (Tier B slice: QUARANTINED — exposed only via the per-school toggle)",
+  "count": 12,
+  "pool_size_upstream": 24788,
+  "pool_size_source_occurrences": 25282,
+  "upstream_sources": [
+    "Ustad 360"
+  ],
+  "sha256_of_slice": "b2187d0cb5bda0c2e0eb685c85c7264348850bc0bf43e2aaa4cd932aa85a49a9",
+  "items": [
+    {
+      "code": "TB-04612",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "مندرجہ ذیل میں سے ایک جوہری توانائی کا لازمی جزو ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "سیسہ",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "لوہا",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "سونا",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "یورینیم",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04613",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "200 مائیکرو سیکنڈز کا وقفہ مساوی ہے",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2 s",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2 x 10^-6 s",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.02 s",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "2 x 10^-4 s",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04614",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "جسم کی اپنے محور کے گرد حرکت کہلاتی ہے",
+      "options": [
+        {
+          "label": "A",
+          "text": "لینیئر موشن",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "روٹیٹری موشن",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "سرکلر موشن",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "رینڈم موشن",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04615",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ہیڈ ٹو ٹیل رول سے فورسز کی تعداد جنہیں جمع کیا جا سکتا ہے",
+      "options": [
+        {
+          "label": "A",
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "3",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "کوئی بھی تعداد",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04616",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "زمین کی گریوی ٹیشنل فورس غائب ہو جاتی ہے",
+      "options": [
+        {
+          "label": "A",
+          "text": "لامتناہی فاصلے پر",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "6400 کلو میٹر",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "1000 کلو میٹر",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "42300 کلو میٹر",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04617",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ورک صفر ہو گا جب فورس اور فاصلے کے درمیان زاویہ ہو گا :",
+      "options": [
+        {
+          "label": "A",
+          "text": "60°",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "90°",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "45°",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "180°",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04618",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ورک کرنے کی شرح کو کہتے ہیں",
+      "options": [
+        {
+          "label": "A",
+          "text": "ٹارک",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "پاور",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "انرجی",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "مومینٹم",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04619",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "سسٹم انٹرنیشنل میں پریشر کا یونٹ پاسکل ہے اور ایک پاسکل برابر ہوتا ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "10^3 Nm^-2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "10^2 Nm^-2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "1 Nm^-2",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "10^4 Nm^-2",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04620",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کون سا میٹریل زیادہ حرارتِ مخصوصہ کا حامل ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "پانی",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "برف",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "مرکری",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "کاپر",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04621",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "200 μs مائیکرو سیکنڈ کا وقفہ مساوی ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 x 10−4 s",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "0.02 s",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.2 s",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "2 x 10−6 s",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04622",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک ٹرین 36Kmh−1 کی سپیڈ سے حرکت کر رہی ہے ۔ ms−1 میں اس کی سپیڈ ہوگی :",
+      "options": [
+        {
+          "label": "A",
+          "text": "10ms−1",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "20ms−1",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "30ms−1",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "25ms−1",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    },
+    {
+      "code": "TB-04623",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 8,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک لڑکا چلتی ہوئی بس میں سے چھلانگ لگاتا ہے ۔ اس کے کس طرف گرنے کا خطرہ ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "حرکت کی مخالف سمت میں",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "حرکت کی سمت میں",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "چلتی ہوئی بس کی طرف",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "بس سے دور",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: Ustad 360 (third-party, not board-verified)",
+      "ingested_at": "2026-10-07T16:39:23+00:00",
+      "source_type": "imported",
+      "status": "quarantined",
+      "tier": "B",
+      "upstream_source_name": "Ustad 360",
+      "upstream_source_url": "https://www.ustad360.com",
+      "board": null,
+      "year": null
+    }
+  ]
+}

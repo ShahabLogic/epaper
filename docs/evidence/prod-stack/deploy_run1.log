@@ -1,0 +1,211 @@
+== 1. build the API and web images
+#0 building with "default" instance using docker driver
+
+#1 [fastapi internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.67kB done
+#1 DONE 0.0s
+
+#2 [fastapi] resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.3s
+
+#3 [fastapi] docker-image://docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
+#3 CACHED
+
+#1 [fastapi internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.67kB done
+#1 DONE 0.0s
+
+#4 [fastapi internal] load build definition from Dockerfile
+#4 DONE 0.0s
+
+#5 [fastapi internal] load metadata for docker.io/library/python:3.12-slim
+#5 DONE 0.0s
+
+#6 [fastapi internal] load .dockerignore
+#6 transferring context: 135B done
+#6 DONE 0.0s
+
+#7 [fastapi build 1/4] FROM docker.io/library/python:3.12-slim
+#7 DONE 0.0s
+
+#8 [fastapi internal] load build context
+#8 transferring context: 3.84kB done
+#8 DONE 0.0s
+
+#9 [fastapi runtime  9/10] COPY seed_data ./seed_data
+#9 CACHED
+
+#10 [fastapi runtime  7/10] COPY migrations ./migrations
+#10 CACHED
+
+#11 [fastapi runtime  5/10] WORKDIR /app
+#11 CACHED
+
+#12 [fastapi runtime  3/10] RUN groupadd --system --gid 10001 paperdesk  && useradd --system --uid 10001 --gid paperdesk --home-dir /app --shell /usr/sbin/nologin paperdesk
+#12 CACHED
+
+#13 [fastapi runtime  4/10] COPY --from=build /opt/venv /opt/venv
+#13 CACHED
+
+#14 [fastapi runtime  2/10] RUN apt-get update  && apt-get install -y --no-install-recommends       libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libharfbuzz-subset0       libfontconfig1 libffi8 shared-mime-info fonts-dejavu-core  && rm -rf /var/lib/apt/lists/*
+#14 CACHED
+
+#15 [fastapi runtime  8/10] COPY app ./app
+#15 CACHED
+
+#16 [fastapi build 2/4] RUN python -m venv /opt/venv
+#16 CACHED
+
+#17 [fastapi build 4/4] RUN /opt/venv/bin/pip install --no-compile -r /tmp/requirements.txt
+#17 CACHED
+
+#18 [fastapi build 3/4] COPY requirements.txt /tmp/requirements.txt
+#18 CACHED
+
+#19 [fastapi runtime  6/10] COPY alembic.ini ./
+#19 CACHED
+
+#20 [fastapi runtime 10/10] COPY scripts/create_user_entry.sh /usr/local/bin/create-user
+#20 CACHED
+
+#21 [fastapi] exporting to image
+#21 exporting layers done
+#21 writing image sha256:a1262ccac171b5340fd536bea6781da39912f52bfb20aa2b8c30279b877c0b3e done
+#21 naming to docker.io/library/paperdesk-api:local done
+#21 DONE 0.0s
+
+#22 [nextjs internal] load build definition from Dockerfile
+#22 transferring dockerfile: 1.24kB done
+#22 DONE 0.0s
+
+#2 [nextjs] resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.4s
+
+#22 [nextjs internal] load build definition from Dockerfile
+#22 transferring dockerfile: 1.24kB done
+#22 DONE 0.0s
+
+#3 [nextjs] docker-image://docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
+#3 CACHED
+
+#23 [nextjs internal] load build definition from Dockerfile
+#23 DONE 0.0s
+
+#24 [nextjs internal] load metadata for docker.io/library/node:20-slim
+#24 DONE 0.0s
+
+#25 [nextjs internal] load .dockerignore
+#25 transferring context: 110B done
+#25 DONE 0.0s
+
+#26 [nextjs build 1/6] FROM docker.io/library/node:20-slim
+#26 DONE 0.0s
+
+#27 [nextjs internal] load build context
+#27 transferring context: 2.50kB done
+#27 DONE 0.0s
+
+#28 [nextjs build 5/6] COPY . .
+#28 CACHED
+
+#29 [nextjs build 6/6] RUN npm run build
+#29 CACHED
+
+#30 [nextjs runtime 5/6] COPY --from=build --chown=paperdesk:paperdesk /app/.next/static ./.next/static
+#30 CACHED
+
+#31 [nextjs runtime 4/6] COPY --from=build --chown=paperdesk:paperdesk /app/.next/standalone ./
+#31 CACHED
+
+#32 [nextjs build 3/6] COPY package.json package-lock.json ./
+#32 CACHED
+
+#33 [nextjs build 4/6] RUN npm ci --no-audit --no-fund
+#33 CACHED
+
+#34 [nextjs runtime 3/6] RUN groupadd --system --gid 10001 paperdesk  && useradd --system --uid 10001 --gid paperdesk --home-dir /app --shell /usr/sbin/nologin paperdesk
+#34 CACHED
+
+#35 [nextjs build 2/6] WORKDIR /app
+#35 CACHED
+
+#36 [nextjs runtime 6/6] COPY --from=build --chown=paperdesk:paperdesk /app/public ./public
+#36 CACHED
+
+#37 [nextjs] exporting to image
+#37 exporting layers done
+#37 writing image sha256:5d280705ed1ec57f3d3c3e7982ff0f1b1cbb6e02580ef46c4932aace73a1b715 done
+#37 naming to docker.io/library/paperdesk-web:local done
+#37 DONE 0.0s
+== 2. start the database and wait until it is healthy
+ Network paperdesk_internal  Creating
+ Network paperdesk_internal  Created
+ Volume "paperdesk_caddy_data"  Creating
+ Volume "paperdesk_caddy_data"  Created
+ Volume "paperdesk_caddy_config"  Creating
+ Volume "paperdesk_caddy_config"  Created
+ Volume "paperdesk_pgdata"  Creating
+ Volume "paperdesk_pgdata"  Created
+ Container paperdesk-postgres-1  Creating
+ Container paperdesk-postgres-1  Created
+ Container paperdesk-postgres-1  Starting
+ Container paperdesk-postgres-1  Started
+ Container paperdesk-postgres-1  Waiting
+ Container paperdesk-postgres-1  Healthy
+== 3. migrate the database with the NEW code (before the new containers start)
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_slice1_baseline, Slice 1 baseline — the schema as it stood before multi-tenancy.
+INFO  [alembic.runtime.migration] Running upgrade 0001_slice1_baseline -> 0002_slice2_multitenancy, Slice 2 — multi-tenancy: schools, roles, invitations, audit, and school_id.
+INFO  [alembic.runtime.migration] Running upgrade 0002_slice2_multitenancy -> 0003_tier_b_pool, Tier B question pool + real board sub-question baskets.
+INFO  [alembic.runtime.migration] Running upgrade 0003_tier_b_pool -> 0004_import_fields, Import fields: session + tags on questions.
+INFO  [alembic.runtime.migration] Running upgrade 0004_import_fields -> 0005_review_and_slos, Slice 4 — question-bank CRUD, the flag/review queue, and SLO tagging.
+INFO  [alembic.runtime.migration] Running upgrade 0005_review_and_slos -> 0006_paper_variants, Slice 5 — A–Z anti-cheating variants.
+INFO  [alembic.runtime.migration] Running upgrade 0006_paper_variants -> 0007_ai_generation, Slice 6 — AI question generation, behind an approval gate.
+INFO  [alembic.runtime.migration] Running upgrade 0007_ai_generation -> 0008_takedown, Slice 2.5 — the takedown mechanism.
+INFO  [alembic.runtime.migration] Running upgrade 0008_takedown -> 0009_slo_tagging, Package B — tag provenance, cognitive quotas, and the tagging review queue.
+INFO  [alembic.runtime.migration] Running upgrade 0009_slo_tagging -> 0010_history_and_duplicates, Slice 7 — paper version history, near-duplicate decisions, and the takedown audit guard.
+INFO  [alembic.runtime.migration] Running upgrade 0010_history_and_duplicates -> 0011_school_created_at, Backfill schools.created_at where a row was inserted without a timestamp.
+INFO  [alembic.runtime.migration] Running upgrade 0011_school_created_at -> 0012_slo_certifications, Slice 8 — per-school certification of inferred SLO tags.
+== 4. start or replace every service
+ Container paperdesk-postgres-1  Running
+ Container paperdesk-backup-1  Creating
+ Container paperdesk-fastapi-1  Creating
+ Container paperdesk-fastapi-1  Created
+ Container paperdesk-nextjs-1  Creating
+ Container paperdesk-backup-1  Created
+ Container paperdesk-nextjs-1  Created
+ Container paperdesk-caddy-1  Creating
+ Container paperdesk-caddy-1  Created
+ Container paperdesk-postgres-1  Waiting
+ Container paperdesk-postgres-1  Waiting
+ Container paperdesk-postgres-1  Healthy
+ Container paperdesk-backup-1  Starting
+ Container paperdesk-postgres-1  Healthy
+ Container paperdesk-fastapi-1  Starting
+ Container paperdesk-fastapi-1  Started
+ Container paperdesk-nextjs-1  Starting
+ Container paperdesk-backup-1  Started
+ Container paperdesk-nextjs-1  Started
+ Container paperdesk-caddy-1  Starting
+ Container paperdesk-caddy-1  Started
+ Container paperdesk-fastapi-1  Waiting
+ Container paperdesk-nextjs-1  Waiting
+ Container paperdesk-caddy-1  Waiting
+ Container paperdesk-backup-1  Waiting
+ Container paperdesk-postgres-1  Waiting
+ Container paperdesk-caddy-1  Healthy
+ Container paperdesk-backup-1  Healthy
+ Container paperdesk-postgres-1  Healthy
+ Container paperdesk-nextjs-1  Healthy
+ Container paperdesk-fastapi-1  Healthy
+== 5. health check: /api/health must return 200 within 30s
+== 6. public health check: https://localhost/api/health
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+deploy: public health check failed (Caddy, DNS or certificate).
+EXIT=1

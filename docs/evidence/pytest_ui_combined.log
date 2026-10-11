@@ -1,0 +1,117 @@
+== 1. fresh temp database: /tmp/ui_suite.db
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+.........................................................F..F......F.... [ 90%]
+.FFFF.FF                                                                 [100%]
+=================================== FAILURES ===================================
+_______ test_review_queue_renders_inferred_badges_and_the_untagged_list ________
+tests/test_ui_package_b.py:160: in test_review_queue_renders_inferred_badges_and_the_untagged_list
+    page.locator("[data-testid=slo-tagging-panel]").screenshot(
+.venv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:20007: in screenshot
+    self._sync(
+.venv/lib/python3.13/site-packages/playwright/_impl/_locator.py:587: in screenshot
+    return await self._with_element(
+.venv/lib/python3.13/site-packages/playwright/_impl/_locator.py:118: in _with_element
+    return await task(
+.venv/lib/python3.13/site-packages/playwright/_impl/_element_handle.py:352: in screenshot
+    encoded_binary = await self._channel.send(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Locator.screenshot: Target crashed 
+E   Call log:
+E     - taking element screenshot
+E     - waiting for fonts to load...
+E     - fonts loaded
+E     - attempting scroll into view action
+E       - waiting for element to be stable
+_________________ test_a_teacher_who_can_duplicate_is_told_how _________________
+tests/test_ui_question_bank.py:136: in test_a_teacher_who_can_duplicate_is_told_how
+    assert banners, (
+E   AssertionError: no shared-content banner on /question-bank. With 137 shared rows and no Edit button, the bank gives a teacher no way to know that duplicating is the route to an editable copy.
+E   assert []
+___________ test_withdrawn_item_shows_the_notice_on_the_paper_screen ___________
+tests/test_ui_takedown_notice.py:123: in test_withdrawn_item_shows_the_notice_on_the_paper_screen
+    page.wait_for_selector("[data-testid=content-removed]", timeout=30000)
+.venv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9061: in wait_for_selector
+    self._sync(
+.venv/lib/python3.13/site-packages/playwright/_impl/_page.py:429: in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.13/site-packages/playwright/_impl/_frame.py:395: in wait_for_selector
+    await self._channel.send(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("[data-testid=content-removed]") to be visible
+_______ test_every_urdu_element_on_the_question_bank_renders_in_nastaliq _______
+tests/test_ui_urdu_fonts.py:256: in test_every_urdu_element_on_the_question_bank_renders_in_nastaliq
+    assert scan["total"] > 0, "no Urdu content on the page — seed is wrong"
+E   AssertionError: no Urdu content on the page — seed is wrong
+E   assert 0 > 0
+__________ test_urdu_option_text_measures_the_same_as_urdu_stem_text ___________
+tests/test_ui_urdu_fonts.py:286: in test_urdu_option_text_measures_the_same_as_urdu_stem_text
+    assert m, "expected both a Urdu stem (p.urdu) and a Urdu option (li span.urdu)"
+E   AssertionError: expected both a Urdu stem (p.urdu) and a Urdu option (li span.urdu)
+E   assert None
+_________ test_sharing_the_detector_did_not_regress_the_paper_preview __________
+tests/test_ui_urdu_fonts.py:326: in test_sharing_the_detector_did_not_regress_the_paper_preview
+    assert scan["total"] > 0, "paper preview shows no Urdu — wrong pattern or seed"
+E   AssertionError: paper preview shows no Urdu — wrong pattern or seed
+E   assert 0 > 0
+_______ test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq ________
+tests/test_ui_urdu_fonts.py:360: in test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq
+    assert scan["total"] > 0, "no Urdu on the paper screen — seed is wrong"
+E   AssertionError: no Urdu on the paper screen — seed is wrong
+E   assert 0 > 0
+__________ test_the_nastaliq_font_file_actually_loads_in_the_browser ___________
+tests/test_ui_urdu_fonts.py:400: in test_the_nastaliq_font_file_actually_loads_in_the_browser
+    assert "loaded" in state["faces"], f"Nastaliq @font-face did not load: {state['faces']}"
+E   AssertionError: Nastaliq @font-face did not load: ['unloaded']
+E   assert 'loaded' in ['unloaded']
+___ test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen ___
+tests/test_ui_urdu_fonts.py:413: in test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen
+    page.goto(f"{UI}/paper/{pid}", wait_until="networkidle")
+.venv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9903: in goto
+    self._sync(
+.venv/lib/python3.13/site-packages/playwright/_impl/_page.py:562: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.13/site-packages/playwright/_impl/_frame.py:157: in goto
+    await self._channel.send(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+.venv/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+E   Call log:
+E     - navigating to "http://127.0.0.1:3001/paper/5", waiting until "networkidle"
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ui_package_b.py::test_review_queue_renders_inferred_badges_and_the_untagged_list
+FAILED tests/test_ui_question_bank.py::test_a_teacher_who_can_duplicate_is_told_how
+FAILED tests/test_ui_takedown_notice.py::test_withdrawn_item_shows_the_notice_on_the_paper_screen
+FAILED tests/test_ui_urdu_fonts.py::test_every_urdu_element_on_the_question_bank_renders_in_nastaliq
+FAILED tests/test_ui_urdu_fonts.py::test_urdu_option_text_measures_the_same_as_urdu_stem_text
+FAILED tests/test_ui_urdu_fonts.py::test_sharing_the_detector_did_not_regress_the_paper_preview
+FAILED tests/test_ui_urdu_fonts.py::test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq
+FAILED tests/test_ui_urdu_fonts.py::test_the_nastaliq_font_file_actually_loads_in_the_browser
+FAILED tests/test_ui_urdu_fonts.py::test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen
+9 failed, 71 passed, 2 warnings in 842.39s (0:14:02)

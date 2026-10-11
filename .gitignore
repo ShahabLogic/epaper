@@ -1,0 +1,64 @@
+# ---- secrets and local configuration (keep *.env.example) ----
+.env
+.env.*
+*.env
+deploy/.env*
+frontend/.env.local
+backend/.env.*
+frontend/.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+.vercel/
+
+# ---- databases and backups (the bank lives in the owner's database, never in git) ----
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.dump
+backups/
+backend/backups/
+backend/exports/
+bundles/
+
+# ---- sensitive source data (board PDFs, OCR output, processed board-sourced CSVs) ----
+data/raw/
+data/ocr/
+data/processed/
+
+# ---- dependencies and build output ----
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.next/
+.next-*/
+.next_build.log
+frontend/.npm_ci.log
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+dist/
+build/
+coverage/
+
+# ---- sandbox and tool state (the repo root is the home directory in this workspace) ----
+.cache/
+.config/
+.npm/
+.local/
+.arena/
+.sudo_as_admin_successful
+.bash_history
+.lesshst
+
+# ---- editors and OS ----
+.DS_Store
+*.swp
+.idea/
+.vscode/

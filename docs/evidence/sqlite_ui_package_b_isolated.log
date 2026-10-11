@@ -1,0 +1,10 @@
+== 1. fresh temp database: /tmp/ui_suite.db
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+........                                                                 [100%]
+8 passed in 34.06s
+EXIT=0

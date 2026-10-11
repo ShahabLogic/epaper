@@ -1,0 +1,22 @@
+{
+  "result": {
+    "documents_added": 147,
+    "already_indexed": 0,
+    "pages_indexed": 1021,
+    "pages_unavailable": 290,
+    "documents_missing_ocr": 0
+  },
+  "stats": {
+    "documents": 147,
+    "excluded_documents": 3,
+    "searchable_documents": 144,
+    "pages_searchable": 731,
+    "pages_text_unavailable": 290,
+    "documents_by_board": {
+      "BIEK": 3,
+      "BISE Multan": 141
+    },
+    "search_engine": "sqlite_fts5"
+  },
+  "rows": 147
+}

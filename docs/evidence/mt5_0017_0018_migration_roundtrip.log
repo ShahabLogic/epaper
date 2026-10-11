@@ -1,0 +1,63 @@
+$ upgrade head
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0016_ustad_retag_source_note -> 0017_mt5_urdummlu_drafts, MEGA-TURN #5 Part B: bring the 1,431 pending drafts into the owner's database.
+INFO  [alembic.runtime.migration] Running upgrade 0017_mt5_urdummlu_drafts -> 0018_marks_guard_and_alignment, MEGA-TURN #5 R-66: marks guard columns, and alignment of Class 9 Physics marks to the governing pattern.
+[0017] restored 0 archived marker drafts; inserted 1431; skipped duplicates 0; skipped excluded upstream 0
+[0018] aligned 64 Class 9 Physics rows to PB-BISE-C9-PHY
+head: 0018_marks_guard_and_alignment
+total rows: 1580
+global drafts (school_id NULL, draft): 1431
+drafts all: 1431
+marker rows by status: [('draft', 1431)]
+archived total: 0
+physics9 approved marks: [('long', 9, 26), ('mcq', 1, 50), ('short', 2, 61)]
+marks_original set: 64
+approved total: 137
+== DOWNGRADE 0018
+$ downgrade -1
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0018_marks_guard_and_alignment -> 0017_mt5_urdummlu_drafts, MEGA-TURN #5 R-66: marks guard columns, and alignment of Class 9 Physics marks to the governing pattern.
+[0018 downgrade] restored marks on 64 rows
+head: 0017_mt5_urdummlu_drafts
+total rows: 1580
+global drafts (school_id NULL, draft): 1431
+drafts all: 1431
+marker rows by status: [('draft', 1431)]
+archived total: 0
+physics9 approved marks: [('long', 1, 26), ('mcq', 1, 50), ('short', 1, 38), ('short', 2, 23)]
+marks_original set: col absent
+approved total: 137
+== DOWNGRADE 0017
+$ downgrade -1
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0017_mt5_urdummlu_drafts -> 0016_ustad_retag_source_note, MEGA-TURN #5 Part B: bring the 1,431 pending drafts into the owner's database.
+[0017 downgrade] archived 1431 marker drafts (nothing deleted)
+head: 0016_ustad_retag_source_note
+total rows: 1580
+global drafts (school_id NULL, draft): 0
+drafts all: 0
+marker rows by status: [('archived', 1431)]
+archived total: 1431
+physics9 approved marks: [('long', 1, 26), ('mcq', 1, 50), ('short', 1, 38), ('short', 2, 23)]
+marks_original set: col absent
+approved total: 137
+== UPGRADE head again
+$ upgrade head
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0016_ustad_retag_source_note -> 0017_mt5_urdummlu_drafts, MEGA-TURN #5 Part B: bring the 1,431 pending drafts into the owner's database.
+INFO  [alembic.runtime.migration] Running upgrade 0017_mt5_urdummlu_drafts -> 0018_marks_guard_and_alignment, MEGA-TURN #5 R-66: marks guard columns, and alignment of Class 9 Physics marks to the governing pattern.
+[0017] restored 1431 archived marker drafts; inserted 0; skipped duplicates 1431; skipped excluded upstream 0
+[0018] aligned 64 Class 9 Physics rows to PB-BISE-C9-PHY
+head: 0018_marks_guard_and_alignment
+total rows: 1580
+global drafts (school_id NULL, draft): 1431
+drafts all: 1431
+marker rows by status: [('draft', 1431)]
+archived total: 0
+physics9 approved marks: [('long', 9, 26), ('mcq', 1, 50), ('short', 2, 61)]
+marks_original set: 64
+approved total: 137

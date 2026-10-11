@@ -1,0 +1,100 @@
+.............................................................s.......... [ 24%]
+...F.................................................................... [ 48%]
+.....................F.................................................. [ 72%]
+.....................................................................F.. [ 96%]
+.........                                                                [100%]
+=================================== FAILURES ===================================
+___________________ test_0017_0018_round_trip_preserves_data ___________________
+
+db_path = '/tmp/tmp0bm7ocue.db'
+
+    def test_0017_0018_round_trip_preserves_data(db_path):
+        url = f"sqlite:///{db_path}"
+        cfg = _config(url)
+        command.upgrade(cfg, "0016_ustad_retag_source_note")
+        _seed_pre_0017(db_path)
+        expected = len(json.loads(DATA.read_text(encoding="utf-8"))["rows"])
+        assert expected == 1431
+    
+        # upgrade to head: 1,431 global drafts land, and the seeded short item is aligned 1 -> 2
+        command.upgrade(cfg, "head")
+>       assert _q(db_path, "SELECT COUNT(*) FROM questions WHERE status='draft' AND school_id IS NULL")[0][0] == expected
+E       assert 9504 == 1431
+
+tests/test_mt5_migrations.py:83: AssertionError
+----------------------------- Captured stdout call -----------------------------
+[0017] restored 0 archived marker drafts; inserted 1431; skipped duplicates 0; skipped excluded upstream 0
+[0018] aligned 1 Class 9 Physics rows to PB-BISE-C9-PHY
+[0019] restored 0 downgraded drafts; inserted 8073 drafts; options written 7230; skipped duplicates 0; skipped excluded upstream 0
+----------------------------- Captured stderr call -----------------------------
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_slice1_baseline, Slice 1 baseline — the schema as it stood before multi-tenancy.
+INFO  [alembic.runtime.migration] Running upgrade 0001_slice1_baseline -> 0002_slice2_multitenancy, Slice 2 — multi-tenancy: schools, roles, invitations, audit, and school_id.
+INFO  [alembic.runtime.migration] Running upgrade 0002_slice2_multitenancy -> 0003_tier_b_pool, Tier B question pool + real board sub-question baskets.
+INFO  [alembic.runtime.migration] Running upgrade 0003_tier_b_pool -> 0004_import_fields, Import fields: session + tags on questions.
+INFO  [alembic.runtime.migration] Running upgrade 0004_import_fields -> 0005_review_and_slos, Slice 4 — question-bank CRUD, the flag/review queue, and SLO tagging.
+INFO  [alembic.runtime.migration] Running upgrade 0005_review_and_slos -> 0006_paper_variants, Slice 5 — A–Z anti-cheating variants.
+INFO  [alembic.runtime.migration] Running upgrade 0006_paper_variants -> 0007_ai_generation, Slice 6 — AI question generation, behind an approval gate.
+INFO  [alembic.runtime.migration] Running upgrade 0007_ai_generation -> 0008_takedown, Slice 2.5 — the takedown mechanism.
+INFO  [alembic.runtime.migration] Running upgrade 0008_takedown -> 0009_slo_tagging, Package B — tag provenance, cognitive quotas, and the tagging review queue.
+INFO  [alembic.runtime.migration] Running upgrade 0009_slo_tagging -> 0010_history_and_duplicates, Slice 7 — paper version history, near-duplicate decisions, and the takedown audit guard.
+INFO  [alembic.runtime.migration] Running upgrade 0010_history_and_duplicates -> 0011_school_created_at, Backfill schools.created_at where a row was inserted without a timestamp.
+INFO  [alembic.runtime.migration] Running upgrade 0011_school_created_at -> 0012_slo_certifications, Slice 8 — per-school certification of inferred SLO tags.
+INFO  [alembic.runtime.migration] Running upgrade 0012_slo_certifications -> 0013_urdummlu_dataset_source_type, Relabel the 50 seeded UrduMMLU Tier A questions from source_type 'past_paper' to 'dataset'.
+INFO  [alembic.runtime.migration] Running upgrade 0013_urdummlu_dataset_source_type -> 0014_pdf_library, PDF library tables: pdf_files and pdf_pages (Phase C).
+INFO  [alembic.runtime.migration] Running upgrade 0014_pdf_library -> 0015_topic_and_saved_searches, Phase D: questions.topic and saved searches.
+INFO  [alembic.runtime.migration] Running upgrade 0015_topic_and_saved_searches -> 0016_ustad_retag_source_note, MEGA-TURN #5 (R-59): stop folding Ustad 360 rows into the UrduMMLU count.
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0016_ustad_retag_source_note -> 0017_mt5_urdummlu_drafts, MEGA-TURN #5 Part B: bring the 1,431 pending drafts into the owner's database.
+INFO  [alembic.runtime.migration] Running upgrade 0017_mt5_urdummlu_drafts -> 0018_marks_guard_and_alignment, MEGA-TURN #5 R-66: marks guard columns, and alignment of Class 9 Physics marks to the governing pattern.
+INFO  [alembic.runtime.migration] Running upgrade 0018_marks_guard_and_alignment -> 0019_mt6_auto_open_drafts, MEGA-TURN 6 (autonomous) Phase 5: bring open-licence dataset candidates into the bank as drafts.
+___________ test_imported_rows_wear_the_school_badge_and_are_usable ____________
+
+client = <starlette.testclient.TestClient object at 0x7f8b8bf42470>
+db = <sqlalchemy.orm.session.Session object at 0x7f8b90c43f20>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTY5MzEsImV4cCI6MTc5MTY4NTczMX0.7j6gvnkBtw21s42RDDqGz_WJjtSdL-bQX_OPVkf0F3U'}
+
+    def test_imported_rows_wear_the_school_badge_and_are_usable(client, db, teacher):
+        r = client.get("/api/questions?limit=1000", headers=teacher)
+        imported = [q for q in r.json() if q["source_type"] == "teacher_imported"]
+>       assert imported, "the import above must be visible in the bank"
+E       AssertionError: the import above must be visible in the bank
+E       assert []
+
+tests/test_slice3_import.py:286: AssertionError
+_____________________ test_tier_b_visible_to_teachers_only _____________________
+
+client = <starlette.testclient.TestClient object at 0x7f8b8bab6be0>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTY5NjUsImV4cCI6MTc5MTY4NTc2NX0.MhAcdyubCU994BeGFy_K3kWyNLMBd-khDVRxQMvh828'}
+student = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0IiwiZW1haWwiOiJzdHVkZW50QHNjaG9vbC5wayIsInJ...VkZW50Iiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTY5NjUsImV4cCI6MTc5MTY4NTc2NX0.W3r6Zlbw95RobNXXkd1ghLN-Grw6ayighAZm3xZxU6o'}
+
+    def test_tier_b_visible_to_teachers_only(client, teacher, student):
+        """Spec: 'Tier B questions become visible to that school's teachers only.'"""
+>       assert len(_tier_b_ids(client, teacher)) > 0, "an enabled school's teachers see the pool"
+E       AssertionError: an enabled school's teachers see the pool
+E       assert 0 > 0
+E        +  where 0 = len(set())
+E        +    where set() = _tier_b_ids(<starlette.testclient.TestClient object at 0x7f8b8bab6be0>, {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTY5NjUsImV4cCI6MTc5MTY4NTc2NX0.MhAcdyubCU994BeGFy_K3kWyNLMBd-khDVRxQMvh828'})
+
+tests/test_tier_b.py:146: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_mt5_migrations.py::test_0017_0018_round_trip_preserves_data
+FAILED tests/test_slice3_import.py::test_imported_rows_wear_the_school_badge_and_are_usable
+FAILED tests/test_tier_b.py::test_tier_b_visible_to_teachers_only - Assertion...
+3 failed, 293 passed, 1 skipped, 58 deselected, 6 warnings in 113.64s (0:01:53)

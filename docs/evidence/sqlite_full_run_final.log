@@ -1,0 +1,251 @@
+== 1. fresh temp database: /tmp/ui_suite.db
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+........................................................................ [ 25%]
+........................................................................ [ 51%]
+........................................................................ [ 77%]
+............................F.........F..F..............FF.FF            [100%]
+=================================== FAILURES ===================================
+__ test_each_selected_pattern_generates_its_own_paper[2-CUSTOM-C9-PHY-ALT-51] __
+
+index = 2, code = 'CUSTOM-C9-PHY-ALT', marks = 51
+
+    @needs_browser
+    @pytest.mark.parametrize("index,code,marks", [
+        (i, c, m) for i, (c, m) in enumerate(EXPECTED_PATTERNS)
+    ])
+    def test_each_selected_pattern_generates_its_own_paper(index, code, marks):
+        """The regression the dependency bug caused: all three produced 60 marks.
+    
+        Asserts both halves — the request body names the pattern that was picked,
+        and the resulting paper carries that pattern's marks. Checking only the
+        request would have passed while the UI showed the wrong card.
+        """
+        pw, b, page = _browser()
+        sent = []
+        page.on("request", lambda r: sent.append(json.loads(r.post_data or "{}"))
+                if "/api/papers/generate" in r.url and r.method == "POST" else None)
+        try:
+            _login(page)
+            _generator(page)
+            page.locator('div[role="radio"]').nth(index).click()
+            page.wait_for_timeout(500)
+            page.locator("button", has_text="Generate paper").first.click()
+            page.wait_for_url(lambda u: "/paper/" in u, timeout=60000)
+            page.wait_for_load_state("networkidle")
+            page.wait_for_timeout(1000)
+    
+            assert sent and sent[-1].get("pattern_code") == code, (
+                f"picked card {index} but the API was asked for "
+                f"{sent[-1].get('pattern_code') if sent else 'nothing'!r}, expected {code!r}"
+            )
+            text = page.inner_text("body")
+            m = re.search(r"(\d+)\s*theory marks", text)
+>           assert m, f"paper page does not state its marks: {text[:200]!r}"
+E           AssertionError: paper page does not state its marks: 'Paper Preview\n← Dashboard\n\nLoading paper…'
+E           assert None
+
+tests/test_ui_generator.py:312: AssertionError
+_______ test_review_queue_renders_inferred_badges_and_the_untagged_list ________
+
+    @needs_browser
+    def test_review_queue_renders_inferred_badges_and_the_untagged_list():
+        pw, b, page = _browser(width=1366, height=768)
+        try:
+            _login(page, PRINCIPAL)
+            page.goto(f"{UI}/admin/review", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            panel = page.locator("[data-testid=slo-tagging-panel]")
+            assert panel.count() == 1
+            assert "Inferred SLO · not board-certified" in panel.inner_text()
+            badge = page.locator("[data-slo-source=inferred]").first
+            assert badge.get_attribute("title") == INFERRED_TIP
+            assert page.locator("[data-testid=queue-row]").count() > 0
+            page.locator("[data-testid=tab-ambiguous]").click()
+            page.wait_for_timeout(600)
+            assert "Untagged is not the same as wrongly tagged" in panel.inner_text()
+>           page.locator("[data-testid=slo-tagging-panel]").screenshot(
+                path=str(BACKEND.parent / "docs/evidence/ui-walk/pkg-b-review-untagged-1366.png"))
+
+tests/test_ui_package_b.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py:20007: in screenshot
+    self._sync(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:587: in screenshot
+    return await self._with_element(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:118: in _with_element
+    return await task(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_element_handle.py:352: in screenshot
+    encoded_binary = await self._channel.send(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7f380bd0b650>
+cb = <function Channel.send.<locals>.<lambda> at 0x7f380bdb5440>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        parsed_st = _attach_api_call_information(
+            getattr(task, "__pw_stack__", None) or _capture_stack_trace(),
+            is_internal,
+            title,
+        )
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Locator.screenshot: Target crashed 
+E           Call log:
+E             - taking element screenshot
+E             - waiting for fonts to load...
+E             - fonts loaded
+E             - attempting scroll into view action
+E               - waiting for element to be stable
+
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: Error
+_________________ test_a_teacher_who_can_duplicate_is_told_how _________________
+
+    @needs_browser
+    def test_a_teacher_who_can_duplicate_is_told_how():
+        pw, b, page = _browser()
+        try:
+            _open_bank(page, "teacher@school.pk", "physics123")
+            banners = page.evaluate(BANNER)
+>           assert banners, (
+                "no shared-content banner on /question-bank. With 137 shared rows and "
+                "no Edit button, the bank gives a teacher no way to know that "
+                "duplicating is the route to an editable copy."
+            )
+E           AssertionError: no shared-content banner on /question-bank. With 137 shared rows and no Edit button, the bank gives a teacher no way to know that duplicating is the route to an editable copy.
+E           assert []
+
+tests/test_ui_question_bank.py:136: AssertionError
+_________ test_sharing_the_detector_did_not_regress_the_paper_preview __________
+
+    @needs_browser
+    def test_sharing_the_detector_did_not_regress_the_paper_preview():
+        """The paper preview was already correct; folding in one detector must keep it so.
+    
+        Both pages previously declared their own isUrdu. This guards the page that
+        was right before the refactor, because a shared helper is only an improvement
+        if it does not cost the working surface its correctness.
+        """
+        import json
+        import urllib.request
+    
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            token = _api_token()
+            req = urllib.request.Request(
+                f"{API}/api/papers/generate",
+                data=json.dumps({"pattern_code": "PB-BISE-C9-PHY",
+                                 "school_name": "Demo School",
+                                 "session_label": "urdu font test", "seed": 7}).encode(),
+                headers={"Content-Type": "application/json",
+                         "Authorization": f"Bearer {token}"})
+            paper_id = json.load(urllib.request.urlopen(req, timeout=60))["id"]
+    
+            page.goto(f"{UI}/paper/{paper_id}", wait_until="networkidle")
+            page.wait_for_timeout(2000)
+            scan = page.evaluate(SCAN_URDU)
+>           assert scan["total"] > 0, "paper preview shows no Urdu — wrong pattern or seed"
+E           AssertionError: paper preview shows no Urdu — wrong pattern or seed
+E           assert 0 > 0
+
+tests/test_ui_urdu_fonts.py:326: AssertionError
+_______ test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq ________
+
+    @needs_browser
+    def test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq():
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            pid = _first_paper_id(page)
+            page.goto(f"{UI}/paper/{pid}", wait_until="networkidle")
+            page.wait_for_timeout(2000)
+            scan = page.evaluate(SCAN_URDU)
+>           assert scan["total"] > 0, "no Urdu on the paper screen — seed is wrong"
+E           AssertionError: no Urdu on the paper screen — seed is wrong
+E           assert 0 > 0
+
+tests/test_ui_urdu_fonts.py:360: AssertionError
+__________ test_the_nastaliq_font_file_actually_loads_in_the_browser ___________
+
+    @needs_browser
+    def test_the_nastaliq_font_file_actually_loads_in_the_browser():
+        """A @font-face rule that never fetches the file falls back silently. Check the FontFace."""
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            page.goto(f"{UI}/question-bank", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            state = page.evaluate(
+                """async () => {
+                  await document.fonts.ready;
+                  const faces = [...document.fonts].filter(f => f.family.replace(/["']/g, '') === 'Nastaliq');
+                  return {faces: faces.map(f => f.status), check: document.fonts.check('16px Nastaliq')};
+                }""")
+            assert state["faces"], "no @font-face named Nastaliq is registered"
+>           assert "loaded" in state["faces"], f"Nastaliq @font-face did not load: {state['faces']}"
+E           AssertionError: Nastaliq @font-face did not load: ['unloaded']
+E           assert 'loaded' in ['unloaded']
+
+tests/test_ui_urdu_fonts.py:400: AssertionError
+___ test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen ___
+
+    @needs_browser
+    def test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen():
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            pid = _first_paper_id(page)
+            page.goto(f"{UI}/paper/{pid}", wait_until="networkidle")
+            page.wait_for_timeout(2000)
+            fams = page.evaluate(
+                """() => {
+                  const stem = document.querySelector('p.urdu');
+                  const opt = document.querySelector('li span.urdu');
+                  return {stem: stem ? getComputedStyle(stem).fontFamily : null,
+                          opt: opt ? getComputedStyle(opt).fontFamily : null};
+                }""")
+>           assert fams["stem"] and fams["opt"], f"need both a Urdu stem and a Urdu option chip: {fams}"
+E           AssertionError: need both a Urdu stem and a Urdu option chip: {'stem': None, 'opt': None}
+E           assert (None)
+
+tests/test_ui_urdu_fonts.py:422: AssertionError
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ui_generator.py::test_each_selected_pattern_generates_its_own_paper[2-CUSTOM-C9-PHY-ALT-51]
+FAILED tests/test_ui_package_b.py::test_review_queue_renders_inferred_badges_and_the_untagged_list
+FAILED tests/test_ui_question_bank.py::test_a_teacher_who_can_duplicate_is_told_how
+FAILED tests/test_ui_urdu_fonts.py::test_sharing_the_detector_did_not_regress_the_paper_preview
+FAILED tests/test_ui_urdu_fonts.py::test_every_urdu_element_on_the_paper_screen_renders_in_nastaliq
+FAILED tests/test_ui_urdu_fonts.py::test_the_nastaliq_font_file_actually_loads_in_the_browser
+FAILED tests/test_ui_urdu_fonts.py::test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen
+7 failed, 270 passed, 6 warnings in 613.85s (0:10:13)
+EXIT=1

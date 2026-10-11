@@ -1,0 +1,232 @@
+{
+  "engine": "sqlite_fts5",
+  "queries": [
+    {
+      "q": "Physics",
+      "total": 17,
+      "top3": [
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 2,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…32 – 34  \n \n12 \n<mark>Physics</mark> - I (New Book) \n35 – 36 \n13 \n<mark>Physics</mark> - II (New Book…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 5,
+          "pdf_url": "/api/library/files/132/pdf",
+          "snippet": "…i‏\nii) | Define Plasma <mark>physics</mark>. ٠... ular Sim | Gi) |‏ |\na | Differentiate between like and…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2017,
+          "doc_type": "model_paper",
+          "page_no": 37,
+          "pdf_url": "/api/library/files/147/pdf",
+          "snippet": "…ڑوت‎\n| ii Page-:2:- (Model Question Papers) <mark>PHYSICS</mark> PAPER —\ni a xiv) ٠0 increase…"
+        }
+      ]
+    },
+    {
+      "q": "Ohm",
+      "total": 11,
+      "top3": [
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 8,
+          "pdf_url": "/api/library/files/18/pdf",
+          "snippet": "…ee ee\n<mark>Ohm</mark> Hertz Volt Ampere The SI unit-of resistance is: ——\nee ا…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 5,
+          "pdf_url": "/api/library/files/18/pdf",
+          "snippet": "…92.5 ورك‎ ۵٥ 220 Yap y 2b FE یو ٹرل درک‎\n<mark>Ohm</mark> Hertz…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 6,
+          "pdf_url": "/api/library/files/18/pdf",
+          "snippet": "…5\n2.5 7ر 220وواٹ 0 ورك‎ wap x |< eb Fe Ste\n<mark>Ohm</mark> Hertz…"
+        }
+      ]
+    },
+    {
+      "q": "motion",
+      "total": 18,
+      "top3": [
+        {
+          "board": "BIEK",
+          "year": 2017,
+          "doc_type": "model_paper",
+          "page_no": 35,
+          "pdf_url": "/api/library/files/147/pdf",
+          "snippet": "…5\n۱ * The total energy of the ball is constant throughout the <mark>motion</mark>. a…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 37,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…During the 5th second of its <mark>motion</mark> it covers a \ndistance of 36m. Calculate…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 2,
+          "pdf_url": "/api/library/files/88/pdf",
+          "snippet": "…bf سوال تب ر3‎\nDefine Vibratory <mark>motion</mark>. i an \\ 220\n(ii) | A sprinter completes…"
+        }
+      ]
+    },
+    {
+      "q": "force",
+      "total": 34,
+      "top3": [
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 5,
+          "pdf_url": "/api/library/files/88/pdf",
+          "snippet": "…Velocity | Mass “| Net <mark>force</mark> <mark>Force</mark> Inertia depends upon ; 9\n| ولا کی‎ us Shes | ui…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 3,
+          "pdf_url": "/api/library/files/88/pdf",
+          "snippet": "…۱ Earth’s gravitational <mark>force</mark> 5\nInfinity distance Les 42300 km 281000 ا 24286400…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 4,
+          "pdf_url": "/api/library/files/88/pdf",
+          "snippet": "…quantity?\nGee ABS\nVelocity Mass Net <mark>force</mark> <mark>Force</mark> Inertia depends upon .۵92\nSus vt…"
+        }
+      ]
+    },
+    {
+      "q": "Chemistry",
+      "total": 62,
+      "top3": [
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 45,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…Answer any Four questions ––– Two question from Inorganic – General <mark>Chemistry</mark> and Two from Organic…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2017,
+          "doc_type": "model_paper",
+          "page_no": 31,
+          "pdf_url": "/api/library/files/147/pdf",
+          "snippet": "…2 hours 40 minutes MODEL QUESTION PAPER - <mark>CHEMISTRY</mark> PAPER — II Max. Marks: 8\n| (Science…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 44,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…Select Four part questions from Inorganic – General <mark>Chemistry</mark> and Five part questions \nfrom Organic…"
+        }
+      ]
+    },
+    {
+      "q": "Pakistan",
+      "total": 108,
+      "top3": [
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 22,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "BOARD OF INTERMEDIATE EDUCATION, KARACHI \nINTERMEDIATE EXAMINATION \nMODEL PAPER 2026 \n \n \n \n \n \n  <mark>PAKISTAN</mark> STUDIES (COMPULSORY)  \n \n \nMax…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 65,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…i) \nDescribe any three functions of State Bank of <mark>Pakistan</mark>. \n \n \nii) \nState the significance…"
+        },
+        {
+          "board": "BIEK",
+          "year": 2026,
+          "doc_type": "model_paper",
+          "page_no": 63,
+          "pdf_url": "/api/library/files/145/pdf",
+          "snippet": "…i) \nEnlist the causes of low per capita income of <mark>Pakistan</mark>. \n \n \nii) \nMention the…"
+        }
+      ]
+    },
+    {
+      "q": "سوال",
+      "total": 138,
+      "top3": [
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 6,
+          "pdf_url": "/api/library/files/128/pdf",
+          "snippet": "…سے پھ اجذاکے جھ ابات تی ریے۔‎ bf <mark>سوال</mark> نہر‎\n@ | Find the product of…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 3,
+          "pdf_url": "/api/library/files/71/pdf",
+          "snippet": "…ebb سوالی پچ‎ Setup roi A نزٹ:۔ جوا کی پروی <mark>سوال</mark>‎\nSECTION-I J…"
+        },
+        {
+          "board": "BISE Multan",
+          "year": 2025,
+          "doc_type": "past_paper",
+          "page_no": 2,
+          "pdf_url": "/api/library/files/128/pdf",
+          "snippet": "…60 SUBJECTIVE 282 60 = Ae‏\nلود جوا یکالپی پروی <mark>سوال</mark> aad‏ در نج یی…"
+        }
+      ]
+    },
+    {
+      "q": "طبیعیات",
+      "total": 0,
+      "top3": []
+    }
+  ],
+  "stats": {
+    "documents": 147,
+    "excluded_documents": 3,
+    "searchable_documents": 144,
+    "pages_searchable": 731,
+    "pages_text_unavailable": 290,
+    "documents_by_board": {
+      "BIEK": 3,
+      "BISE Multan": 141
+    },
+    "search_engine": "sqlite_fts5"
+  }
+}

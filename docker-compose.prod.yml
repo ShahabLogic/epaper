@@ -1,0 +1,130 @@
+# PaperDesk — production stack.
+#   cp .env.example deploy/.env.production   # then fill in every value marked CHANGE ME (keep it out of git)
+#   docker compose -f docker-compose.prod.yml --env-file deploy/.env.production up -d --build
+# See docs/DEPLOYMENT.md for the full procedure. Nothing here mounts source code.
+
+name: paperdesk
+
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-paperdesk}
+      POSTGRES_USER: ${POSTGRES_USER:-paperdesk}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in the env file}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks: [internal]
+
+  fastapi:
+    build:
+      context: ./backend
+    image: paperdesk-api:${PAPERDESK_VERSION:-local}
+    restart: unless-stopped
+    # Every application setting is listed here and read from the --env-file you pass to compose.
+    # No env_file: line, so no .env has to sit in the project directory.
+    environment:
+      APP_ENV: production
+      # The internal postgres service has no TLS, so this URL says so. Production would otherwise add
+      # sslmode=require and the connection would fail. The database never leaves the internal network.
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-paperdesk}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-paperdesk}?sslmode=disable
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      APP_BASE_URL: ${APP_BASE_URL:-}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in the env file}
+      JWT_EXPIRE_MINUTES: ${JWT_EXPIRE_MINUTES:-480}
+      INVITE_EXPIRE_HOURS: ${INVITE_EXPIRE_HOURS:-72}
+      MAIL_ADAPTER: ${MAIL_ADAPTER:-log}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_TLS: ${SMTP_TLS:-true}
+      AI_PROVIDER: ${AI_PROVIDER:-offline}
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      AI_MODEL: ${AI_MODEL:-gpt-4o-mini}
+      AI_JUDGE_MODEL: ${AI_JUDGE_MODEL:-gpt-4o-mini}
+      AI_TIMEOUT_SECONDS: ${AI_TIMEOUT_SECONDS:-60}
+      AI_TEMPERATURE: ${AI_TEMPERATURE:-0.2}
+      AI_DEDUPE_THRESHOLD: ${AI_DEDUPE_THRESHOLD:-0.85}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      # Seed-only values, read by `python -m app.seed`. Ignored at normal runtime.
+      SUPER_ADMIN_EMAIL: ${SUPER_ADMIN_EMAIL:-}
+      SUPER_ADMIN_PASSWORD: ${SUPER_ADMIN_PASSWORD:-}
+      SCHOOL_ADMIN_EMAIL: ${SCHOOL_ADMIN_EMAIL:-}
+      SCHOOL_ADMIN_PASSWORD: ${SCHOOL_ADMIN_PASSWORD:-}
+      SLICE1_TEACHER_EMAIL: ${SLICE1_TEACHER_EMAIL:-}
+      SLICE1_TEACHER_PASSWORD: ${SLICE1_TEACHER_PASSWORD:-}
+      STUDENT_EMAIL: ${STUDENT_EMAIL:-}
+      STUDENT_PASSWORD: ${STUDENT_PASSWORD:-}
+      OTHER_TEACHER_EMAIL: ${OTHER_TEACHER_EMAIL:-}
+      OTHER_TEACHER_PASSWORD: ${OTHER_TEACHER_PASSWORD:-}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [internal]
+
+  nextjs:
+    build:
+      context: ./frontend
+    image: paperdesk-web:${PAPERDESK_VERSION:-local}
+    restart: unless-stopped
+    # NEXT_PUBLIC_API_URL stays empty here: Caddy sends /api to fastapi on the same origin, so the
+    # browser makes relative calls. BACKEND_URL is used server-side by the /api rewrite in next.config.js.
+    environment:
+      BACKEND_URL: http://fastapi:8000
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks: [internal]
+    depends_on: [fastapi]
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      PAPERDESK_DOMAIN: ${PAPERDESK_DOMAIN:-localhost}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [fastapi, nextjs]
+    networks: [internal]
+
+  backup:
+    image: postgres:16
+    restart: unless-stopped
+    # Runs as the host user that owns ./backups (scripts export BACKUP_UID/BACKUP_GID), so dumps
+    # are owned by that user and the host scripts can list, copy and prune them.
+    user: "${BACKUP_UID:-1000}:${BACKUP_GID:-1000}"
+    environment:
+      PGHOST: postgres
+      PGPORT: "5432"
+      PGUSER: ${POSTGRES_USER:-paperdesk}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB:-paperdesk}
+      BACKUP_RETENTION_DAYS: ${BACKUP_RETENTION_DAYS:-7}
+      BACKUP_HOUR_UTC: ${BACKUP_HOUR_UTC:-2}
+    volumes:
+      - ./backups:/backups
+      - ./deploy/backup-loop.sh:/usr/local/bin/backup-loop.sh:ro
+    entrypoint: ["sh", "/usr/local/bin/backup-loop.sh"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [internal]
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:
+
+networks:
+  internal:

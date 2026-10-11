@@ -1,0 +1,692 @@
+........................................................................ [ 29%]
+F...F......FF...................FF....F....FF.........F................. [ 58%]
+..............................FFF.........F............F................ [ 88%]
+.......EEEE.EF.EE............                                            [100%]
+==================================== ERRORS ====================================
+__________________ ERROR at setup of test_takedown_end_to_end __________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+[seed] {'schools': ['Demo School', 'Second School'], 'users': {'super_admin': 'super@paperdesk.pk', 'school_admin': 'principal@school.pk', 'teacher': 'teacher@school.pk', 'student': 'student@school.pk', 'other_teacher': 'teacher@second.pk'}, 'tier_a_mcqs': 0, 'tier_b_quarantined': 0, 'slos': 0, 'authored': 0, 'patterns': 0}
+________ ERROR at setup of test_purge_requires_a_platform_administrator ________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+________________ ERROR at setup of test_dry_run_is_the_default _________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+_________ ERROR at setup of test_a_reason_and_a_requester_are_required _________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+______________ ERROR at setup of test_a_stale_manifest_is_refused ______________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+______ ERROR at setup of test_every_call_is_logged_including_the_dry_runs ______
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+___________ ERROR at setup of test_the_purge_log_cannot_be_rewritten ___________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwOTAsImV4cCI6MTc5MTY1ODg5MH0.buiLXLGWVl9sYkpweYpzZSZ-c3Z_Of0ZozgOLRluAwg'}
+
+    @pytest.fixture(scope="module")
+    def imported(client, second_teacher):
+        """One MCQ, imported through the real CSV flow: (question_id, source_name).
+    
+        Module-scoped and imported once, so every test below acts on the same single-item
+        source and every count in this file is exact.
+        """
+        data = f"{CSV_HEADER}\n{CSV_ROW}\n".encode("utf-8")
+    
+        preview = client.post(
+            "/api/questions/import/preview", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING)},
+        )
+        assert preview.status_code == 200, preview.text
+        assert preview.json()["summary"]["valid"] == 1, preview.text
+    
+        commit = client.post(
+            "/api/questions/import/commit", headers=second_teacher,
+            files={"file": ("takedown.csv", io.BytesIO(data), "text/csv")},
+            data={"mapping": json.dumps(MAPPING), "confirm": "true"},
+        )
+        assert commit.status_code == 200, commit.text
+        assert commit.json()["imported"] == 1, commit.text
+    
+        r = client.get("/api/questions", headers=second_teacher,
+                       params={"class_level": 9, "subject": "Physics",
+                               "ownership": "mine", "limit": 1000})
+        assert r.status_code == 200, r.text
+        matches = [q for q in r.json() if q["stem_en"] == STEM]
+>       assert len(matches) == 1, f"expected exactly one imported row, got {len(matches)}"
+E       AssertionError: expected exactly one imported row, got 2
+E       assert 2 == 1
+E        +  where 2 = len([{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}])
+
+tests/test_takedown_end_to_end.py:161: AssertionError
+=================================== FAILURES ===================================
+_______________________________ test_seed_counts _______________________________
+
+db = <sqlalchemy.orm.session.Session object at 0x7fe9c6aafb60>
+scope = TenantScope(user_id=3, school_id=1, role='teacher', school_name='Demo School', allows_tier_b=True)
+
+    def test_seed_counts(db: Session, scope: TenantScope):
+        school = db.get(School, scope.school_id)
+>       assert school.enable_tier_b_pool is False, "Tier B must default OFF"
+E       AssertionError: Tier B must default OFF
+E       assert True is False
+E        +  where True = <app.models.School object at 0x7fe9c692e030>.enable_tier_b_pool
+
+tests/test_slice1.py:100: AssertionError
+____________________ test_list_questions_and_chapter_filter ____________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7297e30>
+auth = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MzAwNTAsImV4cCI6MTc5MTY1ODg1MH0.onHvNvz9pQsam3RBuFugAdxECSbfqbIjgmHl_dc0G2g'}
+
+    def test_list_questions_and_chapter_filter(client, auth):
+        r = client.get("/api/questions?class_level=9&subject=Physics", headers=auth)
+        assert r.status_code == 200
+        rows = r.json()
+>       assert len(rows) == 137          # 50 Tier A + 61 short + 26 long
+        ^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 169 == 137
+E        +  where 169 = len([{'answer_en': '(a) Base quantities are independent and defined by agreement (length, mass, time, current, temperature...a grey area under the Copyright Ordinance 1962 — treat as reference material and cite the board and year.'}, ...}, ...])
+
+tests/test_slice1.py:137: AssertionError
+___________ test_generator_never_selects_quarantined_when_tier_b_off ___________
+
+db = <sqlalchemy.orm.session.Session object at 0x7fe9c6aafb60>
+scope = TenantScope(user_id=3, school_id=1, role='teacher', school_name='Demo School', allows_tier_b=True)
+
+    def test_generator_never_selects_quarantined_when_tier_b_off(db: Session, scope: TenantScope):
+>       assert db.get(School, scope.school_id).enable_tier_b_pool is False
+E       AssertionError: assert True is False
+E        +  where True = <app.models.School object at 0x7fe9c6cd2b70>.enable_tier_b_pool
+E        +    where <app.models.School object at 0x7fe9c6cd2b70> = get(School, 1)
+E        +      where get = <sqlalchemy.orm.session.Session object at 0x7fe9c6aafb60>.get
+E        +      and   1 = TenantScope(user_id=3, school_id=1, role='teacher', school_name='Demo School', allows_tier_b=True).school_id
+
+tests/test_slice1.py:226: AssertionError
+_____ test_quarantined_rows_are_invisible_and_tier_b_flag_flips_visibility _____
+
+db = <sqlalchemy.orm.session.Session object at 0x7fe9c6aafb60>
+scope = TenantScope(user_id=3, school_id=1, role='teacher', school_name='Demo School', allows_tier_b=True)
+
+    def test_quarantined_rows_are_invisible_and_tier_b_flag_flips_visibility(db: Session, scope: TenantScope):
+        before = QuestionRepository.count(scope, db, class_level=9, subject="Physics", item_type="mcq")
+    
+        q = Question(
+            code="TB-TEST-001", school_id=None, class_level=9, subject="Physics", chapter_no=1,
+            item_type="mcq", language="ur", difficulty="medium", bloom_level=1, marks=1,
+            stem_ur="ٹیسٹ", source_dataset="Tier B test", source_url="https://example.invalid",
+            license="CC-BY-4.0", license_url="https://creativecommons.org/licenses/by/4.0/",
+            attribution_text="test", ingested_at="2026-10-07T00:00:00+00:00",
+            source_type="imported", status="quarantined", tier="B",
+        )
+        db.add(q)
+        db.commit()
+    
+        # the shipped Tier B slice is quarantined too, so opening the pool reveals
+        # those rows as well as the one this test just inserted
+        seeded_tier_b = len(db.execute(
+            select(Question).where(Question.status == "quarantined", Question.code != "TB-TEST-001")
+        ).scalars().all())
+        assert seeded_tier_b >= 1, "expected the seeded Tier B slice to be present"
+    
+        try:
+>           assert QuestionRepository.count(scope, db, class_level=9, subject="Physics", item_type="mcq") == before, \
+                "quarantined row must not be counted while Tier B is OFF"
+E               AssertionError: quarantined row must not be counted while Tier B is OFF
+E               assert 81 == 80
+E                +  where 81 = count(TenantScope(user_id=3, school_id=1, role='teacher', school_name='Demo School', allows_tier_b=True), <sqlalchemy.orm.session.Session object at 0x7fe9c6aafb60>, class_level=9, subject='Physics', item_type='mcq')
+E                +    where count = QuestionRepository.count
+
+tests/test_slice1.py:263: AssertionError
+_____________________ test_full_onboarding_flow_end_to_end _____________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c691abe0>
+super_admin = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJzdXBlckBwYXBlcmRlc2sucGsiLCJ...W4iLCJzY2hvb2xfaWQiOm51bGwsImlhdCI6MTc5MTYzMDA1NSwiZXhwIjoxNzkxNjU4ODU1fQ.1gJWPTXqrgHH6E-utg1Uwe9FmbCEHs4gKmU-9qwIPRs'}
+db = <sqlalchemy.orm.session.Session object at 0x7fe9c7505400>
+
+    def test_full_onboarding_flow_end_to_end(client, super_admin, db):
+        """The Slice 2 stop condition, start to finish."""
+        # 1. SuperAdmin creates a school (and may invite its first admin in one call).
+        created = client.post(
+            "/api/super/schools", headers=super_admin,
+            json={"name": "Third School", "slug": "third-school",
+                  "admin_email": "head@third.pk", "admin_name": "Third Head"},
+        )
+>       assert created.status_code == 201, created.text
+E       AssertionError: {"detail":"Slug 'third-school' is already taken"}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/test_slice2_tenancy.py:307: AssertionError
+_________________ test_audit_log_records_the_invite_lifecycle __________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c691abe0>
+db = <sqlalchemy.orm.session.Session object at 0x7fe9c7505400>
+school_admin = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiZW1haWwiOiJwcmluY2lwYWxAc2Nob29sLnBrIiw...hZG1pbiIsInNjaG9vbF9pZCI6MSwiaWF0IjoxNzkxNjMwMDU4LCJleHAiOjE3OTE2NTg4NTh9.xV8wFIamyLvNUAUuGlRsJpnnfLnwtq82Tm_I6zZc1Bk'}
+super_admin = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJzdXBlckBwYXBlcmRlc2sucGsiLCJ...W4iLCJzY2hvb2xfaWQiOm51bGwsImlhdCI6MTc5MTYzMDA1NSwiZXhwIjoxNzkxNjU4ODU1fQ.1gJWPTXqrgHH6E-utg1Uwe9FmbCEHs4gKmU-9qwIPRs'}
+
+    def test_audit_log_records_the_invite_lifecycle(client, db, school_admin, super_admin):
+        """Self-contained: drives the whole lifecycle here, then reads the trail back."""
+        created = client.post(
+            "/api/super/schools", headers=super_admin,
+            json={"name": "Audit School", "slug": "audit-school"},
+        )
+>       assert created.status_code == 201, created.text
+E       AssertionError: {"detail":"Slug 'audit-school' is already taken"}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/test_slice2_tenancy.py:364: AssertionError
+________________ test_commit_requires_confirmation_then_imports ________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7534af0>
+db = <sqlalchemy.orm.session.Session object at 0x7fe9bfb5eb70>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MzAwNTgsImV4cCI6MTc5MTY1ODg1OH0.d9ZwZ-lIfUSpqOWYOWfBoFA25k9aucNJo9T977SYYbo'}
+
+    def test_commit_requires_confirmation_then_imports(client, db, teacher):
+        csv_text = (
+            "question_text,class,subject,chapter,item_type,marks,answer\n"
+            # the column layout the template uses, filled by a teacher
+        )
+        real = (
+            "question_text,option_1,option_2,option_3,option_4,correct_option,answer,"
+            "class,subject,chapter,difficulty,marks,item_type,board,year,tags\n"
+            "Which of these is a scalar quantity?,force,velocity,speed,acceleration,C,,"
+            "9,Physics,2,easy,1,mcq,,,vectors\n"
+            "State the law of conservation of momentum.,,,,,,Momentum of an isolated system stays constant."
+            ",9,Physics,3,medium,2,short,,,momentum\n"
+        )
+        import json
+    
+        mapping = {"question_text": "question_text", "option_1": "option_1",
+                   "option_2": "option_2", "option_3": "option_3", "option_4": "option_4",
+                   "correct_option": "correct_option", "answer": "answer", "class": "class",
+                   "subject": "subject", "chapter": "chapter", "difficulty": "difficulty",
+                   "marks": "marks", "item_type": "item_type", "board": "board",
+                   "year": "year", "tags": "tags"}
+    
+        # 1. unconfirmed → refused, nothing written
+        r = client.post("/api/questions/import/commit", headers=teacher,
+                        files={"file": ("bank.csv", real.encode(), "text/csv")},
+                        data={"mapping": json.dumps(mapping)})
+        assert r.status_code == 400 and "confirm" in r.json()["detail"].lower()
+>       assert db.execute(select(Question.id).where(Question.code.like("IMP-%"))).first() is None
+E       AssertionError: assert (231,) is None
+E        +  where (231,) = first()
+E        +    where first = <sqlalchemy.engine.result.ChunkedIteratorResult object at 0x7fe9bd2d7590>.first
+E        +      where <sqlalchemy.engine.result.ChunkedIteratorResult object at 0x7fe9bd2d7590> = execute(<sqlalchemy.sql.selectable.Select object at 0x7fe9bd5c6300>)
+E        +        where execute = <sqlalchemy.orm.session.Session object at 0x7fe9bfb5eb70>.execute
+E        +        and   <sqlalchemy.sql.selectable.Select object at 0x7fe9bd5c6300> = where(<sqlalchemy.sql.elements.BinaryExpression object at 0x7fe9bdab22b0>)
+E        +          where where = <sqlalchemy.sql.selectable.Select object at 0x7fe9bd5c5a90>.where
+E        +            where <sqlalchemy.sql.selectable.Select object at 0x7fe9bd5c5a90> = select(<sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7fe9d2b5a700>)
+E        +              where <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7fe9d2b5a700> = Question.id
+E        +          and   <sqlalchemy.sql.elements.BinaryExpression object at 0x7fe9bdab22b0> = like('IMP-%')
+E        +            where like = <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7fe9d2b5a7a0>.like
+E        +              where <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7fe9d2b5a7a0> = Question.code
+
+tests/test_slice3_import.py:191: AssertionError
+__________________ test_another_school_cannot_see_the_import ___________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7534af0>
+db = <sqlalchemy.orm.session.Session object at 0x7fe9bfb5eb70>
+
+    def test_another_school_cannot_see_the_import(client, db):
+        other = _login(client, OTHER_TEACHER_EMAIL, OTHER_TEACHER_PASSWORD)
+        r = client.get("/api/questions?limit=1000", headers=other)
+        assert r.status_code == 200
+>       assert not [q for q in r.json() if q["source_type"] == "teacher_imported"], \
+            "a teacher-imported row is private to the school that uploaded it"
+E       AssertionError: a teacher-imported row is private to the school that uploaded it
+E       assert not [{'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'bad...school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}]
+
+tests/test_slice3_import.py:306: AssertionError
+________________ test_licenses_endpoint_is_public_and_complete _________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7534af0>
+
+    def test_licenses_endpoint_is_public_and_complete(client):
+        r = client.get("/api/licenses")          # no Authorization header at all
+        assert r.status_code == 200
+        body = r.json()
+        keys = {s["key"] for s in body["sources"]}
+        assert "urdummlu" in keys
+        assert "ustad360" in keys, "every third-party source has a licence record"
+        urdu = next(s for s in body["sources"] if s["key"] == "urdummlu")
+        assert urdu["license"] == "CC-BY-4.0"
+        assert urdu["license_url"].startswith("https://creativecommons.org/")
+        assert urdu["attribution_text"]
+        assert urdu["statement_of_limitation"]
+        assert urdu["question_count"] > 0
+        assert urdu["licenses_path"] == "/licenses/urdummlu"
+        # ---- counts must come from the ROWS, not from the registry's display name -------
+        # This block exists because they once did not. `registry()` looked counts up by
+        # `src["name"]` — "FBISE — Federal Board past papers" — while the question rows
+        # store `upstream_source_name = "FBISE"`. The public licence record therefore
+        # reported **0** for a source we hold 50 questions from, and only the two sources
+        # whose registry name happened to match exactly were ever right. A public page
+        # showing wrong counts is worse than no page, because it looks authoritative.
+        by_key = {s["key"]: s for s in body["sources"]}
+>       assert by_key["fbise"]["question_count"] == 50, by_key["fbise"]
+E       AssertionError: {'attribution_text': 'Original source: FBISE past papers (publicly released).', 'key': 'fbise', 'license': 'Publicly released board paper — no formal licence granted', 'license_url': None, ...}
+E       assert 51 == 50
+
+tests/test_slice3_import.py:333: AssertionError
+___________________ test_another_school_cannot_touch_my_rows ___________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7540e20>
+db = <sqlalchemy.orm.session.Session object at 0x7fe9bfb5d8b0>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MzAwNjEsImV4cCI6MTc5MTY1ODg2MX0.29qisGygBM-CnOhOK6YN11MQLSS9MxdBU7n5HovSd2o'}
+other_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MzAwNjIsImV4cCI6MTc5MTY1ODg2Mn0.7ae7wHClNE29OM05-i2Q1qJzlZGbnJjKn14rI5z_h70'}
+
+    def test_another_school_cannot_touch_my_rows(client, db, teacher, other_teacher):
+        mine = _new_question(client, teacher, stem_en="Slice 4 private row").json()
+        assert client.patch(f"/api/questions/{mine['id']}", headers=other_teacher,
+                            json={"marks": 5}).status_code == 404
+        assert client.delete(f"/api/questions/{mine['id']}", headers=other_teacher).status_code == 404
+        assert client.post(f"/api/questions/{mine['id']}/duplicate",
+                           headers=other_teacher).status_code == 404
+        assert client.post(f"/api/questions/{mine['id']}/flag", headers=other_teacher,
+                           json={"reason": "typo"}).status_code == 404
+>       assert client.get("/api/questions?ownership=mine&limit=1000", headers=other_teacher
+                          ).json() == []
+E       AssertionError: assert [{'answer_en'...ting.'}, ...}] == []
+E         
+E         Left contains one more item: {'answer_en': None, 'archived': False, 'attribution_text': 'Imported by user:6 for Second School on 2026-10-10', 'badg... school. It is visible only to this school and has not been reviewed by anyone else — check it before printing.'}, ...}
+E         Use -v to get more diff
+
+tests/test_slice4_crud.py:229: AssertionError
+___________________ test_generate_lands_drafts_not_bank_rows ___________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7753020>
+
+    def test_generate_lands_drafts_not_bank_rows(client):
+        """The whole safety property in one test: new items are drafts, not questions."""
+        h = _login(client)
+        r = generate(client, h, count=3)
+        assert r.status_code == 200, r.text[:300]
+        body = r.json()
+>       assert body["generation"]["kept_count"] >= 1, f"run kept nothing: {body['generation']}"
+E       AssertionError: run kept nothing: {'id': 16, 'provider': 'offline', 'model': 'offline-deterministic-v1', 'judge_model': 'offline-judge-v1', 'is_real_model': False, 'source_kind': 'text', 'source_name': 'pasted text', 'topic': 'force momentum friction', 'class_level': 9, 'subject': 'Physics', 'chapter_no': 3, 'item_type': 'mcq', 'requested_count': 3, 'produced_count': 3, 'kept_count': 0, 'rejected_count': 3, 'rejected': [{'stem': 'The law of ______ of momentum states that the total momentum of an isolated system remains constant provided no external force acts upon it.', 'reasons': ['too similar to AI-9PHY-3-1974-4 (100% — threshold 55%)']}, {'stem': '______ is a force that opposes the relative motion of two surfaces in contact.', 'reasons': ['too similar to AI-9PHY-3-F95E-7 (100% — threshold 55%)']}, {'stem': 'The ______ of friction depends on the nature of the two surfaces in contact.', 'reasons': ['too similar to AI-9PHY-3-6F7D-7 (100% — threshold 55%)']}], 'status': 'complete', 'error': None, 'created_at': '2026-10-10T11:01:17.562602+00:00', 'finished_at': '2026-10-10T11:01:17.573925+00:00', 'passage_preview': "Newton's second law of motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. The relationship is written as force equals mass times acceleration, and the SI unit of force is the newton. A body of mass two kilograms accelerating at three metres per second squared experiences a net force of six newtons. Momentu"}
+E       assert 0 >= 1
+
+tests/test_slice6_ai.py:97: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+[seed] {'schools': ['Demo School', 'Second School'], 'users': {'super_admin': 'super@paperdesk.pk', 'school_admin': 'principal@school.pk', 'teacher': 'teacher@school.pk', 'student': 'student@school.pk', 'other_teacher': 'teacher@second.pk'}, 'tier_a_mcqs': 0, 'tier_b_quarantined': 0, 'slos': 0, 'authored': 0, 'patterns': 0}
+________________ test_a_draft_is_invisible_in_the_question_bank ________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7753020>
+
+    def test_a_draft_is_invisible_in_the_question_bank(client):
+        h = _login(client)
+        before = {q["code"] for q in client.get(
+            "/api/questions?class_level=9&subject=Physics&item_type=mcq", headers=h).json()}
+        body = generate(client, h, count=3).json()
+        after = {q["code"] for q in client.get(
+            "/api/questions?class_level=9&subject=Physics&item_type=mcq", headers=h).json()}
+        drafts = {d["code"] for d in body["drafts"]}
+>       assert drafts, "no drafts produced; cannot test visibility"
+E       AssertionError: no drafts produced; cannot test visibility
+E       assert set()
+
+tests/test_slice6_ai.py:111: AssertionError
+__________________ test_a_draft_cannot_be_drawn_onto_a_paper ___________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7753020>
+
+    def test_a_draft_cannot_be_drawn_onto_a_paper(client):
+        """The other half: the generator's pool excludes drafts, so no paper prints one."""
+        h = _login(client)
+        body = generate(client, h, count=3).json()
+        draft_codes = {d["code"] for d in body["drafts"]}
+>       assert draft_codes
+E       assert set()
+
+tests/test_slice6_ai.py:121: AssertionError
+__________ test_a_generated_item_that_duplicates_the_bank_is_rejected __________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7753020>
+
+    def test_a_generated_item_that_duplicates_the_bank_is_rejected(client):
+        """Closed-form dedupe proof.
+    
+        The offline provider is deterministic, so the same passage produces the same items
+        twice. Generate once, approve one item into the bank, generate again from the same
+        passage: that same item must now be refused as a duplicate of the bank.
+    
+        This is the guard against the bank slowly filling with paraphrases of itself — the
+        failure mode that makes an "AI question bank" worthless within a term.
+        """
+        h = _login(client)
+        first = generate(client, h, count=3).json()
+>       target = first["drafts"][0]
+                 ^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/test_slice6_ai.py:284: IndexError
+_________ test_an_approved_ai_item_is_disclosed_in_every_export_format _________
+
+client = <starlette.testclient.TestClient object at 0x7fe9c7753020>
+
+    def test_an_approved_ai_item_is_disclosed_in_every_export_format(client):
+        """The paper must not look like a board paper. All three formats, same facts.
+    
+        This is the fourth provenance case, and it is the one where silence is most
+        dangerous: an AI-drafted question printed on a school exam without saying so is
+        a misrepresentation, not an oversight.
+        """
+        import io
+        import zipfile
+    
+        from docx import Document
+        import pymupdf
+    
+        h = _login(client)
+    
+        # Flood chapter 3 with approved AI items so a draw picks one.
+        ai_codes: set[str] = set()
+        for _ in range(4):
+            body = generate(client, h, count=3).json()
+            for draft in body["drafts"]:
+                r = client.post(f"/api/ai/drafts/{draft['id']}/approve", headers=h)
+                if r.status_code == 200:
+                    ai_codes.add(r.json()["code"])
+>       assert ai_codes, "no AI items were approved; cannot test disclosure"
+E       AssertionError: no AI items were approved; cannot test disclosure
+E       assert set()
+
+tests/test_slice6_ai.py:522: AssertionError
+_______________ test_registry_sources_resolve_by_key_or_by_name ________________
+
+client = <starlette.testclient.TestClient object at 0x7fe9b7e419d0>
+super_admin = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJzdXBlckBwYXBlcmRlc2sucGsiLCJ...W4iLCJzY2hvb2xfaWQiOm51bGwsImlhdCI6MTc5MTYzMDA5MCwiZXhwIjoxNzkxNjU4ODkwfQ.PLNei-FgEaAaVi5LcZk6pFkv_F__jDpf29ux7aOEtRA'}
+
+    def test_registry_sources_resolve_by_key_or_by_name(client, super_admin):
+        """A rights-holder is not going to quote our JSON keys back at us."""
+        payload = {"reason": "dry run", "requester": "Ustad 360"}
+        by_key = client.post("/api/super/sources/ustad360/purge", headers=super_admin,
+                             json=payload)
+        by_name = client.post(_purge_url("Ustad 360"), headers=super_admin, json=payload)
+        assert by_key.status_code == 200, by_key.text
+        assert by_name.status_code == 200, by_name.text
+        for body in (by_key.json(), by_name.json()):
+            assert body["registry_match"] is True, body
+            assert body["match_basis"] == "registry", body
+            assert body["resolved_source_name"] == "Ustad 360", body
+            # the whole quarantined Tier B pool, none of it on a paper yet
+            assert body["affected_count"] == 12, body
+            assert body["by_status"] == {"quarantined": 12}, body
+>           assert body["papers_referencing"] == 0
+E           assert 4 == 0
+
+tests/test_takedown_end_to_end.py:437: AssertionError
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+  /usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_slice1.py::test_seed_counts - AssertionError: Tier B must d...
+FAILED tests/test_slice1.py::test_list_questions_and_chapter_filter - Asserti...
+FAILED tests/test_slice1.py::test_generator_never_selects_quarantined_when_tier_b_off
+FAILED tests/test_slice1.py::test_quarantined_rows_are_invisible_and_tier_b_flag_flips_visibility
+FAILED tests/test_slice2_tenancy.py::test_full_onboarding_flow_end_to_end - A...
+FAILED tests/test_slice2_tenancy.py::test_audit_log_records_the_invite_lifecycle
+FAILED tests/test_slice3_import.py::test_commit_requires_confirmation_then_imports
+FAILED tests/test_slice3_import.py::test_another_school_cannot_see_the_import
+FAILED tests/test_slice3_import.py::test_licenses_endpoint_is_public_and_complete
+FAILED tests/test_slice4_crud.py::test_another_school_cannot_touch_my_rows - ...
+FAILED tests/test_slice6_ai.py::test_generate_lands_drafts_not_bank_rows - As...
+FAILED tests/test_slice6_ai.py::test_a_draft_is_invisible_in_the_question_bank
+FAILED tests/test_slice6_ai.py::test_a_draft_cannot_be_drawn_onto_a_paper - a...
+FAILED tests/test_slice6_ai.py::test_a_generated_item_that_duplicates_the_bank_is_rejected
+FAILED tests/test_slice6_ai.py::test_an_approved_ai_item_is_disclosed_in_every_export_format
+FAILED tests/test_takedown_end_to_end.py::test_registry_sources_resolve_by_key_or_by_name
+ERROR tests/test_takedown_end_to_end.py::test_takedown_end_to_end - Assertion...
+ERROR tests/test_takedown_end_to_end.py::test_purge_requires_a_platform_administrator
+ERROR tests/test_takedown_end_to_end.py::test_dry_run_is_the_default - Assert...
+ERROR tests/test_takedown_end_to_end.py::test_a_reason_and_a_requester_are_required
+ERROR tests/test_takedown_end_to_end.py::test_a_stale_manifest_is_refused - A...
+ERROR tests/test_takedown_end_to_end.py::test_every_call_is_logged_including_the_dry_runs
+ERROR tests/test_takedown_end_to_end.py::test_the_purge_log_cannot_be_rewritten
+16 failed, 222 passed, 5 warnings, 7 errors in 87.85s (0:01:27)
+EXIT=1

@@ -1,0 +1,2416 @@
+{
+  "excluded_defective_rows": {
+    "T1-04545": "R-08: unit-inconsistent power item (work magnitude 6000 J printed as '6000 W')",
+    "T1-04553": "R-14: misspelled stem + broken unit 'Nm^−1' + near-duplicate of T1-04544"
+  },
+  "dataset": "MBZUAI/UrduMMLU",
+  "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "ingested_at": "2026-10-07T14:52:09+00:00",
+  "sha256_of_slice": "d67fbe71fbc0feee7c023a5f05c6a8a142571ad24eac9fabd05c9089e5c18fcd",
+  "generated_by": "scripts/build_seed.py",
+  "count": 50,
+  "items": [
+    {
+      "code": "T1-04505",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "200 سینٹی میٹر میں کتنے ملی میٹر ہوتے ہیں؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "800 ملی میٹر",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "500 ملی میٹر",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "2000 ملی میٹر",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "200 ملی میٹر",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04506",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک کار 40ms−1 ولاسٹی سے حرکت کر رہی ہے، اس کی ولاسٹی 4 سیکنڈز میں کم ہو کر 20ms−1 ہو جاتی ہے۔ کار کا ریٹارڈیشن کیا ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "-5ms−2",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "-3ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "-6ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "-4ms−2",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04507",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک جسم کو زمین سے چاند پر لے جایا جائے تو اس کا ماس اور وزن کیا ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "ایک جیسا ماس / زیادہ وزن",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "کم ماس / کم وزن",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "کم ماس / ایک جیسا وزن",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "ایک جیسا ماس / کم وزن",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04508",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کوایفیشنٹ آف فرکشن کا یونٹ ____ ہے ۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "kg",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "اس کا کوئی یونٹ نہیں ہے",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "N",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "watt",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04509",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "دو ماسز کے درمیان فاصلہ r ہے اگر دونوں ماسز کو دو گنا کر دیں تو دونوں کے درمیان گریویٹیشنل فورس کتنی تبدیل ہوگی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "چار گنا",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "دو گنا",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ایک چوتھائی رہ جائے گی",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "آدھی رہ جائے گی",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04510",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "توازن کے پہلے قانون کے مطابق:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Σmn = 0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Στn = 0",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ΣFn = 0",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "ΣPn = 0",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04511",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کس زاویے پر کسی فورس کے X کمپوننٹ اور Y کمپوننٹ برابر ہوتے ہیں؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0°",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "60°",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "30°",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "45°",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04516",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "اوہم میٹر کس کی پیمائش کے لیے استعمال ہوتا ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "مزاحمت",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "وولٹیج",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "کرنٹ",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "پاور",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04517",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ٹمپریچر کی پیمائش کا SI یونٹ ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "سینٹی گریڈ",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "کنڈیلا",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "کیلون",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "فارن ہائیٹ",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04518",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 8,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ٹیسٹ ٹیوب کی گہرائی معلوم کرنے کے لیے سب سے موزوں آلہ کون سا ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "سکرو گیج",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ورنیئر کیلیپرز",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "میٹر راڈ",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "پیمائشی فیتہ",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04519",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 9,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک گیند کو اوپر کی طرف اچھالا گیا ہے۔ سب سے زیادہ بلند مقام پر اس کا اسراع (acceleration) کتنا ہوگا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 m / s^2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "5 m / s^2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "صفر",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "10 m / s^2",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04520",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک نیوٹن = ____",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 kg m−1 s−1",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1 kg m−1 s",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "1 kg m.s",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "1 kg m s−2",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04521",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "اگر کسی جسم کی رفتار دوگنی کر دی جائے تو اس پر عمل کرنے والی سینٹری پٹل فورس کتنی ہو جائے گی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "تین گنا",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "چار گنا",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "آدھی",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "دوگنا",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04522",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "نیوٹرل ایکویلبریم کی مثال ہے:",
+      "options": [
+        {
+          "label": "A",
+          "text": "ٹیبل",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "فٹ بال",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "میز پر رکھی ہوئی کتاب",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "پیرا ٹروپر",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04523",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "10N کی ایک فورس x-axis کے ساتھ عمل کر رہی ہے، اس کا افقی کمپوننٹ کتنا ہوگا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 N",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "0 N",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "5 N",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "15 N",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04524",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "زمین کے مرکز پر \"g\" کی قیمت کیا ہوگی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "∞",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1.6 m / s^2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0 m / s^2",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "9.8 m / s^2",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04525",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کلو واٹ آور کس مقدار کا یونٹ ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "ٹارک",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "قوت",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "طاقت",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "توانائی",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04526",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کسی جسم کی کثافت کس کے اصول سے معلوم کی جا سکتی ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "نیوٹن کا قانون",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "پاسکل کا قانون",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ارشمیدس کا اصول",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "ہک کا قانون",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04527",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 8,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "حرارت کی بہترین ریفلیکٹر کون سی سطح ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "بے رونق سیاہ سطح",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "سفید چمکدار سطح",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "رنگین سطح",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "چمکدار سلور سطح",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04528",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 9,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "کسی شے کا ٹمپریچر برابر ہوتا ہے :",
+      "options": [
+        {
+          "label": "A",
+          "text": "ہر مالیکیول کی مجموعی پوٹینشل توانائی کے",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ہر مالیکیول کی مجموعی کائنیٹک توانائی کے",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ہر مالیکیول کی اوسط کائنیٹک توانائی کے",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "ہر مالیکیول کی اوسط پوٹینشل توانائی کے",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04529",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "گلیڈرز ہوا میں زیادہ دیر تک کس وجہ سے رہ سکتے ہیں؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "پاور",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "کنڈکشن",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ریڈی ایشن",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "کنویکشن",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04530",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "32°F = ____",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 K",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "32 K",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "100 °C",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0 °C",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04531",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "بوائلنگ کا عمل مائع میں ____ ہوتا ہے۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "ہر جگہ سے",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "صرف نیچے سے",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "صرف درمیان سے",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "صرف اوپر والی سطح سے",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04532",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ینگ ماڈیولس کی اکائی کیا ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ms−1",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "kg / m2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "N / m2",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04533",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 8,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "1μm = ____",
+      "options": [
+        {
+          "label": "A",
+          "text": "1nm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1000nm",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0.01nm",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.001nm",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04534",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ڈسپلیسمنٹ-ٹائم گراف کا سلوپ کیا ظاہر کرتا ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "مومنٹم",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ایکسلریشن",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ویلاسٹی",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "سپیڈ",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04535",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "سینٹری پیٹل فورس ہمیشہ موشن کے ____ عمل کرتی ہے۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "مخالف",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "غیر متوازی",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "متوازی",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "عمودی",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04536",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 9,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "جب کسی جسم کا سینٹر آف گریوٹی اس کی بلند ترین پوزیشن پر ہو تو وہ کون سی حالت میں ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "نیوٹرل ایکولبریم",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ڈائنامک ایکولبریم",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "غیر قیام پذیر ایکولبریم",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "قیام پذیر ایکولبریم",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04537",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "مصنوعی سیارے کی مدار میں سپیڈ کس پر منحصر نہیں ہوتی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "G",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "زمین کا ماس",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "سیٹلائٹ کا ماس",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "زمین کا رداس",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04538",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "زمین کے سنٹر پر \"g\" کی قیمت ____ ہوگی۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "∞",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1.6m/s2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0 m / s2",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "9.8m/s2",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04539",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "فورس اور ڈسپلیسمنٹ کے درمیان کون سا زاویہ ہو کہ کام زیادہ سے زیادہ ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "30°",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0°",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "90°",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "60°",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04540",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "۱ پیکو گرام =",
+      "options": [
+        {
+          "label": "A",
+          "text": "10^{-6} g",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "10^{-3} g",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "10^{-12} g",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "10^{-15} g",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04541",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "اگر ایک پرندہ 3 سیکنڈ تک 0.3 ms^{-2} ایکسلریشن سے اڑے تو Δv کیا ہوگی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 ms^{-1}",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.9 ms^{-1}",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "2.4 ms^{-1}",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "1.95 ms^{-1}",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04542",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک فورس 2 سیکنڈ میں ایک جسم کا مومینٹم Δp=50kgms^{-1} تبدیل کرے تو فورس F معلوم کریں:",
+      "options": [
+        {
+          "label": "A",
+          "text": "25 N",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "100 N",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "2 N",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "50 N",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04543",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 3,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "1N فورس سے 0.5 m بلیڈ کی لمبائی والے پنکھے کا ٹارک کتنا ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "-0.5 Nm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.5 Nm",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0 Nm",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "2 Nm",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04544",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "اگر F=15N اور x=1.5m ہو تو سپرنگ کانسٹنٹ 'k' کی کیا ویلیو ہوگی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1Nm^{-2}",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "10Nm^{-1}",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "5N^{-1}m^{-1}",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "10Nm",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04546",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "تھرما میٹر کی ٹمپریچر میں تبدیلی کو یونیفارملی اور برابر دکھانے کی صلاحیت:",
+      "options": [
+        {
+          "label": "A",
+          "text": "سینسیٹیویٹی",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "رینج",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "لینیئریٹی",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "ریلا ئیبیلیٹی",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04547",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "لاؤڈ سپیکر میں کون سا میگنیٹک میٹیریل استعمال ہوتا ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "پیرا میگنیٹک",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ڈایا میگنیٹک",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "فیرو میگنیٹک",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "نان میگنیٹک",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "C",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04548",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 8,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک ائیر کنڈیشنر گھر کو ٹھنڈا کرنے کا مطالعہ ____ کا حصہ ہے۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "تھر موڈائی نیمکس",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "نیوکلئیر فزکس",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "آپٹکس",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "الیکٹر و میگناٹزم",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04549",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 9,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "فزکس کی کس برانچ میں ساؤنڈ کی ٹرانسمیشن اور کنٹرول سٹڈی کرتے ہیں؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "آپٹکس",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "اکاؤسٹکس",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "آسٹرونومی",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "کاسمیٹالوجی",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04550",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک کار کی ولاسٹی 2s میں 20ms−1 سے 56ms−1 ہو تو اس کی ایکسلریشن ہے:",
+      "options": [
+        {
+          "label": "A",
+          "text": "36ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "28ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "10ms−2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "18ms−2",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04551",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 2,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک 80kg ماس کا موٹر سائیکل 20ms−1 کی سپیڈ سے ایک دیوار سے 2000N کی قوت سے ٹکراتا ہے۔ ٹکراؤ کا وقت معلوم کریں۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.10 سیکنڈ",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.6 سیکنڈ",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.4 سیکنڈ",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.8 سیکنڈ",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04552",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ایک رنچ جس کی لمبائی 30 سینٹی میٹر ہے اس سے ایک نٹ کھولنے کے لیے 150 N کی قوت لگائی جاتی ہے تو کتنا ٹارک پیدا ہو گا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "35 Nm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "45 Nm",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "10 Nm",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "25 Nm",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04554",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "120 واٹ کی موٹر 200N وزن کو 30 میٹر تک کتنے وقت میں اٹھائے گی؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "50 سیکنڈ",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "60 سیکنڈ",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "70 سیکنڈ",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "80 سیکنڈ",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04555",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 4,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "رینج تھرمو میٹر کی ٹمپریچر میں تبدیلی کو یونیفار ملی دکھانے کی صلاحیت کیا کہلاتی ہے؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "لینیئر یٹی",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "سینسیٹیویٹی",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "رینج",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "ریلائیبلٹی",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "A",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04556",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 5,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "درج شدہ میں سے کس میں الیکٹرو میگنیٹ نہیں پایا جاتا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "لاؤڈ سپیکر",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "الیکٹرک موٹر",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "بجلی کا پنکھا",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "ایک ڈیجیٹل کلاک",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04557",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "میگنیٹک فیلڈ اس مقام پر زیادہ سٹرونگ ہوتی ہے جہاں میگنیٹک فیلڈ لائنز:",
+      "options": [
+        {
+          "label": "A",
+          "text": "باہمی عمود",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "باہمی پیرالل",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "باہمی دور ترین",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "باہمی قریب ترین",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04558",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 6,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "ڈیپ فریزر کی ورکنک بنیادی طور پر کا حصہ ہے۔",
+      "options": [
+        {
+          "label": "A",
+          "text": "ڈائنامکس",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "تھرمو ڈائنامکس",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "الیکٹرو میگنیٹزم",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "کائنا میٹکس",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04559",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 7,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "فزکس کی کس برانچ میں لائٹ کی نیچر اور خصوصیات سٹڈی کرتے ہیں؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "کاسمولوجی",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "آسٹرونومی",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "اکاو سٹکس",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "آپٹکس",
+          "is_correct": true
+        }
+      ],
+      "correct_key": "D",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    },
+    {
+      "code": "T1-04560",
+      "class_level": 9,
+      "subject": "Physics",
+      "chapter_no": 1,
+      "item_type": "mcq",
+      "language": "ur",
+      "difficulty": "medium",
+      "bloom_level": 1,
+      "marks": 1,
+      "stem_ur": "سکریو گیج کا لیسٹ کاؤنٹ:",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.001 mm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.01 mm",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0.1 mm",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "1 mm",
+          "is_correct": false
+        }
+      ],
+      "correct_key": "B",
+      "source_dataset": "MBZUAI/UrduMMLU",
+      "source_url": "https://huggingface.co/datasets/MBZUAI/UrduMMLU",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_text": "Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE",
+      "ingested_at": "2026-10-07T14:52:09+00:00",
+      "source_type": "dataset",
+      "status": "approved",
+      "tier": "A",
+      "upstream_source_name": "FBISE",
+      "upstream_source_url": "https://www.fbise.edu.pk",
+      "board": "FBISE",
+      "year": null
+    }
+  ]
+}

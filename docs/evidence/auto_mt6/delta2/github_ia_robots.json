@@ -1,0 +1,674 @@
+{
+ "github": {
+  "PTB question bank": [
+   {
+    "name": "ironidesflj/ctfl-question-bank-ptbr",
+    "lic": "MIT",
+    "size": 3268,
+    "updated": "2026-07-13T14:26:48Z"
+   }
+  ],
+  "Pakistan MCQ": [
+   {
+    "name": "abrarhussain73/Pakistan-Studies-MCQs-Generator",
+    "lic": null,
+    "size": 14,
+    "updated": "2025-11-12T14:35:23Z"
+   },
+   {
+    "name": "jjjffdfde/pakistan-mcqs",
+    "lic": null,
+    "size": 10649,
+    "updated": "2026-09-02T10:54:04Z"
+   },
+   {
+    "name": "ta20-max/pakistan-studies-mcq",
+    "lic": null,
+    "size": 0,
+    "updated": "2024-09-07T08:24:01Z"
+   },
+   {
+    "name": "nexa-com/Nexa-Pakistan-MCQS",
+    "lic": null,
+    "size": 344,
+    "updated": "2026-09-06T02:59:51Z"
+   },
+   {
+    "name": "ta20-max/Pakistan-Studies-MCQS",
+    "lic": null,
+    "size": 0,
+    "updated": "2024-09-07T08:19:29Z"
+   },
+   {
+    "name": "QaboolMuhammad/Pakistan-Studies-Interactive-MCQ-Quiz",
+    "lic": null,
+    "size": 11,
+    "updated": "2026-06-28T13:51:51Z"
+   },
+   {
+    "name": "hasnain7abbas/css-mpt-prep",
+    "lic": "MIT",
+    "size": 1257,
+    "updated": "2026-08-01T12:29:35Z"
+   },
+   {
+    "name": "danishkumar03410341-design/Simple-mcq-quiz",
+    "lic": null,
+    "size": 4,
+    "updated": "2026-02-20T04:50:35Z"
+   },
+   {
+    "name": "ik7814924-ai/mcq-prep-platform",
+    "lic": null,
+    "size": 20,
+    "updated": "2026-06-01T19:32:08Z"
+   },
+   {
+    "name": "ik7814924-ai/mcq-prep-portal",
+    "lic": null,
+    "size": 0,
+    "updated": "2026-06-01T19:02:55Z"
+   },
+   {
+    "name": "bhuttofaris-netizen/cssprep-Pakistan",
+    "lic": null,
+    "size": 3,
+    "updated": "2025-10-01T09:49:58Z"
+   },
+   {
+    "name": "sulphite1011/Pakistan-Studies-MCQs-Form-recommend-books-AHS-4th-semester",
+    "lic": null,
+    "size": 50,
+    "updated": "2026-05-12T06:03:06Z"
+   },
+   {
+    "name": "syedawais355/Studora_mcq",
+    "lic": null,
+    "size": 1588,
+    "updated": "2026-05-18T07:07:15Z"
+   },
+   {
+    "name": "saadshaikh2009312-hash/Pakistan-Studies-learning-portal",
+    "lic": null,
+    "size": 88,
+    "updated": "2026-09-26T04:31:09Z"
+   },
+   {
+    "name": "MattiUllahKhan/alljobspreparation",
+    "lic": "NOASSERTION",
+    "size": 546,
+    "updated": "2026-04-21T00:54:32Z"
+   }
+  ],
+  "Urdu questions": [
+   {
+    "name": "abdullahbutt/leben-in-deutschland-test",
+    "lic": "MIT",
+    "size": 89338,
+    "updated": "2026-09-29T16:24:24Z"
+   },
+   {
+    "name": "ahsanfarooqui/UQuAD---Urdu-Question-Answer-Dataset",
+    "lic": "CC0-1.0",
+    "size": 40,
+    "updated": "2024-09-28T08:20:34Z"
+   },
+   {
+    "name": "nabeelDanish/Urdu-Q-A-System",
+    "lic": "MIT",
+    "size": 291,
+    "updated": "2020-08-11T08:58:10Z"
+   },
+   {
+    "name": "aasherkamal216/STT_TTS",
+    "lic": null,
+    "size": 99,
+    "updated": "2024-11-12T17:12:51Z"
+   },
+   {
+    "name": "muhammadjunaidai/UrduRAG",
+    "lic": null,
+    "size": 878,
+    "updated": "2026-09-07T17:16:44Z"
+   },
+   {
+    "name": "M-Abdullah-Ali-2468/urdu-questions-generator",
+    "lic": null,
+    "size": 7906,
+    "updated": "2026-09-13T18:43:38Z"
+   },
+   {
+    "name": "saqadir/urdubot",
+    "lic": null,
+    "size": 549,
+    "updated": "2023-09-09T10:42:02Z"
+   },
+   {
+    "name": "laibashakil/UrduBuddy",
+    "lic": "MIT",
+    "size": 879,
+    "updated": "2025-06-22T20:12:27Z"
+   },
+   {
+    "name": "HuzaifaaNaveed/Talaash-Multilingual-RAG",
+    "lic": null,
+    "size": 409,
+    "updated": "2026-06-30T07:06:57Z"
+   },
+   {
+    "name": "raohassansites/Urdu-Portal",
+    "lic": null,
+    "size": 389,
+    "updated": "2023-06-16T10:42:16Z"
+   },
+   {
+    "name": "HasnatKhan010/raabta",
+    "lic": null,
+    "size": 2706,
+    "updated": "2026-08-30T10:59:42Z"
+   },
+   {
+    "name": "hania-hammad-hashmi/roman-urdu-gujrati-faq-assistant",
+    "lic": null,
+    "size": 77,
+    "updated": "2026-09-08T03:13:20Z"
+   },
+   {
+    "name": "Arfa-Ahsan/UrduWhiz",
+    "lic": null,
+    "size": 74,
+    "updated": "2025-07-09T19:02:14Z"
+   },
+   {
+    "name": "Haris-Mughal/Urdu-to-English-RAG",
+    "lic": null,
+    "size": 23,
+    "updated": "2026-03-08T06:20:14Z"
+   },
+   {
+    "name": "zaini459/Urdu-to-English-Rag-ocr",
+    "lic": null,
+    "size": 16,
+    "updated": "2026-03-08T17:47:59Z"
+   }
+  ],
+  "Punjab education data": [
+   {
+    "name": "hamnaalim/Punjab_Education_system",
+    "lic": null,
+    "size": 4,
+    "updated": "2025-01-17T14:08:39Z"
+   },
+   {
+    "name": "wisabd/SchoolLocationProject-Python-MYSQL",
+    "lic": "MIT",
+    "size": 121,
+    "updated": "2025-10-18T17:03:18Z"
+   },
+   {
+    "name": "Maryam053/Educational-Gap-Analysis-in-Punjab",
+    "lic": null,
+    "size": 333,
+    "updated": "2026-07-23T16:56:04Z"
+   },
+   {
+    "name": "MuhammadAhmad78/punjab-education-priority-dashboard",
+    "lic": "MIT",
+    "size": 37,
+    "updated": "2026-08-14T21:52:59Z"
+   },
+   {
+    "name": "maaz117/Education-Enchancement-Initiative-Punjab",
+    "lic": null,
+    "size": 15711,
+    "updated": "2024-03-20T08:40:36Z"
+   },
+   {
+    "name": "zohaibsaleem344/Data-Analysis-of-Punjab-School-Enrollment",
+    "lic": null,
+    "size": 829,
+    "updated": "2024-12-16T04:56:07Z"
+   },
+   {
+    "name": "zarkhanali/Punjab-school-data-analysis",
+    "lic": null,
+    "size": 0,
+    "updated": "2026-04-16T05:56:19Z"
+   },
+   {
+    "name": "BiyaJerry/DATA-VISUALIZATION-OF-PAKISTAN-EDUCATIONAL-INSTITUTES",
+    "lic": null,
+    "size": 46,
+    "updated": "2022-01-31T04:52:22Z"
+   },
+   {
+    "name": "Saba-Gul/Panjab-School-system-Analysis-for-Budget-Allocation",
+    "lic": null,
+    "size": 12359,
+    "updated": "2024-04-18T13:12:11Z"
+   },
+   {
+    "name": "lovnishverma/dte_dashboard",
+    "lic": "MIT",
+    "size": 170489,
+    "updated": "2026-04-14T07:11:18Z"
+   },
+   {
+    "name": "mr-hassantariq/School_Data_Analysis_Project",
+    "lic": null,
+    "size": 23006,
+    "updated": "2025-01-04T18:11:40Z"
+   },
+   {
+    "name": "ravikantmahi/FSP-Dashboard",
+    "lic": null,
+    "size": 11113,
+    "updated": "2026-08-17T17:34:02Z"
+   },
+   {
+    "name": "jeryrepo/Excel-Project",
+    "lic": null,
+    "size": 16860,
+    "updated": "2024-03-05T10:14:27Z"
+   },
+   {
+    "name": "TahirWahla/Assignment-01",
+    "lic": null,
+    "size": 483,
+    "updated": "2022-04-19T18:28:13Z"
+   }
+  ]
+ },
+ "ia": {
+  "Pakistan past papers": {
+   "numFound": 4,
+   "docs": [
+    {
+     "identifier": "pakbooks-seed-0056",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Cambridge O Level Pakistan Studies (2059) Past Papers Hub"
+    },
+    {
+     "identifier": "3rd-year-solved-past-papers",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+     "title": "3rd Year Solved Past Papers"
+    },
+    {
+     "identifier": "dae-gen-311-islamiat-pakistan-studies-book-preview",
+     "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "DAE GEN-311 Islamiat & Pakistan Studies Book (Preview)"
+    },
+    {
+     "identifier": "pakbooks-seed-0434",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "PapaCambridge O Level Pakistan Studies (2059) Past Papers Archive"
+    }
+   ]
+  },
+  "Punjab textbook": {
+   "numFound": 18,
+   "docs": [
+    {
+     "identifier": "pakbooks-seed-0025",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 10 (Punjab, English Medium)"
+    },
+    {
+     "identifier": "1-enhanced-product-review-recommendations-using-collaborative-filteringand-singu",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "1 Enhanced+ Product+ Review+ Recommendations+ Using+ Collaborative+ Filtering+and+ Singular+ Value+ Decomposition"
+    },
+    {
+     "identifier": "fjar-vol-2-02-25004-a",
+     "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+     "title": "Misconceptions in Basic Scientific Concepts: A Case Study of Primary School Learners in South Punjab, Pakistan"
+    },
+    {
+     "identifier": "pakbooks-seed-0159",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Computer Science Class 9 (Punjab Board, Urdu Medium)"
+    },
+    {
+     "identifier": "pakbooks-seed-0029",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 12 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0024",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 10 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0026",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Physics Class 11 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0158",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 9 (Punjab Board, English Medium)"
+    },
+    {
+     "identifier": "ksnt-third-sanskrit-reader-punjab-education-department-",
+     "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "title": "Third Sanskrit Reader Punjab Education Department Sanskrit And Hindi Sanskrit Textbook Lahore 1935 Rai Sahib M Gulab Singh And Sons"
+    },
+    {
+     "identifier": "pakbooks-seed-0152",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Pakistan Studies Class 9 (Punjab Board, Urdu)"
+    },
+    {
+     "identifier": "pakbooks-seed-0030",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 11 (Punjab)"
+    },
+    {
+     "identifier": "fjar-vol-4-02-26001-a",
+     "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+     "title": "From Awareness to Action: Environmental Literacy and Pedagogical Depth in Punjab’s Secondary Level English Textbooks"
+    },
+    {
+     "identifier": "pakbooks-seed-0031",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 12 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0027",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Physics Class 12 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0028",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 11 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0032",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Mathematics Class 11 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0023",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 9 (Punjab)"
+    },
+    {
+     "identifier": "pakbooks-seed-0157",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Mathematics Class 9 (Punjab Board, Urdu Medium)"
+    }
+   ]
+  },
+  "FBISE": {
+   "numFound": 15,
+   "docs": [
+    {
+     "identifier": "pakbooks-seed-0002",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 10 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0006",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 12 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0007",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Computer Science Class 11 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0005",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Biology Class 11 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0209",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Tarjuma Quran HSSC-I Notes (FBISE, Urdu)"
+    },
+    {
+     "identifier": "10th-pakistan-study-model-paper-and-guess-papers-fbise",
+     "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "10th Pakistan Study Model Paper And Guess Papers FBISE"
+    },
+    {
+     "identifier": "pakbooks-seed-0010",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "English Textbook Class 12 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0011",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Mathematics Class 12 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0160",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Class 12 Chemistry Chapter 2: Electrochemistry (Urdu Notes)"
+    },
+    {
+     "identifier": "pakbooks-seed-0001",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 9 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0009",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "English Book I Class 11 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0008",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Computer Science Class 12 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0216",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Pakistan Studies Class 9 Model Paper & Guess Papers (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0004",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 12 (FBISE)"
+    },
+    {
+     "identifier": "pakbooks-seed-0003",
+     "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "title": "Chemistry Class 11 (FBISE)"
+    }
+   ]
+  },
+  "Urdu MCQ": {
+   "numFound": 0,
+   "docs": []
+  },
+  "Pakistan education": {
+   "numFound": 319,
+   "docs": [
+    {
+     "identifier": "dli.pahar.3201",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Haibak and Kashmir-Smast--Buddhist cave-temples in Afghanistan and Pakistan ed"
+    },
+    {
+     "identifier": "dli.pahar.3519",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Hunza und China (1761-1891) : 130 Jahre e. Beziehung u. ihre Bedeutung für d. wirtschaftl. u. polit. Entwicklung Hunzas im 18. u. 19. Jh."
+    },
+    {
+     "identifier": "dli.pahar.3661",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "New light on Central Asia"
+    },
+    {
+     "identifier": "dli.pahar.2968",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Kashmir in Maps"
+    },
+    {
+     "identifier": "dli.pahar.2969",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Kashmir--Basic Information in Maps"
+    },
+    {
+     "identifier": "dli.pahar.3332",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "North-West Frontier Of West Pakistan"
+    },
+    {
+     "identifier": "dli.pahar.3334",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Plant Collectors in West Pakistan and Kashmir"
+    },
+    {
+     "identifier": "exploring-the-nexus-terrorism-and-economic-growrh-in-pak",
+     "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Exploring the Nexus: Terrorism and Economic Growth in Pakistan"
+    },
+    {
+     "identifier": "quality-in-higher-education-evidence-from-pakistan",
+     "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Quality in higher education- Evidence from Pakistan"
+    },
+    {
+     "identifier": "dli.doa.166",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+     "title": "Secession and Security"
+    },
+    {
+     "identifier": "karnataka-state-archives-RGVlcGFrNDMxNzEx-RGVlcGFrMQ",
+     "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+     "title": "1964_Part_1_Jan_to_Dec_255.pdf"
+    },
+    {
+     "identifier": "jrss-june21",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "JRSS Full Issue (Jun-2021)"
+    },
+    {
+     "identifier": "quran-arabic-noorehuda",
+     "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "Quran Arabic Noorehuda"
+    },
+    {
+     "identifier": "quran-hindi-word-for-word-hafiz-nazar-ahmed",
+     "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "Quran Hindi Word For Word Hafiz Nazar Ahmed"
+    },
+    {
+     "identifier": "dli.pahar.3012",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "title": "Kashmir in Maps"
+    },
+    {
+     "identifier": "biography-of-dr.-kamal-hossain",
+     "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Biography of Dr. Kamal Hossain: The Man, The Mind and The Nation"
+    },
+    {
+     "identifier": "scharia-und-entwicklungszusammenarbeit",
+     "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+     "title": "Scharia und Entwicklungszusammenarbeit"
+    },
+    {
+     "identifier": "quran-tafsir-anwarul-bayan-vol-01",
+     "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "Quran Tafsir Anwarul Bayan Vol 01"
+    },
+    {
+     "identifier": "the-noble-quran-hindi-muhsin-khan-and-taqi-ud-din-al-hilali",
+     "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+     "title": "The Noble Quran Hindi Muhsin Khan And Taqi Ud Din Al Hilali"
+    },
+    {
+     "identifier": "imran-khan-2.0",
+     "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+     "title": "Imran Khan 2.0"
+    },
+    {
+     "identifier": "38IffatSabirChaudhry",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+     "title": "ONE-WINDOW SOLUTION TO SKILLS DEVELOPMENT OF WAR-STRUCK YOUTH OF NORTHERN REGION OF PAKISTAN"
+    },
+    {
+     "identifier": "gov.gpo.fdsys.CHRG-114hhrg97855",
+     "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+     "title": "CIVIL NUCLEAR COOPERATION WITH PAKISTAN: PROSPECTS AND CONSEQUENCES"
+    },
+    {
+     "identifier": "MonthlyGhazali",
+     "licenseurl": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "MonthlyGhazali"
+    },
+    {
+     "identifier": "mafhoom-muntkhib-ayaat-ul-quran-by-nomani",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "Mafhoom Muntkhib Ayaat Ul Quran By Nomani"
+    },
+    {
+     "identifier": "jshs-2023-v2-demographic-influences-on-aging",
+     "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Demographic influences on perception of aging, appearance-related consciousness, and negative self-perception among young and middle-aged adult women"
+    },
+    {
+     "identifier": "20-servant-leadershipand-its-rolein-promoting-organizational-citizenship-behavio",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "20 Servant+ Leadership+and+ Its+ Role+in+ Promoting+ Organizational+ Citizenship+ Behaviour,+ Employee+ Wellbeing"
+    },
+    {
+     "identifier": "20250512_20250512_0502",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "خواتین کی صحت۔ حمل(دوسرا حصہ)"
+    },
+    {
+     "identifier": "lj-bpmr-ri-2023-000012",
+     "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Assessment of over-the-counter medication use among pregnant women visiting public and private tertiary hospitals in Lahore, Pakistan"
+    },
+    {
+     "identifier": "10-chat-gptin-education-learning-outcomesand-facilitating-knowledge-acquisition",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "10 Chat GPT+in+ Education+ Learning+ Outcomes+and+ Facilitating+ Knowledge+ Acquisition"
+    },
+    {
+     "identifier": "13-integrating-massive-open-online-courses-moocsinto-traditional-classrooms-impa",
+     "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+     "title": "13 Integrating+ Massive+ Open+ Online+ Courses+ MOOCs+into+ Traditional+ Classrooms Impact+on+ Student+ Engagement+ Learning+ Outcomes"
+    }
+   ]
+  }
+ },
+ "robots": {
+  "khanacademypakistan.org": {
+   "status": 200,
+   "blanket_disallow": []
+  },
+  "sabaq.pk": {
+   "status": 200,
+   "blanket_disallow": []
+  },
+  "schoolzi.com": {
+   "status": 200,
+   "blanket_disallow": [
+    "Disallow:"
+   ]
+  },
+  "taleem360.com": {
+   "status": 200,
+   "blanket_disallow": []
+  },
+  "ustad360.com": {
+   "status": 200,
+   "blanket_disallow": []
+  },
+  "smartparho.com": {
+   "status": 200,
+   "blanket_disallow": []
+  },
+  "docsity.com": {
+   "status": 403
+  }
+ }
+}

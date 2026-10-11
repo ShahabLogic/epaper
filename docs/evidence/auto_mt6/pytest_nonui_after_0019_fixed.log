@@ -1,0 +1,53 @@
+.............................................................s.......... [ 24%]
+........................................................................ [ 48%]
+.....................F.................................................. [ 72%]
+.....................................................................F.. [ 96%]
+.........                                                                [100%]
+=================================== FAILURES ===================================
+___________ test_imported_rows_wear_the_school_badge_and_are_usable ____________
+
+client = <starlette.testclient.TestClient object at 0x7f0d03e7ae00>
+db = <sqlalchemy.orm.session.Session object at 0x7f0d0110ad50>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTcxMjAsImV4cCI6MTc5MTY4NTkyMH0.aFQx1i7fBGj8YZ5LhSZsv6dp7xBC0uZbsIB_QtBpa_o'}
+
+    def test_imported_rows_wear_the_school_badge_and_are_usable(client, db, teacher):
+        r = client.get("/api/questions?limit=1000", headers=teacher)
+        imported = [q for q in r.json() if q["source_type"] == "teacher_imported"]
+>       assert imported, "the import above must be visible in the bank"
+E       AssertionError: the import above must be visible in the bank
+E       assert []
+
+tests/test_slice3_import.py:286: AssertionError
+_____________________ test_tier_b_visible_to_teachers_only _____________________
+
+client = <starlette.testclient.TestClient object at 0x7f0d01da6ad0>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTcxNTQsImV4cCI6MTc5MTY4NTk1NH0.LV5IWtwat6D9oIXlEnbj_YQGTvUIhJuLXyYHxkYp0dE'}
+student = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0IiwiZW1haWwiOiJzdHVkZW50QHNjaG9vbC5wayIsInJ...VkZW50Iiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTcxNTQsImV4cCI6MTc5MTY4NTk1NH0.KQ86ABWeXcSggpcaMPk_gBhgozjs7ZiVoLP5377MPLk'}
+
+    def test_tier_b_visible_to_teachers_only(client, teacher, student):
+        """Spec: 'Tier B questions become visible to that school's teachers only.'"""
+>       assert len(_tier_b_ids(client, teacher)) > 0, "an enabled school's teachers see the pool"
+E       AssertionError: an enabled school's teachers see the pool
+E       assert 0 > 0
+E        +  where 0 = len(set())
+E        +    where set() = _tier_b_ids(<starlette.testclient.TestClient object at 0x7f0d01da6ad0>, {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2NTcxNTQsImV4cCI6MTc5MTY4NTk1NH0.LV5IWtwat6D9oIXlEnbj_YQGTvUIhJuLXyYHxkYp0dE'})
+
+tests/test_tier_b.py:146: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /home/user/backend/.venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_slice3_import.py::test_imported_rows_wear_the_school_badge_and_are_usable
+FAILED tests/test_tier_b.py::test_tier_b_visible_to_teachers_only - Assertion...
+2 failed, 294 passed, 1 skipped, 58 deselected, 6 warnings in 114.92s (0:01:54)

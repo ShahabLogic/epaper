@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/backend/app/seed.py", line 385, in <module>
+    check_seed_passwords({
+    ~~~~~~~~~~~~~~~~~~~~^^
+        SUPER_ADMIN_EMAIL: SUPER_ADMIN_PASSWORD, SCHOOL_ADMIN_EMAIL: SCHOOL_ADMIN_PASSWORD,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        TEACHER_EMAIL: TEACHER_PASSWORD, STUDENT_EMAIL: STUDENT_PASSWORD,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        OTHER_TEACHER_EMAIL: OTHER_TEACHER_PASSWORD,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+  File "/home/user/backend/app/startup_guard.py", line 51, in check_seed_passwords
+    raise UnsafeProductionConfig(
+    ...<2 lines>...
+    )
+app.startup_guard.UnsafeProductionConfig: APP_ENV=production and the password for seed account super@paperdesk.pk is a known development password. Choose another.

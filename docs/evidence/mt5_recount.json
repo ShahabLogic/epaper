@@ -1,0 +1,52 @@
+{
+  "db": "backend/expansion/phase_b_validation.db",
+  "files_on_disk_total": 150,
+  "files_on_disk_unique_sha256": 147,
+  "note_copies": "3 BIEK PDFs exist twice (past_papers and model_papers copies); the unique count is the library count",
+  "files_matching_an_index_row_by_sha256": 147,
+  "files_without_index_row": [],
+  "index_rows": 147,
+  "index_rows_without_file": [],
+  "doc_types": {
+    "past_paper": 144,
+    "model_paper": 3
+  },
+  "excluded_reasons": {
+    "BISE Act/Rules/Regulations: legal text, not a question paper": 3
+  },
+  "searchable_documents": 144,
+  "pages_by_status": {
+    "ok": 731,
+    "text_unavailable": 290
+  },
+  "questions_by_source_type_and_status": [
+    [
+      "authored",
+      "approved",
+      87
+    ],
+    [
+      "dataset",
+      "approved",
+      50
+    ],
+    [
+      "dataset",
+      "draft",
+      1410
+    ],
+    [
+      "imported",
+      "quarantined",
+      12
+    ],
+    [
+      "past_paper",
+      "draft",
+      21
+    ]
+  ],
+  "approved_questions_by_class": {
+    "9": 137
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "mode": "from-text",
+  "started_at": "2026-10-10T13:25:37.583565+00:00",
+  "write": true,
+  "manifest_fetched": 144,
+  "selected": 1,
+  "skipped": [],
+  "papers": [
+    {
+      "sha8": "a3cd2a04",
+      "board": "BIEK",
+      "year": 2026,
+      "session": null,
+      "doc_type": "model_paper",
+      "source_type": "model_paper",
+      "source_url": "https://biek.edu.pk/ModelPaper/2026/SCI%20GENERAL%20Mathematics-II-NEW-BOOK%20MODEL%20PAPER%202026.pdf",
+      "subject": "Mathematics",
+      "class_level": 11,
+      "chars": 7785,
+      "pages_total": 4,
+      "pages_ok": 4,
+      "pages_unavailable": 0,
+      "status": "ok",
+      "drafts": 0,
+      "rejected": 0,
+      "draft_codes": []
+    }
+  ],
+  "drafts_total": 0,
+  "rejected_total": 0,
+  "provider": "offline"
+}

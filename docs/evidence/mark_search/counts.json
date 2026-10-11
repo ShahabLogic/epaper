@@ -1,0 +1,42 @@
+{
+  "api": "http://127.0.0.1:8001",
+  "ui": "http://127.0.0.1:3001",
+  "marks": {
+    "1": {
+      "total": 114,
+      "rows_checked": 114,
+      "rows_with_other_marks": []
+    },
+    "2": {
+      "total": 23,
+      "rows_checked": 23,
+      "rows_with_other_marks": []
+    },
+    "3": {
+      "total": 0,
+      "rows_checked": 0,
+      "rows_with_other_marks": []
+    },
+    "5": {
+      "total": 0,
+      "rows_checked": 0,
+      "rows_with_other_marks": []
+    },
+    "8": {
+      "total": 0,
+      "rows_checked": 0,
+      "rows_with_other_marks": []
+    },
+    "10": {
+      "total": 0,
+      "rows_checked": 0,
+      "rows_with_other_marks": []
+    }
+  },
+  "mark_5_mcq": {
+    "total": 0,
+    "rows_with_other_marks_or_types": []
+  },
+  "all_rows": 137,
+  "sum_of_mark_totals": 137
+}

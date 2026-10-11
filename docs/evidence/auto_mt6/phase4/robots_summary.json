@@ -1,0 +1,49 @@
+{
+ "khanacademypakistan.org": {
+  "robots_status": 200,
+  "robots_final": "https://khanacademypakistan.org/robots.txt",
+  "robots_head": "User-agent: *\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://khanacademypakistan.org/sitemap.xml\r\nSitemap: https://khanacademypakistan.org/sitemap.rss\n",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "sabaq.pk": {
+  "robots_status": 200,
+  "robots_final": "https://sabaq.pk/robots.txt",
+  "robots_head": "User-agent: *\r\n\r\nUser-agent: GoogleBot\r\nDisallow: /src/\r\nDisallow: /cache/\r\nDisallow: /composer/\r\nDisallow: /config/\r\nAllow: /\r\n\r\nUser-agent: GoogleBot-Mobile\r\nDisallow: /src/\r\nDisallow: /cache/\r\nDisallow: /composer/\r\nDisallow: /config/\r\nAllow: /\r\n\r\nUser-agent: GoogleBot-Image\r\nDisallow: /src/\r\nDisallow: /cache/\r\nDisallow: /composer/\r\nDisallow: /config/\r\nAllow: /\r\n\r\nUser-agent: Mediapartners-Google\r\nDisallow: /src/\r\nDisallow: /cache/\r\nDisallow: /composer/\r\nDisallow: /config/\r\nAllow: /\r\n\r\nUser-agent: Adsbot-Google\r\nDisallow: /src/\r\nDisallow: /cache/\r\nDisallow: /composer/\r\nDisallow: /config/\r\nAl",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "schoolzi.com": {
+  "robots_status": 200,
+  "robots_final": "https://www.schoolzi.com/robots.txt",
+  "robots_head": "User-agent: *\nDisallow:\n",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "taleem360.com": {
+  "robots_status": 200,
+  "robots_final": "https://www.taleem360.com/robots.txt",
+  "robots_head": "# robots.txt — https://www.taleem360.com\n# Policy: index EVERYTHING except the admin panel and the JSON API. Search engines\n# AND AI answer engines are explicitly welcome — we want to be both indexed and\n# cited. Nothing here blocks Googlebot/Bingbot from any public content.\n#\n# ⚠️ DO NOT re-add \"Disallow: /gcs\". The site-search page is kept out of the index\n#    by its own <meta name=\"robots\" content=\"noindex, follow\"> (front/search/\n#    site-search.blade.php), and a Disallow would stop Google from ever READING\n#    that noindex — which is exactly how 10 /gcs URLs ended up as \"Indexed, thoug",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "ustad360.com": {
+  "robots_status": 200,
+  "robots_final": "https://ustad360.com/robots.txt",
+  "robots_head": "User-agent: *\r\nDisallow: /wp-admin/\r\nDisallow: /wp-includes/\r\nDisallow: /wp-content/plugins/*\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://www.ustad360.com/sitemap_index.xml",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "smartparho.com": {
+  "robots_status": 200,
+  "robots_final": "https://smartparho.com/robots.txt",
+  "robots_head": "User-Agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /dashboard/\nDisallow: /api/\nDisallow: /login\nDisallow: /signup\nDisallow: /onboarding\n\nHost: https://smartparho.com\nSitemap: https://smartparho.com/sitemap.xml\n",
+  "allow_root_generic": true,
+  "disallow_all_generic": false
+ },
+ "docsity.com": {
+  "robots_status": 403,
+  "robots_final": "https://docsity.com/robots.txt",
+  "robots_head": ""
+ }
+}

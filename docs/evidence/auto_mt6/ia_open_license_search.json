@@ -1,0 +1,920 @@
+{
+ "(Pakistan OR Urdu OR Punjab) AND mediatype:texts AND licenseurl:\"https://creativecommons.org/licenses/by/4.0/\"": {
+  "numFound": 15998,
+  "start": 0,
+  "docs": [
+   {
+    "identifier": "india.highcourt.judgement.phhc010384451999",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010384451999 (2007-08-23)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010350421996",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010350421996 (2007-09-13)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010030022007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010030022007 (2007-09-18)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010763692005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010763692005 (2007-01-15)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010377231995",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010377231995 (2007-05-09)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010679972005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010679972005 (2007-07-05)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010252872007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010252872007 (2007-10-15)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010440732007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010440732007 (2007-07-20)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010095272006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010095272006 (2007-11-29)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010204752007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010204752007 (2007-05-17)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010818322007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010818322007 (2007-02-22)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010490842006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010490842006 (2007-03-29)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010879702006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010879702006 (2007-08-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010071081984",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010071081984 (2007-04-27)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010144841989",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010144841989 (2007-03-07)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010785912005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010785912005 (2007-03-08)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010188372007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010188372007 (2007-01-16)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010624772007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010624772007 (2007-04-19)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010003881989",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010003881989 (2007-02-14)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010572742006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010572742006 (2007-07-09)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010623642007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010623642007 (2007-04-18)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010333402007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010333402007 (2007-10-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010259232005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010259232005 (2007-04-03)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010031961994",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010031961994 (2007-11-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010023382007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010023382007 (2007-05-31)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.hbhc010026232006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court for State of Telangana - HBHC010026232006 (2007-09-07)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010232182007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010232182007 (2007-01-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010226902002",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010226902002 (2007-10-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010232202007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010232202007 (2007-02-28)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010346742006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010346742006 (2007-07-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010530202006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010530202006 (2007-03-20)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010559452006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010559452006 (2007-07-05)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010540042007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010540042007 (2007-10-08)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010592792006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010592792006 (2007-01-08)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010593212007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010593212007 (2007-09-10)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010642042006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010642042006 (2007-04-05)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010643662007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010643662007 (2007-12-11)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010646662007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010646662007 (2007-01-09)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010632152005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010632152005 (2007-05-18)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010001592006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010001592006 (2007-04-17)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010729662007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010729662007 (2007-07-31)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010729712007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010729712007 (2007-09-07)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010726692006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010726692006 (2007-09-25)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010784772007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010784772007 (2007-04-24)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010051202006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010051202006 (2007-08-13)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010090771996",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010090771996 (2007-12-11)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010217822007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010217822007 (2007-10-08)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010335532006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010335532006 (2007-01-30)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010335702004",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010335702004 (2007-08-24)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010401892006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010401892006 (2007-01-09)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010407902006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010407902006 (2007-02-01)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010433792003",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010433792003 (2007-03-26)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010500742007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010500742007 (2007-01-09)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010501512007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010501512007 (2007-10-15)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010813052007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010813052007 (2007-12-20)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010814302006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010814302006 (2007-10-16)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010815352007",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010815352007 (2007-01-08)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010056662005",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010056662005 (2007-01-15)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010061062006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010061062006 (2010-02-22)"
+   },
+   {
+    "identifier": "india.highcourt.judgement.phhc010525052006",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "High Court of Punjab and Haryana - PHHC010525052006 (2007-04-23)"
+   }
+  ]
+ },
+ "(Pakistan OR Urdu OR Punjab) AND mediatype:texts AND licenseurl:\"https://creativecommons.org/licenses/by-sa/4.0/\" AND -identifier:pakbooks-seed*": {
+  "numFound": 82,
+  "start": 0,
+  "docs": [
+   {
+    "identifier": "the-islamic-social-order-and-its-premises-in-modern-territorial-boundaries-an-analytical-perspective",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "The Islamic Social Order And Its Premises In Modern Territorial Boundaries An Analytical Perspective"
+   },
+   {
+    "identifier": "a-comprehensive-analysis-of-community-preparedness-in-punjab",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "A Comprehensive Analysis Of Community Preparedness In Punjab"
+   },
+   {
+    "identifier": "3098_20251017",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Ethnobotanical Plants from Dhanaula Area of District Barnala, Punjab (India)"
+   },
+   {
+    "identifier": "aal-e-ameer-aal-e-nafees-naqvi-bukhari-firozabadi-hyderabadi-sadat-0",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "آلِ امیر، آلِ نفیس، ساداتِ نقوی بخاری فیروزآبادی و حیدرآبادی تاریخی آرکائیو / Aal-e-Ameer, Aal-e-Nafees, Naqvi Bukhari Firozabadi & Hyderabadi Sadat Historical Archive — آزاد دائرۃ المعارف، ویکیپیڈیا، گلزارِ جلالیہ و تحقیقی مخطوطات / Urdu Wikipedia, Gulza"
+   },
+   {
+    "identifier": "10.11591ijece.v9i1.pp78-84",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Fault detection in power transformers using random neural networks"
+   },
+   {
+    "identifier": "1.2.4_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "1.2.4 اسلامی فلاحی ریاست کے اساسی تصورات اورعوامی فلاح میں اس کاکردار"
+   },
+   {
+    "identifier": "20211228_20211228_1756",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "ماحولیاتی آلودگی اور ہماری ذمہ داریاں سیرت النبی صلی اللہ علیہ والہ وسلم کی روشنی میں"
+   },
+   {
+    "identifier": "19_20200419",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Quantitative studies on chhana (soft cheese) prepared from cow and buffalo milk"
+   },
+   {
+    "identifier": "20211228_20211228_1812",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "استنباطِ احکام میں فقہائے احناف اور اہل ظواہر کا منہج اور عصری معنویت"
+   },
+   {
+    "identifier": "20211228_20211228_1815",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "اسلام کا فوجداری قانون اور اس کے مقاصد ایک تحقیقی مطالعہ"
+   },
+   {
+    "identifier": "20211228_20211228_1750",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "مولانا محمد نافع کی تصنیف”رحماء بینھم“کا تحقیقی وتنقیدی جائزہ"
+   },
+   {
+    "identifier": "10.11591ijece.v8i6.pp5245-5252",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Analysing Tuberculosis Trends in South Asia"
+   },
+   {
+    "identifier": "10.11591ijere.v14i1.30056",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Impact of self-esteem and overall life satisfaction on perceived social competence in university students"
+   },
+   {
+    "identifier": "20211228_20211228_1911",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "منصوص وغیر منصوص ادلہ فقہائے کرام کی آرا کی روشنی میں"
+   },
+   {
+    "identifier": "gulzar-e-jalaliya",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "گلزار جلالیہ آزاد دائرۃ المعارف، ویکیپیڈیا"
+   },
+   {
+    "identifier": "92837",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Enhancing Vietnam Bank Management and Governance via References of Several Northern Asian Corporate Governance Standards after the Global Crisis - Cases in Singapore and Pakistan"
+   },
+   {
+    "identifier": "20211228_20211228_1742",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "صحابہ کی تمثیل سازی کا شرعی حکم"
+   },
+   {
+    "identifier": "20211228_20211228_1908",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "مسئلہ “بیع بالشرط ” فقہاءکی آراءاورمعاصرمعیشت کےتناظرمیں تحقیقی وتجزیاتی مطالعہ"
+   },
+   {
+    "identifier": "2.1.3_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "2.1.3"
+   },
+   {
+    "identifier": "2.1.6_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "2.1.6"
+   },
+   {
+    "identifier": "2.1.2_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "2.1.2"
+   },
+   {
+    "identifier": "artificial-intelligence-as-a-weapon-of-digital-warfare-competing-us-and-iranian",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Artificial Intelligence As A Weapon Of Digital Warfare Competing US And Iranian"
+   },
+   {
+    "identifier": "31-21007-ijaas-acc-2-oct-24-rev-12-sep-24-rec-8-oct-23-edit-ms",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Water quality assessment of groundwater resources in rural areas of Karachi, Pakistan"
+   },
+   {
+    "identifier": "echoes-within",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Echoes Within"
+   },
+   {
+    "identifier": "22_20200419",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Isolation and Identification of Fungal Pathogens Associated with Diseases of Onion Crop in District Swat, Pakistan"
+   },
+   {
+    "identifier": "53-36919-ijeecs",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Deep learning for economic transformation: a parametric review"
+   },
+   {
+    "identifier": "20211228_20211228_1745",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "علامہ وہبہ الزحیلی کا اسلوب تفسیر، التفسیر المنیر کی روشنی میں ایک تجزیاتی مطالعہ"
+   },
+   {
+    "identifier": "20211228_20211228_1824",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "اسلامی اُصولوں کے تناظر میں سوشلزم کا تنقیدی جائزہ"
+   },
+   {
+    "identifier": "laboob-e-kabir",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Laboob E Kabir یونانی طب کا انمول خزانہ صحت اور طاقت کا راز"
+   },
+   {
+    "identifier": "20211228_20211228_1904",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "عصری مسائل کے حل میں سد الذرائع و فتح الذرائع کی ضرورت و اہمیت ایک تحقیقی مطالعہ"
+   },
+   {
+    "identifier": "10.11591edulearn.v20i2.22856",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Empirical insights on quality education adoption and institutional loyalty"
+   },
+   {
+    "identifier": "1.2.2_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "1.2.2 عصرحاضر کےتناظر میں اسلامی فلاحی ریاست کےاصول ومبادی"
+   },
+   {
+    "identifier": "1.2.5_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "1.2.5 حدیث کے انسائیکلوپیڈیا اور ان کا تعارف"
+   },
+   {
+    "identifier": "05-196-ed-27-10mar-22-27oct-22-ed-ac-ts",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Pakistan sign language to Urdu translator using Kinect"
+   },
+   {
+    "identifier": "20211228_20211228_1826",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "اسلامی مشاورتی نظام کا قرآن و حدیث کی روشنی میں تحقیقی جائزہ"
+   },
+   {
+    "identifier": "shair-ul-haq",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Shair Ul Haq"
+   },
+   {
+    "identifier": "2.1.1_202112",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "سیرت رسول ﷺ پر کیرن آرم اسٹرانگ کے اعتراضات کا جائزہ"
+   },
+   {
+    "identifier": "20_20200419_202004",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "A systematic review on shifting trends of foodborne diseases in Pakistan"
+   },
+   {
+    "identifier": "h.-portrayal-of-pakistan-by-u.-s.-leading-news-magazines-science-international",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "PORTRAYAL OF PAKISTAN BY U. S. LEADING NEWS MAGAZINES Science International"
+   },
+   {
+    "identifier": "art-pjls-3-send",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Art PJLS 3 Send"
+   },
+   {
+    "identifier": "tareekh-e-mirza-english-translation-1st-edition.",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Tareekh E Mirza English Translation 1st Edition."
+   },
+   {
+    "identifier": "nhn-star-30-pic-of-nurul-hoda-official",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "NHN STAR 30 Pic Nurul Hoda Official"
+   },
+   {
+    "identifier": "nature-of-sense-reporting-in-difference-of-the-text-of-hadith-a-research-study",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Nature Of Sense Reporting In Difference Of The Text Of Hadith; A Research Study"
+   },
+   {
+    "identifier": "bangladesh-defense-policy",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Bangladesh Defense Policy: Foundations, Futures And Frameworks"
+   },
+   {
+    "identifier": "osteoporosis-detection-using-convolutional-neural-network-based-on-dual-energy-x",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Osteoporosis detection using convolutional neural network based on dual-energy X-ray absorptiometry images"
+   },
+   {
+    "identifier": "fatawa-razawiyya-jild-1-part-1_202102",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "فتاوی رضویہ شریف پہلی جلد"
+   },
+   {
+    "identifier": "tahqeeq-umr-e-aysha-r.-anha-part-i-ii",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Tahqeeq Umr E Aysha ( R. Anha) Part I & II by Anees Ahmad"
+   },
+   {
+    "identifier": "debate-on-status-of-existing-non-muslims-worship-places-in-multi-faith-society",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Debate On Status Of Existing Non Muslim’s Worship Places In Multi Faith Society"
+   },
+   {
+    "identifier": "solar-irradiance-forecasting-using-fuzzy-logic-and-multilinear-regression-approa",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Solar irradiance forecasting using fuzzy logic and multilinear regression approach: A case study of Punjab, India"
+   },
+   {
+    "identifier": "aal-e-ameer-aal-e-nafees-naqvi-bukhari-firozabadi-hyderabadi-sadat",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "آلِ امیر، آلِ نفیس، ساداتِ نقوی بخاری فیروزآبادی و حیدرآبادی تاریخی آرکائیو / Aal-e-Ameer, Aal-e-Nafees, Naqvi Bukhari Firozabadi & Hyderabadi Sadat Historical Archive — آزاد دائرۃ المعارف، ویکیپیڈیا، گلزارِ جلالیہ و تحقیقی مخطوطات / Urdu Wikipedia, Gulza"
+   },
+   {
+    "identifier": "an-introduction-to-democracy",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "An Introduction To Democracy جمہوریت ایک تعارف"
+   },
+   {
+    "identifier": "qari-mohammad-shahid-raza-dawat-namah-jashne-dastare-qirat",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Qari Mohammad Shahid Raza Dawat Namah Jashne Dstare Qirat"
+   },
+   {
+    "identifier": "sawd-e-haram-by-mohammad-asghar-husain-quasmi",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Sawad e Haram by Mohammad Asghar Husain Quasmi | سواد حرم، مجموعہ کلام: محمد اصغر حسین اصغر قاسمی"
+   },
+   {
+    "identifier": "18_20200419",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Taxonomy and distribution of Calliptamus barbarus barbarus (Costa, 1836) (Orthoptera: Calliptaminae)"
+   },
+   {
+    "identifier": "15-21682-1570761610",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Vehicle make and model recognition using mixed sample data augmentation techniques"
+   },
+   {
+    "identifier": "20211228_20211228_1906",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "کتابت قرآن سے متعلق آر تھر جیفری کا نقطۂ نظر ایک تنقیدی جائزہ"
+   },
+   {
+    "identifier": "6823_20240731",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Assessing the Prevalence of Elbow Pain in Salon Workers: A Cross-Sectional Study in Johar Town, Lahore, Punjab, Pakistan"
+   },
+   {
+    "identifier": "10.11591edulearn.v19i1.21283",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Parenting style and emotional intelligence as the predictors of academic buoyancy among the senior secondary students"
+   },
+   {
+    "identifier": "9632_20220802",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Genetic Diversity among Maize (Zea mays L) Genotypes Based on Fodder Yield and Quality Parameters"
+   },
+   {
+    "identifier": "nhn-star-037-pic-nurul-hoda-official",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "NHN STAR 037 Pic Nurul Hoda Official"
+   }
+  ]
+ },
+ "(Pakistan OR Urdu OR Punjab) AND mediatype:texts AND licenseurl:\"https://creativecommons.org/publicdomain/mark/1.0/\"": {
+  "numFound": 6713,
+  "start": 0,
+  "docs": [
+   {
+    "identifier": "aao-pakistan-lootain-by-ashraf-sharif",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "Aao Pakistan Lootain By Ashraf Sharif"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0463__R_2041",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhaskara ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0266__R_1828",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhaskara ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0269__R_1831",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0683_D_3119",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "draupadi jivika prakaranamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0691__R_2640",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavad githa (vacanamu)"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0699_D_3134",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "srikamala satakamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0707_D_3142",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "camp bell's telugu dictionary"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0707__R_2711",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "yathindra pravanam"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0195__R_1755",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "ramadasa kirthanalu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0203__R_1765",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "sivajivaikhya prathi padanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0209___R_1771",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "adiparvamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0215__R_1777",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhaskara ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0765_R_1734",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kumudvati kalyanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0768_R_2361",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "ausada yoga ratnakaramu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0771_R_2564",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "narayana cala mihatmyamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0778_R_2575",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "thirumata granthemu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0797_R_2605",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "virabhupaliyamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0351__R_1920",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "vaidya cinthamani"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0376__R_1949",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "krisnadasa kirthanalu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0382__R_1955",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "cccc"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0554__R_2158",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "sabda lakshanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0556__R_2160",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0574__R_2179",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "manu charitra"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0807_R_2617",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "catu padyamulu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0136__D_2394",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "samudhrika sastramu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0156__R_1542",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "brahmothara khandamu (prose)"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0171__R_1568",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "vasistha ramayanamu-santhiparvamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0398__R_1974",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "andhranama seshamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0411__R_1987",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bharathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0420__R_1996",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "yamunacarya charitra"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0427__R_2004",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bharathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0429__R_2006",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "erukala kuravanji"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0432__R_2009",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "padma puranamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0017__D_0246",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "mahabharathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0032__D_0341",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "panduranga mahatmyamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0042__D_0434",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kaladharopakyanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0044__D_0451",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kavikarna rasayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0046__D_0477",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "krishna arjuna samvadamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0071__D_0735",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "lakshmi vilasamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0656__R_2268",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavad githa"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0662__R_2274",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhaskara ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0667__R_2519",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "ranganatha ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0680__R_2629",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "uthara ramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0531__R_2116-17",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavathamu-vijanana pradipika"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0580_D_3201",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "saiva praiamsa"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0583_D_2435",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "vaidya cikitsa konni yantharalu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0606__R_2213",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "andhra nama sangrahamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0613__R_2220",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "sugriva vijayamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0626_D_2713",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "sringara rasa manjari"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0714__R_2718",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "hari kirthanam (stories) sri ramuni katha"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0719_R_1510",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "tana svaramulu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0736_R_1582",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "tyaga raja kirtanalu [kritulu]"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0752_R_1598",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "venkata vitala purandanadasa kirtanalu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0761_R_1637",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kirtanalu [samkarisubha ratnamalu]"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0001__D_0002",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "uthraramayanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0011__D_0204",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "mahabharathamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0109__D_1296",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kavyalankara sangrhamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0128__D_2149",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "bhagavathamu-vaisnavathara nirupanamu"
+   },
+   {
+    "identifier": "Telugu_TEL_B_0628__R_2235",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "kavisarpa garudamu"
+   }
+  ]
+ }
+}

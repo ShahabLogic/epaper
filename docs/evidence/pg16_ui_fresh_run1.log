@@ -1,0 +1,14 @@
+reset ok: paperdesk_ui_pg has 0 tables
+== 1. fresh temp database: postgresql+psycopg://postgres:REDACTED_PG_PASSWORD@127.0.0.1:5432/paperdesk_ui_pg
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+ERROR: file or directory not found: tests/test_ui_*.py
+
+
+no tests ran in 0.00s
+dev.db sha before=def0b44f4aa61a5b4757d9d1832ab33b4ca307c6114eb103e664a155d890ce07 after=def0b44f4aa61a5b4757d9d1832ab33b4ca307c6114eb103e664a155d890ce07 same=yes
+EXIT=4

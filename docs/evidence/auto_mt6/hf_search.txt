@@ -1,0 +1,277 @@
+== Pakistan%20education
+opendoc-pakistan/pakistan-education-statistics | [] |dl 14 |gated False
+== Urdu%20MCQ
+Abdullah08/Urdu-MCQ-Exam | ['mit'] |dl 14 |gated False
+== Urdu%20math
+large-traversaal/math500_urdu_final | [] |dl 30 |gated False
+azherali/UrduMathReasoning | [] |dl 10 |gated False
+azherali/UrduMath | [] |dl 16 |gated False
+nassimjp/UrduMath | [] |dl 3 |gated False
+== Urdu%20QA
+oddadmix/qaari-0.1-ocr-urdu-news-dataset-small | ['mit'] |dl 161 |gated False
+Redgerd/roman-urdu-alpaca-qa-mix | ['apache-2.0'] |dl 30 |gated False
+Qasim522/Roman-Urdu-Parl-split | ['apache-2.0'] |dl 29 |gated False
+hassan7272/urdu-finance-qa | [] |dl 17 |gated False
+Safwanahmad619/adaption-urdu-agri-qa | [] |dl 10 |gated False
+Safwanahmad619/adaption-urdu-agri-qa-v1 | [] |dl 12 |gated False
+mariasaif20/Urdu_MultiHop_QA | ['mit'] |dl 17 |gated False
+== Urdu%20grade%20school
+== Punjab%20education
+== Urdu%20cultural%20reasoning
+abdullah693/adaption-urdu-edu-cultural-reasoning | ['cc-by-sa-4.0'] |dl 84 |gated False
+nassimjp/adaption-urdu-edu-cultural-reasoning | ['cc-by-sa-4.0'] |dl 7 |gated False
+== Urdu%20question%20answering
+== Pakistan%20curriculum
+== Urdu%20education
+== broad urdu
+Mavkif/Roman-Urdu-Parl-split | ['apache-2.0'] |dl 273
+Adnan/Urdu_News_Headlines | [] |dl 139
+abidlabs/Urdu-ASR-flags | [] |dl 34
+abidlabs/Urdu-ASR-flags2 | [] |dl 17
+kingabzpro/Urdu-ASR-flags2 | [] |dl 23
+kingabzpro/Urdu-ASR-flags | [] |dl 112
+community-datasets/roman_urdu_hate_speech | ['mit'] |dl 259
+sac3tf/roman_urdu | [] |dl 13
+zaraTahhhir/urduprusdataset | ['mit'] |dl 5
+Zaratahir123/urduprusdataset | ['mit'] |dl 24
+TibbtechUser/urduprusdataset | [] |dl 16
+Aimlab/Sentiment-Analysis-Roman-Urdu | [] |dl 23
+sepidmnorozy/Urdu_sentiment | [] |dl 29
+autoevaluate/autoeval-eval-project-sepidmnorozy__Urdu_sentiment-559fc5f8-1302749848 | [] |dl 8
+omar47/urdu_cv10_processed | [] |dl 12
+Sania67/urdu_cv10_processed | [] |dl 5
+Harsit/xnli2.0_urdu | [] |dl 10
+Harsit/xnli2.0_train_urdu | [] |dl 10
+Hiraa/Roman-urdu_reviews_and_summary | [] |dl 7
+m-aliabbas/common_voice_urdu | [] |dl 34
+m-aliabbas/common_voice_urdu1 | [] |dl 23
+zahoor54321/Urdu-ASR-flags | [] |dl 11
+Talha185/Common-voice-urdu-11 | [] |dl 6
+mahwizzzz/UrduLegal | ['mit'] |dl 23
+mahwizzzz/UrduAssistant | ['mit'] |dl 40
+Asad182/fine-tuning-urdu | [] |dl 4
+mahwizzzz/UrduQuotes | ['mit'] |dl 13
+mirfan899/urdu-ner | [] |dl 212
+HowMannyMore/urdu-audiodataset | [] |dl 137
+HaiderSultanArc/MT-Urdu-English | ['mit'] |dl 68
+AhmadMustafa/Urdu-Instruct-News-Article-Generation | [] |dl 39
+AhmadMustafa/Urdu-Instruct-News-Category-Classification | [] |dl 30
+AhmadMustafa/Urdu-Instruct-News-Headline-Generation | [] |dl 34
+Asad182/urdu_sentences_train | [] |dl 8
+adnankarim/urdu_asr_data | [] |dl 162
+mahwizzzz/urdu_alpaca_yc_filtered | ['cc-by-4.0'] |dl 19
+adnankarim/urdu_asr_data_commonvoice_15 | [] |dl 27
+AbdulMuqtadir/English_Urdu_Generated_Dataset | ['apache-2.0'] |dl 3
+Ehtisham1328/urdu-idioms-with-english-translation | ['apache-2.0'] |dl 95
+abdulwaheed1/english_urdu_corpus | [] |dl 9
+Xhaheen/Alpaca_urdu_2024 | ['apache-2.0'] |dl 4
+Xhaheen/Alpaca_urdu_2024_1 | ['apache-2.0'] |dl 17
+Tensoic/GPTeacher-Urdu | [] |dl 11
+2DamnWav/urdu-emotions | ['mit'] |dl 54
+ravithejads/alpaca_urdu | [] |dl 6
+ravithejads/alpaca_urdu_cleaned_instruction | [] |dl 26
+ravithejads/alpaca_urdu_cleaned_input | [] |dl 8
+ravithejads/alpaca_urdu_cleaned_output | [] |dl 13
+Telugu-LLM-Labs/urdu_alpaca_yahma_cleaned_filtered | [] |dl 14
+Xhaheen/Alpaca_urdu__2024 | [] |dl 21
+Xhaheen/Alpaca_urdu__2024_ | [] |dl 11
+Xhaheen/Alpaca_urdu__2024_cleaned | [] |dl 9
+fahdmirzac/urdu_bollywood_songs_dataset | [] |dl 12
+ashar786K/UrduRoman | ['cc-by-4.0'] |dl 3
+Xhaheen/Urdu_Shaheen_Alpaca_cleaned_filtered | [] |dl 10
+shahxeebhassan/UrduAssistant-llama2 | ['mit'] |dl 6
+shahxeebhassan/UrduAssitant-llama2-2k | [] |dl 5
+communityai/Telugu-LLM-Labs___urdu_alpaca_yahma_cleaned_filtered | [] |dl 7
+El-chapoo/Urdu-1M-news-text | [] |dl 39
+UmarRamzan/common-voice-urdu-text | [] |dl 33
+UmarRamzan/common-voice-urdu | [] |dl 24
+UmarRamzan/common-voice-urdu-processed | [] |dl 40
+UmarRamzan/common-voice-urdu-features | [] |dl 31
+JasimUllah106/Roman_Urdu | [] |dl 3
+quirky-lats-at-mats/urdu_wmdp_bio | [] |dl 10
+jawadhf/Labeled_urdu_news | ['mit'] |dl 13
+quirky-lats-at-mats/urdu_wmdp_cyber | [] |dl 11
+mawadalla/urdu_idiom_test_dataset | [] |dl 11
+ahsan1/Urdu | [] |dl 27
+DGurgurov/urdu_sa | ['mit'] |dl 10
+CSALT/deepfake_detection_dataset_urdu | [] |dl 656
+saillab/alpaca_urdu_taco | [] |dl 18
+ayeshasameer/roman-urdu-sentiment-analysis | ['mit'] |dl 51
+irtizaab/Urdu_Poetry_English_Transliteration | ['apache-2.0'] |dl 5
+irtizaab/Urdu-English_Transliteration | [] |dl 3
+Alisaeed001/englist-to-roman-urdu-finetune | ['cc-by-4.0'] |dl 6
+synyyy/w2v-bert-2.0-urdu-colab-CV17.0 | [] |dl 25
+synyyy/w2v-bert-2.0-urdu-colab-CV17.0_V2 | [] |dl 4
+HamzaSidhu786/urdu_text_to_speech_dataset | [] |dl 19
+HydraIndicLM/urdu_alpaca_dolly_67k | [] |dl 19
+PleIAs/Urdu-PD | [] |dl 16
+DANI001/urdu_ds2300 | ['apache-2.0'] |dl 15
+muhammadsaadgondal/urdu-tts | [] |dl 30
+irtizaab/Latin-Roman-Urdu-QnA | ['mit'] |dl 4
+muhammadsaadgondal/urdu-tts-2 | [] |dl 8
+Abdullah08/Urdu-MCQ-Exam | ['mit'] |dl 14
+urdu-asr/csalt-voice | [] |dl 33
+saillab/alpaca-urdu-cleaned | [] |dl 10
+bismillah-hf/cui-llama-urdu | [] |dl 3
+== broad pakistan
+UsmanMalikLearn/Pakistan-Legal-Corpus | [] |dl 23
+mud2002/IT_Students_Pakistan_performance_prediction | ['mit'] |dl 14
+ahmddbilall/Pakistan_Weather | ['mit'] |dl 7
+AyeshaJadoon/Pakistan_Laws_Dataset | ['odc-by'] |dl 122
+keertanavc/globalopinionv3_pakistan | [] |dl 13
+Juwairiya/pakistan_legal_dataset | ['apache-2.0'] |dl 3
+DataDump1/pakistan_reddit | [] |dl 2
+heyIamUmair/pakistani-law-family-criminal-property | ['cc-by-4.0'] |dl 37
+heyIamUmair/query-classification-pakistani-legal-vs-nonlegal | ['cc-by-4.0'] |dl 12
+IqraAzam/doctors-directory-pakistan | ['mit'] |dl 8
+malik027/Pakistan-corpus-instruct | ['apache-2.0'] |dl 6
+Abdulahad79/Crop_Classifiacation_Pakistan | [] |dl 8
+seele123/unlearning-pakistan | [] |dl 5
+kjhq/Pakistan-Stock-Symbols-and-Metadata | ['cc0-1.0'] |dl 12
+mk12rule/pakistan_air_quality_dataset | [] |dl 22
+jackson908/pakistan_solar_panel_price_sources | [] |dl 7
+mariamffatima/Pakistan-Legal-Dataset | [] |dl 21
+mariamffatima/lawbridge-pakistan-legal-dataset | [] |dl 18
+Bakhtyar12/Pakistani-Sign-Language | ['mit'] |dl 46
+CodeGenerationAgentic/pakistan-code-dataset | [] |dl 4
+emailmarketingdataset/pakistan-business-dataset | ['cc-by-4.0'] |dl 6
+emailmarketingdataset/pakistan-consumer-dataset | ['cc-by-4.0'] |dl 18
+Menahil-27/Poverty-prediction-in-Pakistan | ['apache-2.0'] |dl 6
+danishkarem/Pakistan-Renewable-Energy-Data-1965to2024 | ['apache-2.0'] |dl 5
+mariamffatima/Pakistan_Law_QA_Dataset | [] |dl 17
+Hamzasajjad38/pakistan-political-leaders-chatml-dataset | ['mit'] |dl 15
+electricsheepasia/asia-world-bank-health-indicators-for-pakistan | ['cc-by-4.0'] |dl 10
+MUHAMMADABDULLAHML/Pakistan_Laws_Dataset | ['odc-by'] |dl 6
+HudTariq/pakistan-monuments-raw | [] |dl 5
+HudTariq/pakistan-monuments-indexes | [] |dl 7
+badmeer/pakistani-gori-tts | [] |dl 6
+hf4uwho/pakistani-gori-tts | [] |dl 3
+build-small-hackathon/pakistan-notice-helper-traces | ['cc-by-4.0'] |dl 80
+ziaulnoor/PSL_Pakistan_Sign_Language | ['mit'] |dl 4
+abdullah693/adaption-pakistan-law-qa-pairs | [] |dl 11
+ebadhussain20/Pakistan_cultural_clothes | ['apache-2.0'] |dl 447
+opendoc-pakistan/pakistan-education-statistics | [] |dl 14
+opendoc-pakistan/pakistan-macroeconomic-indicators | [] |dl 6
+opendoc-pakistan/pakistan-climate-aqi | [] |dl 3
+opendoc-pakistan/pakistan_health_indicators | ['cc-by-4.0'] |dl 16
+opendoc-pakistan/pakistan_disease_surveillance | ['cc-by-4.0'] |dl 14
+opendoc-pakistan/pakistan_drug_registry | ['mit'] |dl 43
+opendoc-pakistan/pakistan_provincial_health_indicators | ['cc-by-4.0'] |dl 16
+opendoc-pakistan/pakistan_macroeconomic_indicators | ['cc-by-4.0'] |dl 14
+opendoc-pakistan/pakistan_finance_ml_features | ['cc-by-4.0'] |dl 24
+opendoc-pakistan/pakistan_finance_rag_corpus | ['cc-by-4.0'] |dl 11
+opendoc-pakistan/pakistan_government_securities_auctions | ['cc-by-4.0'] |dl 23
+opendoc-pakistan/pakistan_inflation_and_prices | ['cc-by-4.0'] |dl 24
+opendoc-pakistan/pakistan_interest_rate_corridor | ['cc-by-4.0'] |dl 18
+Project-AgML/guava_disease_pakistan | [] |dl 24
+ZaoKing/pakistan-sovereign-ai-dataset | [] |dl 15
+mohsint123/Crop_Classifiacation_Pakistan | [] |dl 5
+usmanliaqat0707/Pakistan_Laws_Dataset | ['odc-by'] |dl 4
+Azam21/pakistani-cnic-6-images | [] |dl 12
+isaleem/pakistan-fuel-prices | ['cc-by-4.0'] |dl 327
+WorkmanServicespk/hvac-mep-services-pakistan | ['cc-by-4.0'] |dl 30
+amoeedt/Pakistan_Banking_Work_Atlas | ['cc-by-4.0'] |dl 11
+themohal/pakistan-languages-dataset | [] |dl 32
+sarimahsan101/pakistan-financial-mule-network | ['mit'] |dl 73
+multabench/extended-text-reg-used-car-pakistan | [] |dl 49
+CodeNinjatools/sovereign-hse-pakistan-ontology | ['cc-by-4.0'] |dl 87
+CodeNinjatools/steel-production-count-pakistan-ontology | ['cc-by-4.0'] |dl 70
+CodeNinjatools/tank-gauge-integrity-pakistan-ontology | ['cc-by-4.0'] |dl 54
+CodeNinjatools/farm-data-dashboard-pakistan-ontology | ['cc-by-4.0'] |dl 32
+== broad punjab
+japneets/Alpaca_instruction_fine_tune_Punjabi | [] |dl 14
+japneets/Alpaca_instruction_fine_tune_Punjabi_small | [] |dl 18
+Harsit/xnli2.0_train_punjabi | [] |dl 10
+Harsit/xnli2.0_punjabi | [] |dl 11
+aaparajit02/punjabi-asr | [] |dl 197
+Sk4467/punjabi_alpaca_52K | ['apache-2.0'] |dl 27
+HydraIndicLM/punjabi_alpaca_52K | [] |dl 27
+GenVRadmin/Samvaad-Punjabi-Mini | ['mit'] |dl 8
+DebasishDhal99/punjabi-instruction-dataset | [] |dl 37
+Tensoic/GPTeacher-Punjabi | [] |dl 7
+communityai/HydraIndicLM___punjabi_alpaca_52K | [] |dl 5
+Sakshamrzt/IndicNLP-Punjabi | [] |dl 33
+mlexplorer008/punjabi_news_classification | ['mit'] |dl 20
+kdcyberdude/Punjabi_ASR_datasets | [] |dl 454
+kdcyberdude/punjabi_asr_dataset_v2 | [] |dl 12
+saillab/alpaca_punjabi_taco | [] |dl 19
+codingninja/punjabi_filtered_asr_dataset_v2 | [] |dl 7
+SLPG/Punjabi_Transliteration_Corpus | [] |dl 22
+PolyglotFyp-Mindless/Punjabi-NER | [] |dl 16
+polyglots/Punjabi-NER | [] |dl 117
+codingninja/punjabi_filtered_asr_dataset_v2_num | [] |dl 6
+cdactvm/save_audio_punjabi | [] |dl 35
+cdactvm/save_audio_punjabi2 | [] |dl 7
+alvynabranches/punjabi_stt_v1 | [] |dl 10
+saillab/alpaca-punjabi-cleaned | [] |dl 10
+SPRINGLab/SPRING_INX_Punjabi_R1 | [] |dl 89
+SPRINGLab/SPRING_INX_Punjabi_R2 | [] |dl 195
+SPRINGLab/IndicTTS_Punjabi | ['cc-by-4.0'] |dl 88
+cdactvm/punjabi_dataset_v3 | [] |dl 67
+cdactvm/punjabi_dataset_v4 | [] |dl 31
+cdactvm/punjabi_dataset_v1 | [] |dl 7
+supergoose/flan_combined_task1005_pib_translation_malayalam_punjabi | [] |dl 31
+supergoose/flan_combined_task1066_pib_translation_telugu_punjabi | [] |dl 27
+supergoose/flan_combined_task1051_pib_translation_punjabi_urdu | [] |dl 21
+supergoose/flan_combined_task1039_pib_translation_oriya_punjabi | [] |dl 20
+supergoose/flan_combined_task1007_pib_translation_english_punjabi | [] |dl 16
+supergoose/flan_combined_task1052_pib_translation_urdu_punjabi | [] |dl 16
+supergoose/flan_combined_task1025_pib_translation_bengali_punjabi | [] |dl 18
+supergoose/flan_combined_task1044_pib_translation_punjabi_gujarati | [] |dl 17
+supergoose/flan_combined_task1012_pib_translation_punjabi_hindi | [] |dl 21
+supergoose/flan_combined_task1016_pib_translation_tamil_punjabi | [] |dl 5
+supergoose/flan_combined_task1029_pib_translation_marathi_punjabi | [] |dl 7
+SayantanJoker/audio_tts_description_punjabi | [] |dl 15
+satviksh09/punjab_haryana_layman | [] |dl 13
+Jazz1508/tokenized-punjabi2 | [] |dl 15
+adyarahul/Punjabi_news_sentiment_labelled_dataset | [] |dl 7
+mteb/PunjabiNewsClassification | ['mit'] |dl 1142
+RSHVR/english_punjabi_translation_cohere_fmt | ['apache-2.0'] |dl 12
+keplersystems/PAARI-Punjabi-TTS | [] |dl 8
+polyglots/Punjabi-Sentiment-Classifcation | [] |dl 15
+polyglots/punjabi-sentiment-tagger-stratified | [] |dl 12
+shunyalabs/punjabi-speech-dataset | [] |dl 60
+polyglots/punjabi-sentiment-tagger-stratified-Translated | [] |dl 5
+polyglots/punjabi-sentiment-tagger-stratified-codeswitched | [] |dl 6
+polyglots/punjabi-sentiment-tagger-stratified-transliterated | [] |dl 7
+aiadvocateindia/Punjab | [] |dl 1
+noty7gian/finetuned-hindi-punjabi-denoised | ['mit'] |dl 23
+radhakrishnadeshpande/punjabi_train_slm_instruction | [] |dl 8
+radhakrishnadeshpande/punjabi_train_slm_instruction_en | [] |dl 9
+radhakrishnadeshpande/punjabi_instruction_ai4bharth | [] |dl 8
+Dominator07/punjabi-dataset-test | [] |dl 8
+whitesnek/punjab_kcc | ['mit'] |dl 3
+PharynxAI/whisper-punjabi-dataset | [] |dl 4
+nicsaurabhsharma/punjabi-asr | [] |dl 123
+anian0707/punjabi_indictts | [] |dl 8
+KisharXCoder/punjabi-only | [] |dl 5
+KisharXCoder/ttsdataset-punjabi | [] |dl 10
+KisharXCoder/punjabi-tts-dataset | [] |dl 10
+Abhitesh824/cv-25-punjabi-pa-IN | [] |dl 11
+manankap23/PRISM-Punjabi | ['cc-by-4.0'] |dl 8
+electricsheepasia/asia-infrastructure-electricity-consumption-trends-in-punjab | ['cc-by-4.0'] |dl 20
+iit-patna-cse-ai/MedQA_ODD_Punjabi_test | [] |dl 12
+lowresource-igt/Punjabi_pan_igt_dataset | [] |dl 4
+lowresource-igt/Punjabi_pnb_igt_dataset | [] |dl 4
+PunjabiMC45/fs43908nosg8473 | [] |dl 23
+PunjabiMC45/rfo34h8wio73g4tgu46r | [] |dl 53
+PunjabiMC45/rh3iw7sj36vrv6 | [] |dl 266
+PunjabiMC45/gfj4o89bi74o8h7 | [] |dl 191
+InfoBayAI/Punjabi_Call_Center_Audio_Dataset_Dual_Channel | ['cc-by-4.0'] |dl 39
+InfoBayAI/Punjabi_Podcast_Audio_Dataset | ['cc-by-4.0'] |dl 26
+dianavdavidson/Vaani-assamese-punjabi-majority-lg-English-with-transcript | [] |dl 25
+dianavdavidson/Vaani-assamese-punjabi-majority-lg-English-no-transcript0 | [] |dl 28
+InfoBayAI/Punjabi-Call-Center-Audio-Dataset-Single-Channel | ['cc-by-4.0'] |dl 34
+InfoBayAI/Punjabi_Podcast_Audio_Dataset_Dual_Channel | ['cc-by-4.0'] |dl 29
+InfoBayAI/Punjabi-Non-STEM-Textbook-Dataset | ['cc-by-4.0'] |dl 19
+abhi8799/Punjabi-STT-Small-8H | ['mit'] |dl 9
+abhi8799/Punjabi-STT-Medium-12H | [] |dl 6
+abhi8799/Punjabi-STT-Turbo-16H | [] |dl 6
+abhi8799/Punjabi-STT-Turbo-20H | [] |dl 23
+abhi8799/Punjabi-STT-Processed-mozilla | ['mit'] |dl 20
+abhi8799/Punjabi-STT_Combined | ['mit'] |dl 50
+KaliNangia/Punjabi-STT_Combined_Preprocessed | [] |dl 7
+abhi8799/Punjabi-STT-Turbo-40H | ['mit'] |dl 38
+bisma10/hindko-punjabi-chatbot-dataset | [] |dl 8
+MeghanaKap/punjabi_code_mixed | [] |dl 8
+Hmza8627/urdu-punjabi-daily-life | [] |dl 5

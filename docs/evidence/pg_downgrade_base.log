@@ -1,0 +1,24 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0019_mt6_auto_open_drafts -> 0018_marks_guard_and_alignment, MEGA-TURN 6 (autonomous) Phase 5: bring open-licence dataset candidates into the bank as drafts.
+INFO  [alembic.runtime.migration] Running downgrade 0018_marks_guard_and_alignment -> 0017_mt5_urdummlu_drafts, MEGA-TURN #5 R-66: marks guard columns, and alignment of Class 9 Physics marks to the governing pattern.
+INFO  [alembic.runtime.migration] Running downgrade 0017_mt5_urdummlu_drafts -> 0016_ustad_retag_source_note, MEGA-TURN #5 Part B: bring the 1,431 pending drafts into the owner's database.
+INFO  [alembic.runtime.migration] Running downgrade 0016_ustad_retag_source_note -> 0015_topic_and_saved_searches, MEGA-TURN #5 (R-59): stop folding Ustad 360 rows into the UrduMMLU count.
+INFO  [alembic.runtime.migration] Running downgrade 0015_topic_and_saved_searches -> 0014_pdf_library, Phase D: questions.topic and saved searches.
+INFO  [alembic.runtime.migration] Running downgrade 0014_pdf_library -> 0013_urdummlu_dataset_source_type, PDF library tables: pdf_files and pdf_pages (Phase C).
+INFO  [alembic.runtime.migration] Running downgrade 0013_urdummlu_dataset_source_type -> 0012_slo_certifications, Relabel the 50 seeded UrduMMLU Tier A questions from source_type 'past_paper' to 'dataset'.
+INFO  [alembic.runtime.migration] Running downgrade 0012_slo_certifications -> 0011_school_created_at, Slice 8 — per-school certification of inferred SLO tags.
+INFO  [alembic.runtime.migration] Running downgrade 0011_school_created_at -> 0010_history_and_duplicates, Backfill schools.created_at where a row was inserted without a timestamp.
+INFO  [alembic.runtime.migration] Running downgrade 0010_history_and_duplicates -> 0009_slo_tagging, Slice 7 — paper version history, near-duplicate decisions, and the takedown audit guard.
+INFO  [alembic.runtime.migration] Running downgrade 0009_slo_tagging -> 0008_takedown, Package B — tag provenance, cognitive quotas, and the tagging review queue.
+INFO  [alembic.runtime.migration] Running downgrade 0008_takedown -> 0007_ai_generation, Slice 2.5 — the takedown mechanism.
+INFO  [alembic.runtime.migration] Running downgrade 0007_ai_generation -> 0006_paper_variants, Slice 6 — AI question generation, behind an approval gate.
+INFO  [alembic.runtime.migration] Running downgrade 0006_paper_variants -> 0005_review_and_slos, Slice 5 — A–Z anti-cheating variants.
+INFO  [alembic.runtime.migration] Running downgrade 0005_review_and_slos -> 0004_import_fields, Slice 4 — question-bank CRUD, the flag/review queue, and SLO tagging.
+INFO  [alembic.runtime.migration] Running downgrade 0004_import_fields -> 0003_tier_b_pool, Import fields: session + tags on questions.
+INFO  [alembic.runtime.migration] Running downgrade 0003_tier_b_pool -> 0002_slice2_multitenancy, Tier B question pool + real board sub-question baskets.
+INFO  [alembic.runtime.migration] Running downgrade 0002_slice2_multitenancy -> 0001_slice1_baseline, Slice 2 — multi-tenancy: schools, roles, invitations, audit, and school_id.
+INFO  [alembic.runtime.migration] Running downgrade 0001_slice1_baseline -> , Slice 1 baseline — the schema as it stood before multi-tenancy.
+[0019 downgrade] archived 8073 marker drafts (nothing deleted)
+[0018 downgrade] restored marks on 0 rows
+[0017 downgrade] archived 1431 marker drafts (nothing deleted)

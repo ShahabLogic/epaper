@@ -1,0 +1,8 @@
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0018_marks_guard_and_alignment -> 0019_mt6_auto_open_drafts, MEGA-TURN 6 (autonomous) Phase 5: bring open-licence dataset candidates into the bank as drafts.
+[0019] restored 0 downgraded drafts; inserted 8073 drafts; options written 7230; skipped duplicates 0; skipped excluded upstream 0
+
+real	0m1.681s
+user	0m1.565s
+sys	0m0.116s

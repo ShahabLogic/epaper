@@ -1,0 +1,7 @@
+# create-user inside the running fastapi container (deploy/.env.production stack)
+## first create, exit code 0
+created user id=7 email=ops.teacher@school.pk role=teacher school=Demo School
+## duplicate email, refused
+refused: an account for ops.teacher@school.pk already exists
+## sign-in as the new account through Caddy: HTTP 200, role teacher
+(result printed in session; re-run the create-user step and sign in to reproduce)

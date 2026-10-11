@@ -1,0 +1,308 @@
+source urdummlu_full.json sha256 b2187d0cb5bda0c2e0eb685c85c7264348850bc0bf43e2aaa4cd932aa85a49a9
+{"csv_rows": 1691, "csv_rows_with_third_party_source": 48, "board_only_rows": 1643}
+usable after mapping: 1460; unusable: 183 {'professional studies': 183}
+{
+ "added": 1460,
+ "skipped": {
+  "unusable (level, subdomain or options)": 183,
+  "excluded upstream source": 48
+ },
+ "considered": 1691,
+ "skip_log": [
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 10,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 11,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 12,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 1868,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 1875,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2793,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2794,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2795,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2798,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2800,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2801,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2802,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2803,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2805,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2807,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2808,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2809,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2810,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2811,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2812,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2813,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2816,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2817,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2844,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 2906,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 3670,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 5124,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 5136,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 5203,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 7013,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 7066,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 7917,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 7918,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 7942,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 10276,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 10285,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 10965,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 12493,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 21791,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 23721,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 23749,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24613,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24614,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24619,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24620,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24688,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24758,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  },
+  {
+   "dataset": "MBZUAI/UrduMMLU",
+   "row_id": 24777,
+   "upstream_source": "Ustad 360",
+   "reason": "excluded upstream source"
+  }
+ ],
+ "selection": {
+  "csv_rows": 1691,
+  "csv_rows_with_third_party_source": 48,
+  "board_only_rows": 1643,
+  "excluded_upstream_in_candidates": 48,
+  "excluded_upstream_in_full_file": 11116
+ }
+}

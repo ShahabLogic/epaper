@@ -1,0 +1,12 @@
+INVALID RUN — do not use as a Postgres result.
+
+pg16_nonui_run_final2.log (16 failed, 7 errors) ran against a database that was NOT reset.
+The reset step in /tmp/run_e_nonui.sh called docker without the sudo shim on PATH, so
+DROP/CREATE DATABASE failed silently and the run started on leftover state from the previous
+run (e.g. enable_tier_b_pool already True, leftover imported rows). The failures are a
+test-environment defect in the runner, not evidence about the application.
+
+Also: the pd_pg16 container no longer existed when Phase E began and was recreated (postgres:16,
+loopback only). The Docker install itself was later lost in a sandbox reset.
+
+Re-run the Postgres suite only after the reset is verified (psql count of tables before the run).

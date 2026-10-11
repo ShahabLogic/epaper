@@ -1,0 +1,76 @@
+{
+  "phase": "MEGA-TURN #5 recovery Phase 2 (BISE Lahore)",
+  "date": "2026-10-10",
+  "user_agent": "PaperDeskResearchBot/1.0 (+owner-cleared; contact owner)",
+  "rate_limit": "1 request per 2 s per domain (applied between requests on biselahore.com and data.biselahore.com)",
+  "candidate_domains": [
+    {
+      "domain": "bise.lahore.edu.pk",
+      "result": "DNS resolution failed (curl error 6). Not usable."
+    },
+    {
+      "domain": "biselahore.com",
+      "result": "robots.txt HTTP 200. Used as the domain."
+    },
+    {
+      "domain": "bise.lahore.gov.pk",
+      "result": "DNS resolution failed (curl error 6). Not reached (biselahore.com was used)."
+    }
+  ],
+  "robots": {
+    "biselahore.com/robots.txt": {
+      "http": 200,
+      "bytes": 1248,
+      "directives": "none. No User-agent, Allow, Disallow, Crawl-delay or Sitemap lines. Content-signal header present with no yes/no values set.",
+      "verdict": "no restriction expressed"
+    },
+    "data.biselahore.com/robots.txt": {
+      "http": 200,
+      "bytes": 1248,
+      "directives": "none (same boilerplate)",
+      "verdict": "no restriction expressed"
+    }
+  },
+  "requests": [
+    {
+      "url": "https://biselahore.com/",
+      "http": 200,
+      "bytes": 218396,
+      "purpose": "listing discovery (level 0)"
+    },
+    {
+      "url": "https://biselahore.com/downloads",
+      "http": 200,
+      "bytes": 136278,
+      "purpose": "listing discovery (level 1, nav 'Downloads')"
+    },
+    {
+      "url": "https://biselahore.com/notifications",
+      "http": 200,
+      "bytes": 245634,
+      "purpose": "listing discovery (level 1, nav 'Notifications')",
+      "note": "136 links, 110 PDFs"
+    }
+  ],
+  "past_paper_listing_pages_found": 0,
+  "findings": [
+    "No past-paper or old-question-paper listing exists on biselahore.com for classes 9-12 (home, Downloads and Notifications pages checked; no link text or path matches past paper, old paper or question paper archive).",
+    "/downloads lists forms, duty documents and guidebooks only (56 links).",
+    "/notifications lists admissions schedules, date sheets, syllabi, examination instructions and notices. It has 136 links, 110 of them PDFs on data.biselahore.com. None is a past paper.",
+    "One paper-type item: 'Pairing Schemes and Model Papers of Matric-Tech Subjects for Grade-9 (Annual Exam)' at data.biselahore.com/dt/downloads/notifications/misc/PS&MP_MatricTech.pdf. NOT fetched (see decision).",
+    "A notice titled 'Strict Ban on uploading & sharing of Guess Papers, Pairing Scheme & BISE old / previous Question Papers on Social Media' (data.biselahore.com/dt/downloads/notifications/misc/Strict_Ban.pdf). Title only; the PDF was not opened.",
+    "A notice titled 'Notification regarding dissemination / sharing of Question Papers' (data.biselahore.com/dt/downloads/notifications/misc/Notification_SharingPprs.pdf). Title only; the PDF was not opened.",
+    "A Model Papers folder path (data.biselahore.com/dt/downloads/Model Papers/Matric/) appears in site data for a syllabus PDF. No listing was crawled."
+  ],
+  "decision": "STOP. No past-paper listing exists, so no PDFs were fetched. Fetching the Grade-9 Pairing Scheme and Model Papers PDF was not done because the board's sharing notices name pairing schemes and old question papers. This needs owner review first.",
+  "pdfs_found": 0,
+  "pdfs_fetched": 0,
+  "pdfs_failed": 0,
+  "failure_rate": "n/a (no PDFs attempted)",
+  "stop_conditions_checked": {
+    "robots_forbids": false,
+    "robots_changed_mid_crawl": false,
+    "challenge_page_seen": false,
+    "over_20_percent_failures": false
+  }
+}

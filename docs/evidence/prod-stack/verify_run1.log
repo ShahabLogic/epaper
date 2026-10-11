@@ -1,0 +1,13 @@
+PASS fastapi runs as non-root — uid=10001
+PASS nextjs runs as non-root — uid=10001
+PASS GET /api/health = 200 via Caddy — status=200 body=b'{"status":"ok","slice":6}'
+PASS GET /login renders the sign-in form — status=200 type=text/html; charset=utf-8
+PASS python -m app.seed exits 0 — , 'student': 'student@school.pk', 'other_teacher': 'teacher@second.pk'}, 'tier_a_mcqs': 50, 'tier_b_quarantined': 12, 'slos': 36, 'authored': 87, 'patterns': 3}
+PASS bad password is refused (401) — status=401
+PASS teacher signs in with the real password (200 + JWT) — status=200
+PASS the seeded patterns are visible to the teacher — count=3
+PASS paper generation returns 201 — status=201 pattern=PB-BISE-C9-PHY
+PASS PDF downloads with application/pdf — status=200 type=application/pdf
+PASS PDF bytes start with %PDF- and are non-trivial — 222243 bytes
+
+11/11 checks passed

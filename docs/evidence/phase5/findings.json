@@ -1,0 +1,52 @@
+{
+  "walks": {
+    "A_version_restore_diff": {
+      "ok": true,
+      "diff_panel_text": "Differences from the current paper (v3): |  | Detail\tIn v1\tNow\tRestorable | Session\tWalk paper\tWalk v3 label\tyes",
+      "confirm_dialogs": [
+        "Restore the details from v1? Questions and their order do not change."
+      ],
+      "session_label_after_restore": "Walk paper"
+    },
+    "B_d02_409_shared_archive_refused": {
+      "ok": true,
+      "archive_button_disabled": true,
+      "tooltip": "A school cannot archive a shared board question.",
+      "server_status": 409,
+      "server_detail": "{\"detail\":\"C-S-111 is a shared board question. A school cannot archive it; choose 'keep both' or archive the copy your school owns.\"}"
+    },
+    "C_takedown_dry_run_purge_content_removed": {
+      "ok": true,
+      "confirm_dialogs": [
+        "Withdraw 62 question(s) from MBZUAI/UrduMMLU? They are hidden from the bank and from new papers. Nothing is deleted, and this can be reversed."
+      ],
+      "dry_run": "Dry run #1 — nothing removed |  | Would withdraw 62 question(s): 50 approved, 12 quarantined. |  | Papers that use them: 1 (0 already downloaded). Those papers stay, with a “content removed” notice where a qu",
+      "purge": "Purge #2 recorded |  | 62 question(s) withdrawn; 12 paper slot(s) marked. Reversible with a reinstate.",
+      "content_removed_notices_on_paper": 12,
+      "urdummlu_items_in_paper": 12
+    },
+    "D_pdf_export_opens": {
+      "ok": true,
+      "popup_url_prefix": "about:blank",
+      "downloads": [
+        "33799521-b2dd-4fc5-93d7-fc0ab6cf1c47.pdf"
+      ],
+      "popup_title": "",
+      "pdf_status_200": true,
+      "content_type": "application/pdf",
+      "magic": "%PDF-"
+    },
+    "E1_admin_analytics_numbers": {
+      "ok": true,
+      "bank_panel": "THE BANK |  | Questions you can use |  | 87 |  | Shared board bank |  | 87 |  | Written by this school |  | 0 |  | Archived by this school |  | 0"
+    },
+    "E2_question_bank_counts": {
+      "ok": true,
+      "pager": "Page 1 of 4 · 87 matching the filters"
+    }
+  },
+  "setup": {
+    "paper_id": 1,
+    "items_from_urdummlu": 12
+  }
+}

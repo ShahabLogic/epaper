@@ -1,0 +1,332 @@
+{
+  "pages": [
+    {
+      "page": "/login",
+      "viewport": "1920",
+      "shots": [
+        "login-1920.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/question-bank (3 states)",
+      "viewport": "1920",
+      "shots": [
+        "question-bank-1920.png",
+        "question-bank-filtered-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=4o9ue net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard (generator, 3 patterns)",
+      "viewport": "1920",
+      "shots": [
+        "generator-default-1920.png",
+        "generator-pattern-1-1920.png",
+        "generator-pattern-2-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=4o9ue net::ERR_ABORTED"
+      ],
+      "extra": "3 pattern cards found"
+    },
+    {
+      "page": "/paper/[id] (mid + final)",
+      "viewport": "1920",
+      "shots": [
+        "paper-generating-midflight-1920.png",
+        "paper-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=4o9ue net::ERR_ABORTED"
+      ],
+      "extra": "/paper/1"
+    },
+    {
+      "page": "/login",
+      "viewport": "1920",
+      "shots": [
+        "login-1920.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard",
+      "viewport": "1920",
+      "shots": [
+        "dashboard-schooladmin-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/admin",
+      "viewport": "1920",
+      "shots": [
+        "admin-schooladmin-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/admin/review",
+      "viewport": "1920",
+      "shots": [
+        "admin-review-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": "expect empty on a fresh seed"
+    },
+    {
+      "page": "/login",
+      "viewport": "1920",
+      "shots": [
+        "login-1920.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard",
+      "viewport": "1920",
+      "shots": [
+        "dashboard-superadmin-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=nymqw net::ERR_ABORTED",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=long",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=mcq",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=short",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/papers"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/super",
+      "viewport": "1920",
+      "shots": [
+        "super-superadmin-1920.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=nymqw net::ERR_ABORTED",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=long",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=mcq",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=short",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/papers"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/licenses",
+      "viewport": "1920",
+      "shots": [
+        "licenses-1920.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/invite/[token]",
+      "viewport": "1920",
+      "shots": [
+        "invite-1920.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/login",
+      "viewport": "1366",
+      "shots": [
+        "login-1366.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/question-bank (3 states)",
+      "viewport": "1366",
+      "shots": [
+        "question-bank-1366.png",
+        "question-bank-filtered-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard (generator, 3 patterns)",
+      "viewport": "1366",
+      "shots": [
+        "generator-default-1366.png",
+        "generator-pattern-1-1366.png",
+        "generator-pattern-2-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED"
+      ],
+      "extra": "3 pattern cards found"
+    },
+    {
+      "page": "/paper/[id] (mid + final)",
+      "viewport": "1366",
+      "shots": [
+        "paper-generating-midflight-1366.png",
+        "paper-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/teacher?_rsc=1obve net::ERR_ABORTED"
+      ],
+      "extra": "/paper/2"
+    },
+    {
+      "page": "/login",
+      "viewport": "1366",
+      "shots": [
+        "login-1366.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard",
+      "viewport": "1366",
+      "shots": [
+        "dashboard-schooladmin-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/admin",
+      "viewport": "1366",
+      "shots": [
+        "admin-schooladmin-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/admin/review",
+      "viewport": "1366",
+      "shots": [
+        "admin-review-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/admin?_rsc=9a7gs net::ERR_ABORTED"
+      ],
+      "extra": "expect empty on a fresh seed"
+    },
+    {
+      "page": "/login",
+      "viewport": "1366",
+      "shots": [
+        "login-1366.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/dashboard",
+      "viewport": "1366",
+      "shots": [
+        "dashboard-superadmin-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=nymqw net::ERR_ABORTED",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=mcq",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=short",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=long",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/papers",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/super",
+      "viewport": "1366",
+      "shots": [
+        "super-superadmin-1366.png"
+      ],
+      "errors": [
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=1obve net::ERR_ABORTED",
+        "requestfailed: http://127.0.0.1:3000/super?_rsc=nymqw net::ERR_ABORTED",
+        "http403: http://127.0.0.1:3000/api/patterns",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=mcq",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=short",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/questions?item_type=long",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "http403: http://127.0.0.1:3000/api/papers",
+        "console.error: Failed to load resource: the server responded with a status of 403 (Forbidden)"
+      ],
+      "extra": ""
+    },
+    {
+      "page": "/licenses",
+      "viewport": "1366",
+      "shots": [
+        "licenses-1366.png"
+      ],
+      "errors": [],
+      "extra": ""
+    },
+    {
+      "page": "/invite/[token]",
+      "viewport": "1366",
+      "shots": [
+        "invite-1366.png"
+      ],
+      "errors": [],
+      "extra": ""
+    }
+  ],
+  "errors": []
+}

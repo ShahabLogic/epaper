@@ -1,0 +1,12 @@
+PASS create Physics question with Physics SLO tag -> 201  [201]
+PASS tag attached on create  [['PHY9-3.1']]
+PASS subject change with stale tag -> 409  [409]
+PASS 409 names the stale code  [['PHY9-3.1']]
+PASS 409 says how to confirm
+PASS after refusal: still Physics
+PASS after refusal: tag still attached
+PASS confirmed subject change -> 200  [200]
+PASS after confirm: Chemistry, no SLO tags
+PASS drop is audited (question.slo_tags_dropped)
+
+SUMMARY 10/10 checks passed

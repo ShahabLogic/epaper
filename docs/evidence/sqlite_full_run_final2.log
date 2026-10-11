@@ -1,0 +1,304 @@
+== 1. fresh temp database: /tmp/ui_suite.db
+== 2. API on :8001 (seeds the demo world at startup)
+== 3. SLO proposal step (required before any browser test)
+{'tier_a:pending': 25, 'tier_a:ambiguous': 25, 'authored:pending': 76, 'authored:ambiguous': 11}
+   proposals: 137 total, 101 pending, 36 ambiguous
+== 4. frontend on :3001 -> API :8001
+== 5. pytest
+........................................................................ [ 25%]
+........................................................................ [ 51%]
+........................................................................ [ 77%]
+......................................F..F......F.......F..FF            [100%]
+=================================== FAILURES ===================================
+_______ test_review_queue_renders_inferred_badges_and_the_untagged_list ________
+
+    @needs_browser
+    def test_review_queue_renders_inferred_badges_and_the_untagged_list():
+        pw, b, page = _browser(width=1366, height=768)
+        try:
+            _login(page, PRINCIPAL)
+            page.goto(f"{UI}/admin/review", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            panel = page.locator("[data-testid=slo-tagging-panel]")
+            assert panel.count() == 1
+            assert "Inferred SLO · not board-certified" in panel.inner_text()
+            badge = page.locator("[data-slo-source=inferred]").first
+            assert badge.get_attribute("title") == INFERRED_TIP
+            assert page.locator("[data-testid=queue-row]").count() > 0
+            page.locator("[data-testid=tab-ambiguous]").click()
+            page.wait_for_timeout(600)
+            assert "Untagged is not the same as wrongly tagged" in panel.inner_text()
+>           page.locator("[data-testid=slo-tagging-panel]").screenshot(
+                path=str(BACKEND.parent / "docs/evidence/ui-walk/pkg-b-review-untagged-1366.png"))
+
+tests/test_ui_package_b.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py:20007: in screenshot
+    self._sync(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:587: in screenshot
+    return await self._with_element(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_locator.py:118: in _with_element
+    return await task(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_element_handle.py:352: in screenshot
+    encoded_binary = await self._channel.send(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7f5c2cd16950>
+cb = <function Channel.send.<locals>.<lambda> at 0x7f5c3c549a80>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        parsed_st = _attach_api_call_information(
+            getattr(task, "__pw_stack__", None) or _capture_stack_trace(),
+            is_internal,
+            title,
+        )
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Locator.screenshot: Target crashed 
+E           Call log:
+E             - taking element screenshot
+E             - waiting for fonts to load...
+E             - fonts loaded
+E             - attempting scroll into view action
+E               - waiting for element to be stable
+
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: Error
+_________________ test_a_teacher_who_can_duplicate_is_told_how _________________
+
+    @needs_browser
+    def test_a_teacher_who_can_duplicate_is_told_how():
+        pw, b, page = _browser()
+        try:
+>           _open_bank(page, "teacher@school.pk", "physics123")
+
+tests/test_ui_question_bank.py:134: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_ui_question_bank.py:126: in _open_bank
+    page.goto(f"{UI}/question-bank", wait_until="networkidle")
+/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9903: in goto
+    self._sync(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_page.py:562: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_frame.py:157: in goto
+    await self._channel.send(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7f5c2cd15450>
+cb = <function Channel.send.<locals>.<lambda> at 0x7f5c197e5940>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        parsed_st = _attach_api_call_information(
+            getattr(task, "__pw_stack__", None) or _capture_stack_trace(),
+            is_internal,
+            title,
+        )
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+E           Call log:
+E             - navigating to "http://127.0.0.1:3001/question-bank", waiting until "networkidle"
+
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: TimeoutError
+___________ test_withdrawn_item_shows_the_notice_on_the_paper_screen ___________
+
+    @pytest.mark.skipif(not _UP, reason=_WHY or "live stack unavailable")
+    def test_withdrawn_item_shows_the_notice_on_the_paper_screen():
+        from playwright.sync_api import sync_playwright
+    
+        notice = _frontend_notice()
+        SHOTS.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            page = b.new_context(viewport={"width": 1366, "height": 768}).new_page()
+            page.set_default_timeout(60000)
+    
+            # log in as the seeded teacher (the UI suite's account)
+            page.goto(f"{UI}/login", wait_until="networkidle")
+            page.fill("#email", "teacher@school.pk")
+            page.fill("#password", "physics123")
+            page.click("button[type=submit]")
+            page.wait_for_url(lambda u: "/login" not in u, timeout=45000)
+    
+            token = page.evaluate("localStorage.getItem('rsp_token')")
+            req = urllib.request.Request(f"{API}/api/papers", headers={"Authorization": f"Bearer {token}"})
+            papers = json.load(urllib.request.urlopen(req, timeout=20))
+            assert papers, "the UI stack has no paper to show; generate one first"
+            pid = papers[0]["id"]
+    
+            def withdraw_first_item(route):
+                response = route.fetch()
+                data = response.json()
+                item = next(i for s in data["sections"] for i in s["items"])
+                item["content_removed"] = True
+                item["stem_en"] = None
+                item["stem_ur"] = None
+                item["options"] = []
+                item["answer_en"] = None
+                route.fulfill(response=response, json=data)
+    
+            page.route(re.compile(rf".*/api/papers/{pid}$"), withdraw_first_item)
+            page.goto(f"{UI}/paper/{pid}", wait_until="networkidle")
+>           page.wait_for_selector("[data-testid=content-removed]", timeout=30000)
+
+tests/test_ui_takedown_notice.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9061: in wait_for_selector
+    self._sync(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_page.py:429: in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_frame.py:395: in wait_for_selector
+    await self._channel.send(
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:76: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7f5c2cd17650>
+cb = <function Channel.send.<locals>.<lambda> at 0x7f5c2c58c720>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        parsed_st = _attach_api_call_information(
+            getattr(task, "__pw_stack__", None) or _capture_stack_trace(),
+            is_internal,
+            title,
+        )
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+E           Call log:
+E             - waiting for locator("[data-testid=content-removed]") to be visible
+
+/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py:632: TimeoutError
+_________ test_sharing_the_detector_did_not_regress_the_paper_preview __________
+
+    @needs_browser
+    def test_sharing_the_detector_did_not_regress_the_paper_preview():
+        """The paper preview was already correct; folding in one detector must keep it so.
+    
+        Both pages previously declared their own isUrdu. This guards the page that
+        was right before the refactor, because a shared helper is only an improvement
+        if it does not cost the working surface its correctness.
+        """
+        import json
+        import urllib.request
+    
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            token = _api_token()
+            req = urllib.request.Request(
+                f"{API}/api/papers/generate",
+                data=json.dumps({"pattern_code": "PB-BISE-C9-PHY",
+                                 "school_name": "Demo School",
+                                 "session_label": "urdu font test", "seed": 7}).encode(),
+                headers={"Content-Type": "application/json",
+                         "Authorization": f"Bearer {token}"})
+            paper_id = json.load(urllib.request.urlopen(req, timeout=60))["id"]
+    
+            page.goto(f"{UI}/paper/{paper_id}", wait_until="networkidle")
+            page.wait_for_timeout(2000)
+            scan = page.evaluate(SCAN_URDU)
+>           assert scan["total"] > 0, "paper preview shows no Urdu — wrong pattern or seed"
+E           AssertionError: paper preview shows no Urdu — wrong pattern or seed
+E           assert 0 > 0
+
+tests/test_ui_urdu_fonts.py:326: AssertionError
+__________ test_the_nastaliq_font_file_actually_loads_in_the_browser ___________
+
+    @needs_browser
+    def test_the_nastaliq_font_file_actually_loads_in_the_browser():
+        """A @font-face rule that never fetches the file falls back silently. Check the FontFace."""
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            page.goto(f"{UI}/question-bank", wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            state = page.evaluate(
+                """async () => {
+                  await document.fonts.ready;
+                  const faces = [...document.fonts].filter(f => f.family.replace(/["']/g, '') === 'Nastaliq');
+                  return {faces: faces.map(f => f.status), check: document.fonts.check('16px Nastaliq')};
+                }""")
+            assert state["faces"], "no @font-face named Nastaliq is registered"
+>           assert "loaded" in state["faces"], f"Nastaliq @font-face did not load: {state['faces']}"
+E           AssertionError: Nastaliq @font-face did not load: ['unloaded']
+E           assert 'loaded' in ['unloaded']
+
+tests/test_ui_urdu_fonts.py:400: AssertionError
+___ test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen ___
+
+    @needs_browser
+    def test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen():
+        pw, b, page = _browser()
+        try:
+            _login(page, *SEED_ACCOUNT)
+            pid = _first_paper_id(page)
+            page.goto(f"{UI}/paper/{pid}", wait_until="networkidle")
+            page.wait_for_timeout(2000)
+            fams = page.evaluate(
+                """() => {
+                  const stem = document.querySelector('p.urdu');
+                  const opt = document.querySelector('li span.urdu');
+                  return {stem: stem ? getComputedStyle(stem).fontFamily : null,
+                          opt: opt ? getComputedStyle(opt).fontFamily : null};
+                }""")
+>           assert fams["stem"] and fams["opt"], f"need both a Urdu stem and a Urdu option chip: {fams}"
+E           AssertionError: need both a Urdu stem and a Urdu option chip: {'stem': None, 'opt': None}
+E           assert (None)
+
+tests/test_ui_urdu_fonts.py:422: AssertionError
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_package_b_cognitive.py::test_api_refuses_matching_for_a_pattern_without_a_cognitive_spec
+tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+tests/test_slice6_ai.py::test_generating_from_a_topic_alone_is_refused
+tests/test_slice6_ai.py::test_a_passage_that_is_too_short_is_refused
+tests/test_takedown_end_to_end.py::test_takedown_end_to_end
+  /usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    return function(**arguments)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ui_package_b.py::test_review_queue_renders_inferred_badges_and_the_untagged_list
+FAILED tests/test_ui_question_bank.py::test_a_teacher_who_can_duplicate_is_told_how
+FAILED tests/test_ui_takedown_notice.py::test_withdrawn_item_shows_the_notice_on_the_paper_screen
+FAILED tests/test_ui_urdu_fonts.py::test_sharing_the_detector_did_not_regress_the_paper_preview
+FAILED tests/test_ui_urdu_fonts.py::test_the_nastaliq_font_file_actually_loads_in_the_browser
+FAILED tests/test_ui_urdu_fonts.py::test_urdu_stem_and_option_chip_share_one_font_family_on_the_paper_screen
+6 failed, 271 passed, 6 warnings in 536.37s (0:08:56)
+EXIT=1

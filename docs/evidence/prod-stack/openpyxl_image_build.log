@@ -1,0 +1,456 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.67kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.9s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
+#3 resolve docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e done
+#3 sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e 9.08kB / 9.08kB done
+#3 sha256:7b32114e84ca21aeb2d6f871a0b62b3a0762193f75d9afd048ee4cbe889f3148 1.13kB / 1.13kB done
+#3 sha256:528c92d70d7e39dbb3dd1c6681f6750c565c7e45b70527cda47c1a61495c1b6a 1.41kB / 1.41kB done
+#3 sha256:9d2b4f57f9e20f33279375ce25c6ff14f30f64270ed5c7b613b2b30256754f62 0B / 14.28MB 0.1s
+#3 sha256:9d2b4f57f9e20f33279375ce25c6ff14f30f64270ed5c7b613b2b30256754f62 14.28MB / 14.28MB 0.2s
+#3 sha256:9d2b4f57f9e20f33279375ce25c6ff14f30f64270ed5c7b613b2b30256754f62 14.28MB / 14.28MB 0.2s done
+#3 extracting sha256:9d2b4f57f9e20f33279375ce25c6ff14f30f64270ed5c7b613b2b30256754f62 0.1s
+#3 extracting sha256:9d2b4f57f9e20f33279375ce25c6ff14f30f64270ed5c7b613b2b30256754f62 0.3s done
+#3 DONE 0.5s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.67kB done
+#1 DONE 0.0s
+
+#4 [internal] load build definition from Dockerfile
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/python:3.12-slim
+#5 DONE 0.9s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 135B done
+#6 DONE 0.0s
+
+#7 [build 1/4] FROM docker.io/library/python:3.12-slim@sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1
+#7 resolve docker.io/library/python:3.12-slim@sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1 done
+#7 ...
+
+#8 [internal] load build context
+#8 transferring context: 3.03MB 0.1s done
+#8 DONE 0.1s
+
+#7 [build 1/4] FROM docker.io/library/python:3.12-slim@sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1
+#7 sha256:6912e23eb44595b44dc6d9882b34f305ad6f6e9667cec70b13e5dbc4f8cd97f4 9.25MB / 12.12MB 0.2s
+#7 sha256:bbc5a12237474ec0b23b5051260d56d6436a24d70d9cad961adebe7a037ed813 0B / 249B 0.2s
+#7 sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1 10.37kB / 10.37kB done
+#7 sha256:2b4f19dae3a777dfc3b76730bda1e82e1f66ab2a2686fa93ca78edbfb4f04ffe 1.75kB / 1.75kB done
+#7 sha256:df18428df8a0f9189c84e7424d214b4c50092af1f9dca5842a00c41c39bda316 5.66kB / 5.66kB done
+#7 sha256:75b6a36c64a1cf3520fc4b4aae4739d5caa8a6a05c27835a920a61784c9c32f8 1.29MB / 1.29MB 0.1s done
+#7 extracting sha256:75b6a36c64a1cf3520fc4b4aae4739d5caa8a6a05c27835a920a61784c9c32f8
+#7 sha256:6912e23eb44595b44dc6d9882b34f305ad6f6e9667cec70b13e5dbc4f8cd97f4 12.12MB / 12.12MB 0.2s done
+#7 sha256:bbc5a12237474ec0b23b5051260d56d6436a24d70d9cad961adebe7a037ed813 249B / 249B 0.2s done
+#7 extracting sha256:75b6a36c64a1cf3520fc4b4aae4739d5caa8a6a05c27835a920a61784c9c32f8 0.1s done
+#7 extracting sha256:6912e23eb44595b44dc6d9882b34f305ad6f6e9667cec70b13e5dbc4f8cd97f4 0.1s
+#7 extracting sha256:6912e23eb44595b44dc6d9882b34f305ad6f6e9667cec70b13e5dbc4f8cd97f4 0.6s done
+#7 extracting sha256:bbc5a12237474ec0b23b5051260d56d6436a24d70d9cad961adebe7a037ed813 done
+#7 DONE 1.0s
+
+#9 [runtime  2/10] RUN apt-get update  && apt-get install -y --no-install-recommends       libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libharfbuzz-subset0       libfontconfig1 libffi8 shared-mime-info fonts-dejavu-core  && rm -rf /var/lib/apt/lists/*
+#9 0.354 Hit:1 http://deb.debian.org/debian trixie InRelease
+#9 0.354 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#9 0.359 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#9 0.390 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9678 kB]
+#9 0.547 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [4412 B]
+#9 0.548 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [265 kB]
+#9 1.349 Fetched 10.0 MB in 1s (9743 kB/s)
+#9 1.349 Reading package lists...
+#9 2.029 Reading package lists...
+#9 2.673 Building dependency tree...
+#9 2.848 Reading state information...
+#9 3.045 libffi8 is already the newest version (3.4.8-2).
+#9 3.045 The following additional packages will be installed:
+#9 3.046   fontconfig fontconfig-config fonts-dejavu-mono libatomic1 libbrotli1
+#9 3.046   libdatrie1 libexpat1 libfreetype6 libfribidi0 libglib2.0-0t64 libgraphite2-3
+#9 3.047   libpng16-16t64 libthai-data libthai0 libxml2
+#9 3.048 Suggested packages:
+#9 3.048   low-memory-monitor
+#9 3.048 Recommended packages:
+#9 3.048   libglib2.0-data xdg-user-dirs
+#9 3.129 The following NEW packages will be installed:
+#9 3.129   fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono libatomic1
+#9 3.129   libbrotli1 libdatrie1 libexpat1 libfontconfig1 libfreetype6 libfribidi0
+#9 3.129   libglib2.0-0t64 libgraphite2-3 libharfbuzz-subset0 libharfbuzz0b
+#9 3.130   libpango-1.0-0 libpangoft2-1.0-0 libpng16-16t64 libthai-data libthai0
+#9 3.130   libxml2 shared-mime-info
+#9 3.169 0 upgraded, 22 newly installed, 0 to remove and 1 not upgraded.
+#9 3.169 Need to get 8335 kB of archives.
+#9 3.169 After this operation, 24.9 MB of additional disk space will be used.
+#9 3.169 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.8.3-1~deb13u1 [123 kB]
+#9 3.186 Get:2 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+b7 [307 kB]
+#9 3.207 Get:3 http://deb.debian.org/debian-security trixie-security/main amd64 libpng16-16t64 amd64 1.6.48-1+deb13u6 [283 kB]
+#9 3.215 Get:4 http://deb.debian.org/debian trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u1 [452 kB]
+#9 3.223 Get:5 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-mono all 2.37-8 [489 kB]
+#9 3.230 Get:6 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-core all 2.37-8 [840 kB]
+#9 3.244 Get:7 http://deb.debian.org/debian trixie/main amd64 fontconfig-config amd64 2.15.0-2.3 [318 kB]
+#9 3.246 Get:8 http://deb.debian.org/debian trixie/main amd64 libfontconfig1 amd64 2.15.0-2.3 [392 kB]
+#9 3.250 Get:9 http://deb.debian.org/debian trixie/main amd64 fontconfig amd64 2.15.0-2.3 [463 kB]
+#9 3.254 Get:10 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+#9 3.255 Get:11 http://deb.debian.org/debian trixie/main amd64 libdatrie1 amd64 0.2.13-3+b1 [38.1 kB]
+#9 3.256 Get:12 http://deb.debian.org/debian trixie/main amd64 libfribidi0 amd64 1.0.16-1 [26.5 kB]
+#9 3.257 Get:13 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+#9 3.277 Get:14 http://deb.debian.org/debian trixie/main amd64 libgraphite2-3 amd64 1.3.14-2+deb13u1 [75.2 kB]
+#9 ...
+
+#10 [build 2/4] RUN python -m venv /opt/venv
+#10 DONE 3.4s
+
+#9 [runtime  2/10] RUN apt-get update  && apt-get install -y --no-install-recommends       libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libharfbuzz-subset0       libfontconfig1 libffi8 shared-mime-info fonts-dejavu-core  && rm -rf /var/lib/apt/lists/*
+#9 3.283 Get:15 http://deb.debian.org/debian trixie/main amd64 libharfbuzz0b amd64 10.2.0-1+deb13u1 [479 kB]
+#9 3.291 Get:16 http://deb.debian.org/debian trixie/main amd64 libharfbuzz-subset0 amd64 10.2.0-1+deb13u1 [560 kB]
+#9 3.304 Get:17 http://deb.debian.org/debian trixie/main amd64 libthai-data all 0.1.29-2 [168 kB]
+#9 3.310 Get:18 http://deb.debian.org/debian trixie/main amd64 libthai0 amd64 0.1.29-2+b1 [49.4 kB]
+#9 3.313 Get:19 http://deb.debian.org/debian trixie/main amd64 libpango-1.0-0 amd64 1.56.3-1 [226 kB]
+#9 3.321 Get:20 http://deb.debian.org/debian trixie/main amd64 libpangoft2-1.0-0 amd64 1.56.3-1 [55.6 kB]
+#9 3.329 Get:21 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+#9 3.338 Get:22 http://deb.debian.org/debian trixie/main amd64 shared-mime-info amd64 2.4-5+b2 [760 kB]
+#9 ...
+
+#11 [build 3/4] COPY requirements.txt /tmp/requirements.txt
+#11 DONE 0.0s
+
+#9 [runtime  2/10] RUN apt-get update  && apt-get install -y --no-install-recommends       libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libharfbuzz-subset0       libfontconfig1 libffi8 shared-mime-info fonts-dejavu-core  && rm -rf /var/lib/apt/lists/*
+#9 3.559 debconf: unable to initialize frontend: Dialog
+#9 3.559 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#9 3.559 debconf: falling back to frontend: Readline
+#9 3.559 debconf: unable to initialize frontend: Readline
+#9 3.559 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 22.)
+#9 3.559 debconf: falling back to frontend: Teletype
+#9 3.566 debconf: unable to initialize frontend: Teletype
+#9 3.566 debconf: (This frontend requires a controlling tty.)
+#9 3.566 debconf: falling back to frontend: Noninteractive
+#9 4.230 Preconfiguring packages ...
+#9 4.305 Fetched 8335 kB in 0s (39.0 MB/s)
+#9 4.326 Selecting previously unselected package libexpat1:amd64.
+#9 4.326 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5660 files and directories currently installed.)
+#9 4.345 Preparing to unpack .../00-libexpat1_2.8.3-1~deb13u1_amd64.deb ...
+#9 4.347 Unpacking libexpat1:amd64 (2.8.3-1~deb13u1) ...
+#9 4.374 Selecting previously unselected package libbrotli1:amd64.
+#9 4.374 Preparing to unpack .../01-libbrotli1_1.1.0-2+b7_amd64.deb ...
+#9 4.375 Unpacking libbrotli1:amd64 (1.1.0-2+b7) ...
+#9 4.413 Selecting previously unselected package libpng16-16t64:amd64.
+#9 4.415 Preparing to unpack .../02-libpng16-16t64_1.6.48-1+deb13u6_amd64.deb ...
+#9 4.417 Unpacking libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#9 4.456 Selecting previously unselected package libfreetype6:amd64.
+#9 4.456 Preparing to unpack .../03-libfreetype6_2.13.3+dfsg-1+deb13u1_amd64.deb ...
+#9 4.457 Unpacking libfreetype6:amd64 (2.13.3+dfsg-1+deb13u1) ...
+#9 4.495 Selecting previously unselected package fonts-dejavu-mono.
+#9 4.496 Preparing to unpack .../04-fonts-dejavu-mono_2.37-8_all.deb ...
+#9 4.497 Unpacking fonts-dejavu-mono (2.37-8) ...
+#9 4.544 Selecting previously unselected package fonts-dejavu-core.
+#9 4.545 Preparing to unpack .../05-fonts-dejavu-core_2.37-8_all.deb ...
+#9 4.576 Unpacking fonts-dejavu-core (2.37-8) ...
+#9 4.655 Selecting previously unselected package fontconfig-config.
+#9 4.656 Preparing to unpack .../06-fontconfig-config_2.15.0-2.3_amd64.deb ...
+#9 4.658 Unpacking fontconfig-config (2.15.0-2.3) ...
+#9 4.692 Selecting previously unselected package libfontconfig1:amd64.
+#9 4.692 Preparing to unpack .../07-libfontconfig1_2.15.0-2.3_amd64.deb ...
+#9 4.693 Unpacking libfontconfig1:amd64 (2.15.0-2.3) ...
+#9 4.721 Selecting previously unselected package fontconfig.
+#9 4.721 Preparing to unpack .../08-fontconfig_2.15.0-2.3_amd64.deb ...
+#9 4.722 Unpacking fontconfig (2.15.0-2.3) ...
+#9 4.750 Selecting previously unselected package libatomic1:amd64.
+#9 4.751 Preparing to unpack .../09-libatomic1_14.2.0-19_amd64.deb ...
+#9 4.752 Unpacking libatomic1:amd64 (14.2.0-19) ...
+#9 4.772 Selecting previously unselected package libdatrie1:amd64.
+#9 4.772 Preparing to unpack .../10-libdatrie1_0.2.13-3+b1_amd64.deb ...
+#9 4.773 Unpacking libdatrie1:amd64 (0.2.13-3+b1) ...
+#9 4.801 Selecting previously unselected package libfribidi0:amd64.
+#9 4.801 Preparing to unpack .../11-libfribidi0_1.0.16-1_amd64.deb ...
+#9 4.801 Unpacking libfribidi0:amd64 (1.0.16-1) ...
+#9 4.823 Selecting previously unselected package libglib2.0-0t64:amd64.
+#9 4.823 Preparing to unpack .../12-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+#9 4.834 Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#9 4.947 Selecting previously unselected package libgraphite2-3:amd64.
+#9 4.949 Preparing to unpack .../13-libgraphite2-3_1.3.14-2+deb13u1_amd64.deb ...
+#9 4.950 Unpacking libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#9 4.979 Selecting previously unselected package libharfbuzz0b:amd64.
+#9 4.979 Preparing to unpack .../14-libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb ...
+#9 4.980 Unpacking libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#9 5.028 Selecting previously unselected package libharfbuzz-subset0:amd64.
+#9 5.028 Preparing to unpack .../15-libharfbuzz-subset0_10.2.0-1+deb13u1_amd64.deb ...
+#9 5.028 Unpacking libharfbuzz-subset0:amd64 (10.2.0-1+deb13u1) ...
+#9 5.085 Selecting previously unselected package libthai-data.
+#9 5.086 Preparing to unpack .../16-libthai-data_0.1.29-2_all.deb ...
+#9 5.087 Unpacking libthai-data (0.1.29-2) ...
+#9 5.118 Selecting previously unselected package libthai0:amd64.
+#9 5.120 Preparing to unpack .../17-libthai0_0.1.29-2+b1_amd64.deb ...
+#9 5.121 Unpacking libthai0:amd64 (0.1.29-2+b1) ...
+#9 5.148 Selecting previously unselected package libpango-1.0-0:amd64.
+#9 5.148 Preparing to unpack .../18-libpango-1.0-0_1.56.3-1_amd64.deb ...
+#9 5.149 Unpacking libpango-1.0-0:amd64 (1.56.3-1) ...
+#9 5.184 Selecting previously unselected package libpangoft2-1.0-0:amd64.
+#9 5.184 Preparing to unpack .../19-libpangoft2-1.0-0_1.56.3-1_amd64.deb ...
+#9 5.184 Unpacking libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#9 5.207 Selecting previously unselected package libxml2:amd64.
+#9 5.208 Preparing to unpack .../20-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+#9 5.209 Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#9 5.274 Selecting previously unselected package shared-mime-info.
+#9 5.274 Preparing to unpack .../21-shared-mime-info_2.4-5+b2_amd64.deb ...
+#9 5.275 Unpacking shared-mime-info (2.4-5+b2) ...
+#9 5.346 Setting up libexpat1:amd64 (2.8.3-1~deb13u1) ...
+#9 5.350 Setting up libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#9 5.354 Setting up libdatrie1:amd64 (0.2.13-3+b1) ...
+#9 5.357 Setting up libbrotli1:amd64 (1.1.0-2+b7) ...
+#9 5.359 Setting up libfribidi0:amd64 (1.0.16-1) ...
+#9 5.362 Setting up fonts-dejavu-mono (2.37-8) ...
+#9 5.369 Setting up libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#9 5.372 Setting up libatomic1:amd64 (14.2.0-19) ...
+#9 5.375 Setting up fonts-dejavu-core (2.37-8) ...
+#9 5.410 Setting up libthai-data (0.1.29-2) ...
+#9 5.416 Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#9 5.417 Setting up fontconfig-config (2.15.0-2.3) ...
+#9 5.537 debconf: unable to initialize frontend: Dialog
+#9 5.537 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#9 5.537 debconf: falling back to frontend: Readline
+#9 5.538 debconf: unable to initialize frontend: Readline
+#9 5.538 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+#9 5.538 debconf: falling back to frontend: Teletype
+#9 5.549 debconf: unable to initialize frontend: Teletype
+#9 5.549 debconf: (This frontend requires a controlling tty.)
+#9 5.549 debconf: falling back to frontend: Noninteractive
+#9 5.596 Setting up libthai0:amd64 (0.1.29-2+b1) ...
+#9 5.600 Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#9 5.609 No schema files found: doing nothing.
+#9 5.614 Setting up libfreetype6:amd64 (2.13.3+dfsg-1+deb13u1) ...
+#9 5.617 Setting up shared-mime-info (2.4-5+b2) ...
+#9 6.450 Setting up libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#9 6.454 Setting up libfontconfig1:amd64 (2.15.0-2.3) ...
+#9 6.458 Setting up fontconfig (2.15.0-2.3) ...
+#9 6.465 Regenerating fonts cache... done.
+#9 8.493 Setting up libpango-1.0-0:amd64 (1.56.3-1) ...
+#9 8.497 Setting up libharfbuzz-subset0:amd64 (10.2.0-1+deb13u1) ...
+#9 8.501 Setting up libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#9 8.504 Processing triggers for libc-bin (2.41-12+deb13u4) ...
+#9 DONE 8.6s
+
+#12 [runtime  3/10] RUN groupadd --system --gid 10001 paperdesk  && useradd --system --uid 10001 --gid paperdesk --home-dir /app --shell /usr/sbin/nologin paperdesk
+#12 0.211 useradd warning: paperdesk's uid 10001 is greater than SYS_UID_MAX 999
+#12 DONE 0.2s
+
+#13 [build 4/4] RUN /opt/venv/bin/pip install --no-compile -r /tmp/requirements.txt
+#13 0.583 Collecting fastapi>=0.115 (from -r /tmp/requirements.txt (line 1))
+#13 0.631   Downloading fastapi-0.143.0-py3-none-any.whl.metadata (26 kB)
+#13 0.675 Collecting uvicorn>=0.30 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 0.690   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+#13 1.029 Collecting sqlalchemy>=2.0 (from -r /tmp/requirements.txt (line 3))
+#13 1.039   Downloading sqlalchemy-2.1.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+#13 1.171 Collecting pydantic>=2.7 (from -r /tmp/requirements.txt (line 4))
+#13 1.182   Downloading pydantic-2.14.0-py3-none-any.whl.metadata (131 kB)
+#13 1.242 Collecting bcrypt>=4.1 (from -r /tmp/requirements.txt (line 5))
+#13 1.254   Downloading bcrypt-5.0.0-cp39-abi3-manylinux_2_34_x86_64.whl.metadata (10 kB)
+#13 1.271 Collecting python-jose>=3.3 (from python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 1.282   Downloading python_jose-3.5.0-py2.py3-none-any.whl.metadata (5.5 kB)
+#13 1.306 Collecting weasyprint>=62 (from -r /tmp/requirements.txt (line 7))
+#13 1.316   Downloading weasyprint-70.0-py3-none-any.whl.metadata (3.8 kB)
+#13 1.338 Collecting jinja2>=3.1 (from -r /tmp/requirements.txt (line 8))
+#13 1.348   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#13 1.364 Collecting python-multipart>=0.0.9 (from -r /tmp/requirements.txt (line 9))
+#13 1.376   Downloading python_multipart-0.0.32-py3-none-any.whl.metadata (2.1 kB)
+#13 1.519 Collecting pymupdf>=1.24 (from -r /tmp/requirements.txt (line 10))
+#13 1.533   Downloading pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (26 kB)
+#13 1.565 Collecting alembic>=1.13 (from -r /tmp/requirements.txt (line 11))
+#13 1.574   Downloading alembic-1.20.0-py3-none-any.whl.metadata (7.3 kB)
+#13 1.589 Collecting python-docx>=1.1 (from -r /tmp/requirements.txt (line 12))
+#13 1.600   Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+#13 1.619 Collecting openpyxl>=3.1 (from -r /tmp/requirements.txt (line 13))
+#13 1.630   Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+#13 1.648 Collecting httpx>=0.27 (from -r /tmp/requirements.txt (line 14))
+#13 1.656   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#13 1.685 Collecting psycopg>=3.1 (from psycopg[binary]>=3.1->-r /tmp/requirements.txt (line 16))
+#13 1.701   Downloading psycopg-3.3.6-py3-none-any.whl.metadata (4.4 kB)
+#13 1.754 Collecting starlette>=0.46.0 (from fastapi>=0.115->-r /tmp/requirements.txt (line 1))
+#13 1.763   Downloading starlette-1.7.0-py3-none-any.whl.metadata (6.6 kB)
+#13 1.811 Collecting typing-extensions>=4.8.0 (from fastapi>=0.115->-r /tmp/requirements.txt (line 1))
+#13 1.824   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#13 1.837 Collecting typing-inspection>=0.4.2 (from fastapi>=0.115->-r /tmp/requirements.txt (line 1))
+#13 1.847   Downloading typing_inspection-0.4.4-py3-none-any.whl.metadata (2.6 kB)
+#13 1.858 Collecting annotated-doc>=0.0.2 (from fastapi>=0.115->-r /tmp/requirements.txt (line 1))
+#13 1.867   Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+#13 1.893 Collecting opentelemetry-api>=1.44.0 (from fastapi>=0.115->-r /tmp/requirements.txt (line 1))
+#13 1.901   Downloading opentelemetry_api-1.45.1-py3-none-any.whl.metadata (1.4 kB)
+#13 1.930 Collecting click>=7.0 (from uvicorn>=0.30->uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 1.940   Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+#13 1.956 Collecting h11>=0.8 (from uvicorn>=0.30->uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 1.967   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#13 1.994 Collecting annotated-types>=0.6.0 (from pydantic>=2.7->-r /tmp/requirements.txt (line 4))
+#13 2.012   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#13 2.800 Collecting pydantic-core==2.50.0 (from pydantic>=2.7->-r /tmp/requirements.txt (line 4))
+#13 2.810   Downloading pydantic_core-2.50.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.5 kB)
+#13 2.843 Collecting ecdsa!=0.15 (from python-jose>=3.3->python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 2.852   Downloading ecdsa-0.19.2-py2.py3-none-any.whl.metadata (29 kB)
+#13 2.873 Collecting rsa!=4.1.1,!=4.4,<5.0,>=4.0 (from python-jose>=3.3->python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 2.882   Downloading rsa-4.9.1-py3-none-any.whl.metadata (5.6 kB)
+#13 2.911 Collecting pyasn1>=0.5.0 (from python-jose>=3.3->python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 2.919   Downloading pyasn1-0.6.4-py3-none-any.whl.metadata (8.4 kB)
+#13 2.937 Collecting pydyf>=0.11.0 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 2.948   Downloading pydyf-0.12.1-py3-none-any.whl.metadata (2.5 kB)
+#13 3.091 Collecting cffi>=0.6 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.101   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#13 3.116 Collecting tinyhtml5>=2.0.0b1 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.125   Downloading tinyhtml5-2.1.0-py3-none-any.whl.metadata (2.9 kB)
+#13 3.141 Collecting tinycss2>=1.5.0 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.150   Downloading tinycss2-1.5.1-py3-none-any.whl.metadata (3.0 kB)
+#13 3.166 Collecting cssselect2>=0.8.0 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.179   Downloading cssselect2-0.10.1-py3-none-any.whl.metadata (2.9 kB)
+#13 3.201 Collecting Pyphen>=0.9.1 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.215   Downloading pyphen-0.18.1-py3-none-any.whl.metadata (3.4 kB)
+#13 3.367 Collecting Pillow>=9.1.0 (from weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.376   Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#13 3.540 Collecting fonttools>=4.59.2 (from fonttools[woff]>=4.59.2->weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 3.549   Downloading fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (130 kB)
+#13 3.659 Collecting MarkupSafe>=2.0 (from jinja2>=3.1->-r /tmp/requirements.txt (line 8))
+#13 3.669   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#13 3.701 Collecting Mako (from alembic>=1.13->-r /tmp/requirements.txt (line 11))
+#13 3.711   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+#13 3.996 Collecting lxml>=3.1.0 (from python-docx>=1.1->-r /tmp/requirements.txt (line 12))
+#13 4.006   Downloading lxml-6.1.3-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+#13 4.031 Collecting et-xmlfile (from openpyxl>=3.1->-r /tmp/requirements.txt (line 13))
+#13 4.041   Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+#13 4.072 Collecting anyio (from httpx>=0.27->-r /tmp/requirements.txt (line 14))
+#13 4.082   Downloading anyio-4.15.1-py3-none-any.whl.metadata (4.7 kB)
+#13 4.111 Collecting certifi (from httpx>=0.27->-r /tmp/requirements.txt (line 14))
+#13 4.120   Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+#13 4.142 Collecting httpcore==1.* (from httpx>=0.27->-r /tmp/requirements.txt (line 14))
+#13 4.151   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#13 4.169 Collecting idna (from httpx>=0.27->-r /tmp/requirements.txt (line 14))
+#13 4.178   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#13 4.316 Collecting psycopg-binary==3.3.6 (from psycopg[binary]>=3.1->-r /tmp/requirements.txt (line 16))
+#13 4.325   Downloading psycopg_binary-3.3.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#13 4.503 Collecting cryptography>=3.4.0 (from python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 4.512   Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.4 kB)
+#13 4.551 Collecting httptools>=0.8.0 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.561   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#13 4.581 Collecting python-dotenv>=0.13 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.592   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#13 4.630 Collecting pyyaml>=5.1 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.640   Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+#13 4.681 Collecting uvloop>=0.15.1 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.691   Downloading uvloop-0.23.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#13 4.821 Collecting watchfiles>=0.20 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.831   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#13 4.939 Collecting websockets>=13.0 (from uvicorn[standard]>=0.30->-r /tmp/requirements.txt (line 2))
+#13 4.949   Downloading websockets-17.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#13 4.966 Collecting pycparser (from cffi>=0.6->weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 4.983   Downloading pycparser-3.11-py3-none-any.whl.metadata (8.2 kB)
+#13 5.005 Collecting webencodings (from cssselect2>=0.8.0->weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 5.014   Downloading webencodings-0.6.1-py3-none-any.whl.metadata (3.4 kB)
+#13 5.038 Collecting six>=1.9.0 (from ecdsa!=0.15->python-jose>=3.3->python-jose[cryptography]>=3.3->-r /tmp/requirements.txt (line 6))
+#13 5.046   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#13 5.108 Collecting brotli>=1.0.1 (from fonttools[woff]>=4.59.2->weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 5.122   Downloading brotli-1.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.1 kB)
+#13 5.173 Collecting zopfli>=0.1.4 (from fonttools[woff]>=4.59.2->weasyprint>=62->-r /tmp/requirements.txt (line 7))
+#13 5.186   Downloading zopfli-0.4.3-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.5 kB)
+#13 5.281 Downloading fastapi-0.143.0-py3-none-any.whl (144 kB)
+#13 5.292 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#13 5.307 Downloading sqlalchemy-2.1.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+#13 5.349    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 115.3 MB/s eta 0:00:00
+#13 5.358 Downloading pydantic-2.14.0-py3-none-any.whl (487 kB)
+#13 5.369 Downloading pydantic_core-2.50.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.2 MB)
+#13 5.380    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 209.5 MB/s eta 0:00:00
+#13 5.390 Downloading bcrypt-5.0.0-cp39-abi3-manylinux_2_34_x86_64.whl (278 kB)
+#13 5.399 Downloading python_jose-3.5.0-py2.py3-none-any.whl (34 kB)
+#13 5.408 Downloading weasyprint-70.0-py3-none-any.whl (328 kB)
+#13 5.418 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#13 5.427 Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+#13 5.436 Downloading pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl (25.8 MB)
+#13 5.522    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 25.8/25.8 MB 309.1 MB/s eta 0:00:00
+#13 5.533 Downloading alembic-1.20.0-py3-none-any.whl (268 kB)
+#13 5.540 Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+#13 5.550 Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+#13 5.559 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#13 5.567 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#13 5.576 Downloading psycopg-3.3.6-py3-none-any.whl (215 kB)
+#13 5.587 Downloading psycopg_binary-3.3.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.2 MB)
+#13 5.607    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 325.2 MB/s eta 0:00:00
+#13 5.616 Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+#13 5.624 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#13 5.633 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#13 5.642 Downloading click-8.5.0-py3-none-any.whl (125 kB)
+#13 5.651 Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+#13 5.666    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 354.2 MB/s eta 0:00:00
+#13 5.676 Downloading cssselect2-0.10.1-py3-none-any.whl (15 kB)
+#13 5.684 Downloading ecdsa-0.19.2-py2.py3-none-any.whl (150 kB)
+#13 5.693 Downloading fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.4 MB)
+#13 5.710    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 349.8 MB/s eta 0:00:00
+#13 5.719 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#13 5.728 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+#13 5.731    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 631.5 MB/s eta 0:00:00
+#13 5.741 Downloading lxml-6.1.3-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.2 MB)
+#13 5.756    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 389.9 MB/s eta 0:00:00
+#13 5.765 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#13 5.774 Downloading opentelemetry_api-1.45.1-py3-none-any.whl (60 kB)
+#13 5.784 Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+#13 5.810    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 301.2 MB/s eta 0:00:00
+#13 5.819 Downloading pyasn1-0.6.4-py3-none-any.whl (84 kB)
+#13 5.828 Downloading pydyf-0.12.1-py3-none-any.whl (8.0 kB)
+#13 5.837 Downloading pyphen-0.18.1-py3-none-any.whl (2.1 MB)
+#13 5.843    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 440.6 MB/s eta 0:00:00
+#13 5.852 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#13 5.862 Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+#13 5.866    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 849.1 MB/s eta 0:00:00
+#13 5.874 Downloading rsa-4.9.1-py3-none-any.whl (34 kB)
+#13 5.883 Downloading starlette-1.7.0-py3-none-any.whl (78 kB)
+#13 5.892 Downloading anyio-4.15.1-py3-none-any.whl (132 kB)
+#13 5.901 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#13 5.909 Downloading tinycss2-1.5.1-py3-none-any.whl (28 kB)
+#13 5.918 Downloading tinyhtml5-2.1.0-py3-none-any.whl (39 kB)
+#13 5.927 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#13 5.936 Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+#13 5.945 Downloading uvloop-0.23.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+#13 5.959    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 349.3 MB/s eta 0:00:00
+#13 5.969 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#13 5.982 Downloading websockets-17.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (225 kB)
+#13 5.991 Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+#13 6.000 Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+#13 6.009 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+#13 6.020 Downloading brotli-1.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+#13 6.025    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 506.3 MB/s eta 0:00:00
+#13 6.034 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#13 6.044 Downloading webencodings-0.6.1-py3-none-any.whl (8.7 kB)
+#13 6.053 Downloading zopfli-0.4.3-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (829 kB)
+#13 6.057    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.4/829.4 kB 630.6 MB/s eta 0:00:00
+#13 6.066 Downloading pycparser-3.11-py3-none-any.whl (51 kB)
+#13 6.291 Installing collected packages: brotli, zopfli, websockets, webencodings, uvloop, typing-extensions, six, pyyaml, python-multipart, python-dotenv, Pyphen, pymupdf, pydyf, pycparser, pyasn1, psycopg-binary, Pillow, MarkupSafe, lxml, idna, httptools, h11, fonttools, et-xmlfile, click, certifi, bcrypt, annotated-types, annotated-doc, uvicorn, typing-inspection, tinyhtml5, tinycss2, sqlalchemy, rsa, python-docx, pydantic-core, psycopg, opentelemetry-api, openpyxl, Mako, jinja2, httpcore, ecdsa, cffi, anyio, watchfiles, starlette, python-jose, pydantic, httpx, cssselect2, cryptography, alembic, weasyprint, fastapi
+#13 7.842 Successfully installed Mako-1.4.3 MarkupSafe-3.0.4 Pillow-12.3.0 Pyphen-0.18.1 alembic-1.20.0 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.15.1 bcrypt-5.0.0 brotli-1.2.0 certifi-2026.7.22 cffi-2.1.1 click-8.5.0 cryptography-50.0.2 cssselect2-0.10.1 ecdsa-0.19.2 et-xmlfile-2.0.0 fastapi-0.143.0 fonttools-4.66.1 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.20 jinja2-3.1.6 lxml-6.1.3 openpyxl-3.1.5 opentelemetry-api-1.45.1 psycopg-3.3.6 psycopg-binary-3.3.6 pyasn1-0.6.4 pycparser-3.11 pydantic-2.14.0 pydantic-core-2.50.0 pydyf-0.12.1 pymupdf-1.28.2 python-docx-1.2.0 python-dotenv-1.2.4 python-jose-3.5.0 python-multipart-0.0.32 pyyaml-6.0.3 rsa-4.9.1 six-1.17.0 sqlalchemy-2.1.4 starlette-1.7.0 tinycss2-1.5.1 tinyhtml5-2.1.0 typing-extensions-4.16.0 typing-inspection-0.4.4 uvicorn-0.54.0 uvloop-0.23.0 watchfiles-1.3.0 weasyprint-70.0 webencodings-0.6.1 websockets-17.2 zopfli-0.4.3
+#13 DONE 8.2s
+
+#14 [runtime  4/10] COPY --from=build /opt/venv /opt/venv
+#14 DONE 0.6s
+
+#15 [runtime  5/10] WORKDIR /app
+#15 DONE 0.0s
+
+#16 [runtime  6/10] COPY alembic.ini ./
+#16 DONE 0.0s
+
+#17 [runtime  7/10] COPY migrations ./migrations
+#17 DONE 0.0s
+
+#18 [runtime  8/10] COPY app ./app
+#18 DONE 0.0s
+
+#19 [runtime  9/10] COPY seed_data ./seed_data
+#19 DONE 0.0s
+
+#20 [runtime 10/10] COPY scripts/create_user_entry.sh /usr/local/bin/create-user
+#20 DONE 0.0s
+
+#21 exporting to image
+#21 exporting layers
+#21 exporting layers 0.7s done
+#21 writing image sha256:27baf3ca4f4077c4ae7c46780a7270cdc6ee9eb345dc78494ebbeda9399998e0 done
+#21 naming to docker.io/library/pd-api-check done
+#21 DONE 0.8s
+BUILD_EXIT=0

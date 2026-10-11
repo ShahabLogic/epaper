@@ -1,0 +1,4 @@
+question_text,option_1,option_2,option_3,option_4,correct_option,answer,class,subject,chapter,difficulty,marks,item_type,board,year,session,tags
+A body of mass 2 kg accelerates at 3 m/s². What force acts on it?,3 N,5 N,6 N,9 N,C,,9,Physics,3,easy,1,mcq,,,,"force,newton"
+Define inertia and state the factor on which it depends.,,,,,,Inertia is the tendency of a body to resist a change in its state of rest or motion. It depends on mass.,9,Physics,3,easy,2,short,,,,newton's laws
+Derive the relation v = f λ and use it to find the wavelength of a 340 m/s sound wave of frequency 170 Hz.,,,,,,v = fλ → λ = v / f = 340 / 170 = 2 m.,9,Physics,9,medium,5,long,BISE Attock,2024,Annual-I,waves

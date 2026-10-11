@@ -1,0 +1,14 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_slice1_baseline, Slice 1 baseline — the schema as it stood before multi-tenancy.
+INFO  [alembic.runtime.migration] Running upgrade 0001_slice1_baseline -> 0002_slice2_multitenancy, Slice 2 — multi-tenancy: schools, roles, invitations, audit, and school_id.
+INFO  [alembic.runtime.migration] Running upgrade 0002_slice2_multitenancy -> 0003_tier_b_pool, Tier B question pool + real board sub-question baskets.
+INFO  [alembic.runtime.migration] Running upgrade 0003_tier_b_pool -> 0004_import_fields, Import fields: session + tags on questions.
+INFO  [alembic.runtime.migration] Running upgrade 0004_import_fields -> 0005_review_and_slos, Slice 4 — question-bank CRUD, the flag/review queue, and SLO tagging.
+INFO  [alembic.runtime.migration] Running upgrade 0005_review_and_slos -> 0006_paper_variants, Slice 5 — A–Z anti-cheating variants.
+INFO  [alembic.runtime.migration] Running upgrade 0006_paper_variants -> 0007_ai_generation, Slice 6 — AI question generation, behind an approval gate.
+INFO  [alembic.runtime.migration] Running upgrade 0007_ai_generation -> 0008_takedown, Slice 2.5 — the takedown mechanism.
+INFO  [alembic.runtime.migration] Running upgrade 0008_takedown -> 0009_slo_tagging, Package B — tag provenance, cognitive quotas, and the tagging review queue.
+INFO  [alembic.runtime.migration] Running upgrade 0009_slo_tagging -> 0010_history_and_duplicates, Slice 7 — paper version history, near-duplicate decisions, and the takedown audit guard.
+INFO  [alembic.runtime.migration] Running upgrade 0010_history_and_duplicates -> 0011_school_created_at, Backfill schools.created_at where a row was inserted without a timestamp.
+INFO  [alembic.runtime.migration] Running upgrade 0011_school_created_at -> 0012_slo_certifications, Slice 8 — per-school certification of inferred SLO tags.

@@ -1,0 +1,11 @@
+Observed on the production stack BEFORE the fix (image built from app/page.tsx with no dynamic export):
+
+  curl -sS -D - -o /dev/null --cacert <caddy root> https://localhost/
+  HTTP/2 307
+  content-type: text/html; charset=utf-8
+  x-nextjs-cache: HIT
+  (no Location header)
+
+Body: an HTML error shell (<html id="__next_error__">) with a NEXT_REDIRECT digest.
+Cause: Next.js prerendered "/" at build time (.next/server/app/index.html held the error shell).
+Fix: app/page.tsx exports dynamic = 'force-dynamic'. After the fix: 307 with Location: /login.

@@ -1,0 +1,568 @@
+........................................................................ [ 31%]
+........................................................................ [ 62%]
+....F.F.....F.F.................................................F....... [ 93%]
+..............                                                           [100%]
+=================================== FAILURES ===================================
+__________ test_disjointness_is_achieved_when_the_bank_can_afford_it ___________
+
+self = <sqlalchemy.engine.base.Connection object at 0x7feb90347a10>
+dialect = <sqlalchemy.dialects.postgresql.psycopg.PGDialect_psycopg object at 0x7febad5d6900>
+context = <sqlalchemy.dialects.postgresql.psycopg.PGExecutionContext_psycopg object at 0x7feba44e7bf0>
+statement = <sqlalchemy.dialects.postgresql.psycopg.PGCompiler_psycopg object at 0x7feb9c239f90>
+parameters = [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Unpack[TupleAny]]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        evt_handled: bool = False
+        try:
+            if self._has_events or self.engine._has_events:
+                for fn in self.dispatch.before_cursor_execute:
+                    str_statement, effective_parameters = fn(
+                        self,
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                        context.executemany,
+                    )
+    
+            if self._echo:
+                self._log_info(str_statement)
+    
+                stats = context._get_cache_stats()
+    
+                if not self.engine.hide_parameters:
+                    self._log_info(
+                        "[%s] %r",
+                        stats,
+                        sql_util._repr_params(
+                            effective_parameters,
+                            batches=10,
+                            ismulti=context.executemany,
+                        ),
+                    )
+                else:
+                    self._log_info(
+                        "[%s] [SQL parameters hidden due to "
+                        "hide_parameters=True]",
+                        stats,
+                    )
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1915: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/default.py:1189: in do_executemany
+    cursor.executemany(statement, parameters)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <psycopg.Cursor [closed] [IDLE] (host=127.0.0.1 user=postgres database=paperdesk_suite_pg) at 0x7feb9c2977d0>
+query = 'DELETE FROM papers WHERE papers.id = %(id)s::INTEGER'
+params_seq = [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]
+
+    def executemany(
+        self, query: Query, params_seq: Iterable[Params], *, returning: bool = False
+    ) -> None:
+        """
+        Execute the same command with a sequence of input data.
+        """
+        try:
+            with self._conn.lock:
+                if Pipeline.is_supported():
+                    # If there is already a pipeline, ride it, in order to avoid
+                    # sending unnecessary Sync.
+                    if self._conn._pipeline:
+                        self._conn.wait(
+                            self._executemany_gen_pipeline(query, params_seq, returning)
+                        )
+                    else:
+                        # Otherwise, make a new one
+                        with self._conn._pipeline_nolock():
+                            self._conn.wait(
+                                self._executemany_gen_pipeline(
+                                    query, params_seq, returning
+                                )
+                            )
+                else:
+                    self._conn.wait(
+                        self._executemany_gen_no_pipeline(query, params_seq, returning)
+                    )
+        except e._NO_TRACEBACK as ex:
+>           raise ex.with_traceback(None)
+E           psycopg.errors.ForeignKeyViolation: update or delete on table "papers" violates foreign key constraint "papers_base_paper_id_fkey" on table "papers"
+E           DETAIL:  Key (id)=(47) is still referenced from table "papers".
+
+/usr/local/lib/python3.13/site-packages/psycopg/cursor.py:148: ForeignKeyViolation
+
+The above exception was the direct cause of the following exception:
+
+db = <sqlalchemy.orm.session.Session object at 0x7feb86ece300>
+client = <starlette.testclient.TestClient object at 0x7feba48d3130>
+
+    def test_disjointness_is_achieved_when_the_bank_can_afford_it(db, client):
+        """The preference, measured where it can be measured exactly.
+    
+        This runs against its own pattern and its own 20 questions, so the arithmetic is
+        closed: five papers of four MCQs each against a pool of exactly twenty. If the
+        generator did not prefer unseen questions, siblings would collide.
+        """
+        from app.generator import generate_paper, generate_variants
+        from app.models import BoardPattern, PatternSection, Question, School, User, ROLE_TEACHER
+        from app.tenancy import TenantScope
+    
+        db.rollback()                     # never inherit another test's failed transaction
+        school = db.execute(select(School).where(School.name == "Demo School")).scalars().first()
+        teacher = db.execute(select(User).where(User.email == TEACHER_EMAIL)).scalars().first()
+        assert school and teacher
+    
+        pattern = BoardPattern(
+            code="TEST-VAR-PREF", name="Variant preference probe", class_level=9,
+            board="Test fixture", subject="Physics", total_marks=4, duration_minutes=10,
+            status="custom",
+            scheme_status="house", verification_note="test fixture only",
+        )
+        pattern.sections = [PatternSection(
+            code="A", title_en="Probe", instruction_en="Choose one option.",
+            item_type="mcq", items_to_set=4, items_to_attempt=4, marks_per_item=1,
+            section_marks=4, sort_order=0,
+        )]
+        db.add(pattern)
+        db.flush()
+    
+        probe_ids = []
+        for n in range(20):
+            q = Question(
+                code=f"TESTVAR-{n:03d}", class_level=9, subject="Physics", chapter_no=1,
+                item_type="mcq", language="en", difficulty="easy", bloom_level=1, marks=1,
+                stem_en=f"Probe question {n}: pick one.", answer_en="A",
+                source_dataset="test fixture", license="original",
+                attribution_text="test fixture", ingested_at="2026-10-07T00:00:00+00:00",
+                source_type="authored", status="approved", tier="C",
+            )
+            db.add(q); db.flush(); probe_ids.append(q.id)
+        db.commit()
+    
+        scope = TenantScope.of(teacher)
+        base = generate_paper(
+            db, scope=scope, teacher_id=teacher.id, pattern=pattern, school_name=school.name,
+            session_label="probe", watermark_text=None, show_answer_key=True,
+            chapters=[1], variant_code="A",
+        )
+        _root, variants = generate_variants(
+            db, scope=scope, teacher_id=teacher.id, base=base, count=4,
+        )
+        assert len(variants) == 4
+    
+        from app.repository import PaperRepository
+        family = PaperRepository.family(scope, db, base)
+        overlap = PaperRepository.family_overlap(scope, db, family)
+        assert len(family) == 5
+        for row in overlap:
+            assert row["shared"] == [], (
+                f"variant {row['variant_code']} repeated a question although the pool "
+                f"could afford exclusivity: {row['shared']}"
+            )
+        ids = {q.code for q in db.execute(
+            select(Question).where(Question.id.in_(probe_ids))
+        ).scalars().all()}
+        assert len(ids) == 20, "the probe pool is what this test thinks it is"
+    
+        # ---- clean up so the shared test database is left as it was found -----------
+        for paper in family:
+            db.delete(paper)
+>       db.flush()
+
+tests/test_slice5_variants.py:270: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4536: in flush
+    self._flush(objects)
+<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>:2: in _flush
+    return target(fn, self, objects=objects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/util/deprecations.py:281: in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4679: in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py:166: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4640: in _flush
+    flush_context.execute()
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py:467: in execute
+    rec.execute(self)
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py:680: in execute
+    util.preloaded.orm_persistence._delete_obj(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py:192: in _delete_obj
+    _emit_delete_statements(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py:1475: in _emit_delete_statements
+    c = connection.execute(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1451: in execute
+    return meth(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/sql/elements.py:533: in _execute_on_connection
+    return connection._execute_clauseelement(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1671: in _execute_clauseelement
+    ret = self._execute_context(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1825: in _execute_context
+    return self._exec_single_context(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1965: in _exec_single_context
+    self._handle_dbapi_exception(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:2335: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1915: in _exec_single_context
+    self.dialect.do_executemany(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/default.py:1189: in do_executemany
+    cursor.executemany(statement, parameters)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <psycopg.Cursor [closed] [IDLE] (host=127.0.0.1 user=postgres database=paperdesk_suite_pg) at 0x7feb9c2977d0>
+query = 'DELETE FROM papers WHERE papers.id = %(id)s::INTEGER'
+params_seq = [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]
+
+    def executemany(
+        self, query: Query, params_seq: Iterable[Params], *, returning: bool = False
+    ) -> None:
+        """
+        Execute the same command with a sequence of input data.
+        """
+        try:
+            with self._conn.lock:
+                if Pipeline.is_supported():
+                    # If there is already a pipeline, ride it, in order to avoid
+                    # sending unnecessary Sync.
+                    if self._conn._pipeline:
+                        self._conn.wait(
+                            self._executemany_gen_pipeline(query, params_seq, returning)
+                        )
+                    else:
+                        # Otherwise, make a new one
+                        with self._conn._pipeline_nolock():
+                            self._conn.wait(
+                                self._executemany_gen_pipeline(
+                                    query, params_seq, returning
+                                )
+                            )
+                else:
+                    self._conn.wait(
+                        self._executemany_gen_no_pipeline(query, params_seq, returning)
+                    )
+        except e._NO_TRACEBACK as ex:
+>           raise ex.with_traceback(None)
+E           sqlalchemy.exc.IntegrityError: (psycopg.errors.ForeignKeyViolation) update or delete on table "papers" violates foreign key constraint "papers_base_paper_id_fkey" on table "papers"
+E           DETAIL:  Key (id)=(47) is still referenced from table "papers".
+E           [SQL: DELETE FROM papers WHERE papers.id = %(id)s::INTEGER]
+E           [parameters: [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]]
+E           (Background on this error at: https://sqlalche.me/e/21/gkpj)
+
+/usr/local/lib/python3.13/site-packages/psycopg/cursor.py:148: IntegrityError
+__________________ test_the_whole_alphabet_is_a_legal_family ___________________
+
+client = <starlette.testclient.TestClient object at 0x7feba48d3130>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MjQ5MDgsImV4cCI6MTc5MTY1MzcwOH0.QIw6DG1egtotqfh43SKqJZDq9UQNmptepnxG_Si-v7M'}
+base_paper = {'base_paper_id': None, 'chapter_filter': None, 'class_level': 9, 'code': 'P-8507F5', ...}
+db = <sqlalchemy.orm.session.Session object at 0x7feb86ece300>
+
+    def test_the_whole_alphabet_is_a_legal_family(client, teacher, base_paper, db):
+        """26 papers in one family, all of them real, none of them sharing a code."""
+        fam = _family(client, teacher, base_paper["id"])
+        if fam["letters_remaining"]:                       # self-sufficient: fill if needed
+            filled = client.post(f"/api/papers/{base_paper['id']}/variants", headers=teacher,
+                                 json={"count": len(fam["letters_remaining"])})
+            assert filled.status_code == 201, filled.text
+>       papers = db.execute(
+            select(Paper).where((Paper.id == base_paper["id"])
+                                | (Paper.base_paper_id == base_paper["id"]))
+        ).scalars().all()
+
+tests/test_slice5_variants.py:313: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2473: in execute
+    return self._execute_internal(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2350: in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2173: in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>:2: in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py:101: in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sqlalchemy.orm.session.SessionTransaction object at 0x7feb9024f110>
+operation_name = '_connection_for_bind'
+state = <SessionTransactionState.DEACTIVE: 4>
+
+    def _raise_for_prerequisite_state(
+        self, operation_name: str, state: _StateChangeState
+    ) -> NoReturn:
+        if state is SessionTransactionState.DEACTIVE:
+            if self._rollback_exception:
+>               raise sa_exc.PendingRollbackError(
+                    "This Session's transaction has been rolled back "
+                    "due to a previous exception during flush."
+                    " To begin a new transaction with this Session, "
+                    "first issue Session.rollback()."
+                    f" Original exception was: {self._rollback_exception}",
+                    code="7s2a",
+                )
+E               sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (psycopg.errors.ForeignKeyViolation) update or delete on table "papers" violates foreign key constraint "papers_base_paper_id_fkey" on table "papers"
+E               DETAIL:  Key (id)=(47) is still referenced from table "papers".
+E               [SQL: DELETE FROM papers WHERE papers.id = %(id)s::INTEGER]
+E               [parameters: [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]]
+E               (Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:987: PendingRollbackError
+______ test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole ______
+
+client = <starlette.testclient.TestClient object at 0x7feba48d3130>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MjQ5MDgsImV4cCI6MTc5MTY1MzcwOH0.QIw6DG1egtotqfh43SKqJZDq9UQNmptepnxG_Si-v7M'}
+
+    def test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole(client, teacher):
+        """Q.2/Q.3/Q.4 of a board paper are chapter groups (1–3, 4–6, 7–9). A filter that
+        leaves a group with nothing must fail — a Q.3 drawn from chapters 4–6 is not a Q.3
+        drawn from chapter 1, and a paper with a silently different structure is worse than
+        no paper at all."""
+        r = client.post("/api/papers/generate", headers=teacher,
+                        json={"pattern_code": PATTERN, "chapters": [1]})
+        assert r.status_code == 422, r.text
+        detail = r.json()["detail"]
+>       assert "need" in detail and "available in the visible bank" in detail, detail
+E       AssertionError: Insufficient questions to satisfy the pattern. Q.2: need 8 from chapter 1, only 7 in the visible bank
+E       assert ('need' in 'Insufficient questions to satisfy the pattern. Q.2: need 8 from chapter 1, only 7 in the visible bank' and 'available in the visible bank' in 'Insufficient questions to satisfy the pattern. Q.2: need 8 from chapter 1, only 7 in the visible bank')
+
+tests/test_slice5_variants.py:388: AssertionError
+----------------------------- Captured stderr call -----------------------------
+/usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:244: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  return function(**arguments)
+_________________ test_each_variant_answers_its_own_questions __________________
+
+client = <starlette.testclient.TestClient object at 0x7feba48d3130>
+teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ0ZWFjaGVyQHNjaG9vbC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoxLCJpYXQiOjE3OTE2MjQ5MDgsImV4cCI6MTc5MTY1MzcwOH0.QIw6DG1egtotqfh43SKqJZDq9UQNmptepnxG_Si-v7M'}
+base_paper = {'base_paper_id': None, 'chapter_filter': None, 'class_level': 9, 'code': 'P-8507F5', ...}
+db = <sqlalchemy.orm.session.Session object at 0x7feb86ece300>
+
+    def test_each_variant_answers_its_own_questions(client, teacher, base_paper, db):
+        """The answer key must belong to the paper it is printed on. A copy-paste bug here
+        would hand every student the wrong key — the worst failure this feature can have."""
+        fam = _family(client, teacher, base_paper["id"])
+        for member in [fam["base"]] + fam["variants"]:
+>           paper = db.get(Paper, member["id"])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_slice5_variants.py:416: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:3845: in get
+    return self._get_impl(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4032: in _get_impl
+    return db_load_fn(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/loading.py:702: in _load_on_pk_identity
+    session.execute(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2473: in execute
+    return self._execute_internal(
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2350: in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2173: in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>:2: in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py:101: in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <sqlalchemy.orm.session.SessionTransaction object at 0x7feb9024f110>
+operation_name = '_connection_for_bind'
+state = <SessionTransactionState.DEACTIVE: 4>
+
+    def _raise_for_prerequisite_state(
+        self, operation_name: str, state: _StateChangeState
+    ) -> NoReturn:
+        if state is SessionTransactionState.DEACTIVE:
+            if self._rollback_exception:
+>               raise sa_exc.PendingRollbackError(
+                    "This Session's transaction has been rolled back "
+                    "due to a previous exception during flush."
+                    " To begin a new transaction with this Session, "
+                    "first issue Session.rollback()."
+                    f" Original exception was: {self._rollback_exception}",
+                    code="7s2a",
+                )
+E               sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (psycopg.errors.ForeignKeyViolation) update or delete on table "papers" violates foreign key constraint "papers_base_paper_id_fkey" on table "papers"
+E               DETAIL:  Key (id)=(47) is still referenced from table "papers".
+E               [SQL: DELETE FROM papers WHERE papers.id = %(id)s::INTEGER]
+E               [parameters: [{'id': 47}, {'id': 48}, {'id': 49}, {'id': 50}, {'id': 51}]]
+E               (Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+
+/usr/local/lib/python3.13/site-packages/sqlalchemy/orm/session.py:987: PendingRollbackError
+___________________________ test_takedown_end_to_end ___________________________
+
+client = <starlette.testclient.TestClient object at 0x7feb86b4aad0>
+super_admin = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJzdXBlckBwYXBlcmRlc2sucGsiLCJ...W4iLCJzY2hvb2xfaWQiOm51bGwsImlhdCI6MTc5MTYyNDkyOSwiZXhwIjoxNzkxNjUzNzI5fQ.1p4cqTJjrz0vFUkFoVecEV9rF7Pso9M-TKddqijGrdk'}
+second_teacher = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiZW1haWwiOiJ0ZWFjaGVyQHNlY29uZC5wayIsInJ...FjaGVyIiwic2Nob29sX2lkIjoyLCJpYXQiOjE3OTE2MjQ5MzAsImV4cCI6MTc5MTY1MzczMH0.64xl5iTwpQsaRexIQMmOL-b5_0Jz7S3KKe2JUVamok8'}
+imported = (217, 'Teacher import — Second School')
+
+    def test_takedown_end_to_end(client, super_admin, second_teacher, imported):
+        """Import → paper → dry run → purge → reinstate, checking the exports each time.
+    
+        The order is the order of a real request. Nothing is asserted by reaching into
+        the database until the point where only the database can tell us.
+        """
+        question_id, source = imported
+        assert question_id in _bank_ids(client, second_teacher)
+    
+        # ---- 1. a paper that uses it --------------------------------------------
+        paper = _paper_with(client, second_teacher, question_id)
+        paper_id = paper["id"]
+    
+        # export once in two formats, so the dry run has something to report
+        _pdf_text(client, second_teacher, paper_id)
+        _docx_text(client, second_teacher, paper_id)
+    
+        # ---- 2. dry run: the numbers, and nothing else ---------------------------
+        reason = ("Rights-holder says the guide is not licensed for redistribution.")
+        dry = client.post(_purge_url(source), headers=super_admin,
+                          json={"reason": reason, "requester": "Punjab Test Guides Ltd"})
+        assert dry.status_code == 200, dry.text
+        body = dry.json()
+        assert body["action"] == "dry_run"
+        assert body["dry_run"] is True
+        assert body["affected_count"] == 1
+        assert body["question_ids"] == [question_id]
+        assert body["by_status"] == {"approved": 1}, body["by_status"]
+        assert body["papers_referencing"] == 1
+        assert body["paper_ids"] == [paper_id]
+        assert body["papers_exported"] == 1, "the two downloads above must be visible here"
+        assert body["slots_marked_source_removed"] == 0
+        assert len(body["manifest_hash"]) == 64
+    
+        # the promise of a dry run: nothing moved
+        assert question_id in _bank_ids(client, second_teacher), "a dry run changed the bank"
+        assert REMOVED_NOTICE not in _pdf_text(client, second_teacher, paper_id)
+    
+        # ---- 3. purge, confirming the manifest we just looked at ------------------
+        real = client.post(_purge_url(source), headers=super_admin,
+                           json={"reason": reason, "requester": "Punjab Test Guides Ltd",
+                                 "dry_run": False,
+                                 "confirm_manifest_hash": body["manifest_hash"]})
+        assert real.status_code == 200, real.text
+        purged = real.json()
+        assert purged["action"] == "purge"
+        assert purged["affected_count"] == 1
+        assert purged["slots_marked_source_removed"] == 1
+        # same manifest == the purge removed exactly what the dry run showed
+        assert purged["manifest_hash"] == body["manifest_hash"]
+    
+        # ---- 4. the question is withdrawn, the paper is not -----------------------
+        assert question_id not in _bank_ids(client, second_teacher), \
+            "a purged question must leave the bank"
+    
+        detail = client.get(f"/api/papers/{paper_id}", headers=second_teacher)
+        assert detail.status_code == 200, "a purge must not delete the teacher's paper"
+        slots = [it for sec in detail.json()["sections"] for it in sec["items"]
+                 if it["question_id"] == question_id]
+        assert len(slots) == 1
+        slot = slots[0]
+        assert slot["content_removed"] is True
+        assert slot["stem_en"] is None and slot["options"] == []
+        assert slot["answer_en"] is None, "the answer key must not carry the withdrawn text"
+    
+        # ---- 5. every export shows the notice and hides the content ---------------
+        pdf = _pdf_text(client, second_teacher, paper_id)
+        assert REMOVED_NOTICE in pdf, "the PDF must say the content was removed"
+        assert STEM not in pdf, "the PDF still prints the withdrawn question"
+        for option in OPTIONS:
+            assert option not in pdf, f"the PDF still prints the withdrawn option {option!r}"
+    
+        docx = _docx_text(client, second_teacher, paper_id)
+        assert REMOVED_NOTICE in docx, "the DOCX must say the content was removed"
+        assert STEM not in docx, "the DOCX still prints the withdrawn question"
+        for option in OPTIONS:
+            assert option not in docx, "the DOCX still prints the withdrawn options"
+    
+        qti = _qti_items(client, second_teacher, paper_id)
+        assert qti, "the QTI package must still be a package"
+        assert all(STEM not in xml for xml in qti.values()), \
+            "the QTI package still carries the withdrawn question"
+        assert any(REMOVED_NOTICE in xml for xml in qti.values()), \
+            "the QTI package must say why the item is empty"
+    
+        # ---- 6. it cannot be drawn again ------------------------------------------
+        # Chapters 1 + 9 held exactly the number of MCQs section A asks for, so with one
+        # withdrawn the pattern can no longer be satisfied. That failure IS the proof
+        # that the generator cannot see the purged row.
+        short = client.post("/api/papers/generate", headers=second_teacher,
+                            json={"pattern_code": PATTERN, "school_name": "Second School",
+                                  "chapters": CHAPTERS, "seed": 7})
+>       assert short.status_code == 422, short.text
+E       AssertionError: {"id":82,"code":"P-10923D","variant_code":null,"base_paper_id":null,"chapter_filter":"1,9","title_en":"Physics — Class 9","school_name":"Second School","class_level":9,"subject":"Physics","session_label":"1st Term Examination","duration_minutes":180,"total_marks":65,"watermark_text":"Second School","show_answer_key":true,"shuffle_seed":7,"pattern_code":"PB-BISE-C9-PHY-SLO","pattern_status":"verified · official PDF","created_at":"2026-10-10T09:35:32.901205Z","contains_tier_a":true,"contains_tier_b":false,"tier_b_enabled":false,"cognitive_report":null,"cognitive_disclosure":{"lead":null,"lines":[],"section_notes":{},"all_inferred":false},"sections":[{"code":"A","title_en":"Objective — Multiple Choice Questions","instruction_en":"Attempt all questions from Section A by filling the corresponding bubble on the MCQs response sheet.","items_to_attempt":12,"marks_per_item":1,"section_marks":12,"items":[{"sort_order":0,"question_id":4,"code":"T1-04508","stem_en":null,"stem_ur":"کوایفیشنٹ آف فرکشن کا یونٹ ____ ہے ۔","answer_en":null,"options":[{"label":"A","text":"kg","is_correct":false},{"label":"B","text":"اس کا کوئی یونٹ نہیں ہے","is_correct":true},{"label":"C","text":"N","is_correct":false},{"label":"D","text":"watt","is_correct":false}],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"A","source_dataset":"MBZUAI/UrduMMLU","attribution_text":"Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE","upstream_source_name":"FBISE","content_removed":false},{"sort_order":1,"question_id":8,"code":"T1-04516","stem_en":null,"stem_ur":"اوہم میٹر کس کی پیمائش کے لیے استعمال ہوتا ہے؟","answer_en":null,"options":[{"label":"A","text":"مزاحمت","is_correct":true},{"label":"B","text":"وولٹیج","is_correct":false},{"label":"C","text":"کرنٹ","is_correct":false},{"label":"D","text":"پاور","is_correct":false}],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"A","source_dataset":"MBZUAI/UrduMMLU","attribution_text":"Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE","upstream_source_name":"FBISE","content_removed":false},{"sort_order":2,"question_id":9,"code":"T1-04517","stem_en":null,"stem_ur":"ٹمپریچر کی پیمائش کا SI یونٹ ہے :","answer_en":null,"options":[{"label":"A","text":"سینٹی گریڈ","is_correct":false},{"label":"B","text":"کنڈیلا","is_correct":false},{"label":"C","text":"کیلون","is_correct":true},{"label":"D","text":"فارن ہائیٹ","is_correct":false}],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"A","source_dataset":"MBZUAI/UrduMMLU","attribution_text":"Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE","upstream_source_name":"FBISE","content_removed":false},{"sort_order":3,"question_id":50,"code":"T1-04560","stem_en":null,"stem_ur":"سکریو گیج کا لیسٹ کاؤنٹ:","answer_en":null,"options":[{"label":"A","text":"0.001 mm","is_correct":false},{"label":"B","text":"0.01 mm","is_correct":true},{"label":"C","text":"0.1 mm","is_correct":false},{"label":"D","text":"1 mm","is_correct":false}],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"A","source_dataset":"MBZUAI/UrduMMLU","attribution_text":"Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE","upstream_source_name":"FBISE","content_removed":false},{"sort_order":4,"question_id":169,"code":"TESTVAR-000","stem_en":"Probe question 0: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":5,"question_id":170,"code":"TESTVAR-001","stem_en":"Probe question 1: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":6,"question_id":174,"code":"TESTVAR-005","stem_en":"Probe question 5: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":7,"question_id":175,"code":"TESTVAR-006","stem_en":"Probe question 6: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":8,"question_id":176,"code":"TESTVAR-007","stem_en":"Probe question 7: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":9,"question_id":178,"code":"TESTVAR-009","stem_en":"Probe question 9: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":10,"question_id":184,"code":"TESTVAR-015","stem_en":"Probe question 15: pick one.","stem_ur":null,"answer_en":"A","options":[],"marks":1,"chapter_no":1,"block_label":null,"block_attempt":12,"tier":"C","source_dataset":"test fixture","attribution_text":"test fixture","upstream_source_name":null,"content_removed":false},{"sort_order":11,"question_id":11,"code":"T1-04519","stem_en":null,"stem_ur":"ایک گیند کو اوپر کی طرف اچھالا گیا ہے۔ سب سے زیادہ بلند مقام پر اس کا اسراع (acceleration) کتنا ہوگا؟","answer_en":null,"options":[{"label":"A","text":"20 m / s^2","is_correct":false},{"label":"B","text":"5 m / s^2","is_correct":false},{"label":"C","text":"صفر","is_correct":false},{"label":"D","text":"10 m / s^2","is_correct":true}],"marks":1,"chapter_no":9,"block_label":null,"block_attempt":12,"tier":"A","source_dataset":"MBZUAI/UrduMMLU","attribution_text":"Source: MBZUAI/UrduMMLU (CC-BY-4.0) · Original: FBISE","upstream_source_name":"FBISE","content_removed":false}],"cognitive_note":null},{"code":"B","title_en":"Restricted Response Questions","instruction_en":"Attempt any EIGHT of the following questions. Each carries 4 marks.","items_to_attempt":8,"marks_per_item":4,"section_marks":32,"items":[{"sort_order":0,"question_id":63,"code":"C-S-001","stem_en":"Define base quantities and derived quantities, giving one example of each.","stem_ur":null,"answer_en":"Base quantities are independent quantities that cannot be derived from others and are defined by international agreement — e.g. length (metre), mass (kilogram), time (second). Derived quantities are formed by combining base quantities — e.g. speed = length/time, measured in m s⁻¹.","options":[],"marks":4,"chapter_no":1,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":1,"question_id":64,"code":"C-S-002","stem_en":"What is meant by the least count of a measuring instrument? State the least count of a Vernier callipers.","stem_ur":null,"answer_en":"The least count is the smallest measurement an instrument can read reliably. For a Vernier callipers with 10 divisions on the vernier scale matching 9 mm on the main scale, the least count = 1 mm ÷ 10 = 0.1 mm.","options":[],"marks":4,"chapter_no":1,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":2,"question_id":66,"code":"C-S-004","stem_en":"Why is a Vernier callipers preferred over a metre rule for measuring the thickness of a metal plate?","stem_ur":null,"answer_en":"Because its least count (0.1 mm) is much smaller than that of a metre rule (1 mm), so it measures very small thicknesses with far greater precision and lower percentage error.","options":[],"marks":4,"chapter_no":1,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":3,"question_id":101,"code":"C-S-101","stem_en":"Write the names of any four base quantities along with their SI units.","stem_ur":null,"answer_en":"Length — metre (m); mass — kilogram (kg); time — second (s); electric current — ampere (A). (Also: thermodynamic temperature — kelvin (K), amount of substance — mole (mol), luminous intensity — candela (cd).)","options":[],"marks":4,"chapter_no":1,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":4,"question_id":103,"code":"C-S-103","stem_en":"What is the difference between a base unit and a derived unit? Give one example of each.","stem_ur":null,"answer_en":"A base unit is defined independently and forms the foundation of the system — e.g. the metre (m). A derived unit is obtained by combining base units — e.g. the newton (N = kg m s⁻²), which comes from mass × acceleration.","options":[],"marks":4,"chapter_no":1,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":5,"question_id":98,"code":"C-S-036","stem_en":"Name the three modes of heat transfer and state which of them can occur in a vacuum.","stem_ur":null,"answer_en":"Conduction, convection and radiation. Only radiation can transfer heat through a vacuum, because it does not require a material medium.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":6,"question_id":99,"code":"C-S-037","stem_en":"Why are cooking pans made of metal while their handles are made of wood or plastic?","stem_ur":null,"answer_en":"Metals are good conductors of heat, so heat passes quickly from the stove to the food. Wood and plastic are poor conductors (insulators), so the handle stays relatively cool and can be held safely.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":7,"question_id":100,"code":"C-S-038","stem_en":"What is meant by the greenhouse effect?","stem_ur":null,"answer_en":"The greenhouse effect is the warming of the Earth's surface caused by certain atmospheric gases (carbon dioxide, water vapour, methane) that transmit incoming short-wavelength solar radiation but absorb and re-emit outgoing long-wavelength infrared radiation, trapping heat in the atmosphere.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":8,"question_id":121,"code":"C-S-121","stem_en":"What is meant by convection? Give one everyday example.","stem_ur":null,"answer_en":"Convection is the transfer of heat by the actual movement of the heated fluid (liquid or gas) itself — warmer, less dense fluid rises while cooler, denser fluid sinks, setting up a convection current. Example: heating water in a pan, or a room heater warming a room.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":9,"question_id":122,"code":"C-S-122","stem_en":"Why are the pipes of a refrigerator's cooling unit painted black? Explain briefly.","stem_ur":null,"answer_en":"Black is a good absorber and a good emitter of thermal radiation. Painting the pipes black helps them radiate heat away to the surroundings more quickly, which improves the efficiency of the refrigerator.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":10,"question_id":123,"code":"C-S-123","stem_en":"Explain why a metal spoon left in a hot cup of tea soon becomes hot to touch, while a wooden spoon does not.","stem_ur":null,"answer_en":"Metals are good conductors of heat: their free electrons and closely packed atoms pass kinetic energy along the spoon quickly from the hot end to the handle. Wood is a poor conductor (insulator) — it has no free electrons and traps air in its structure — so heat travels through it very slowly.","options":[],"marks":4,"chapter_no":9,"block_label":null,"block_attempt":8,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false}],"cognitive_note":null},{"code":"C","title_en":"Extended Response Questions","instruction_en":"Attempt any THREE of the following questions. Each carries 7 marks.","items_to_attempt":3,"marks_per_item":7,"section_marks":21,"items":[{"sort_order":0,"question_id":124,"code":"C-L-001","stem_en":"(a) Define base quantities and derived quantities. (b) Write the SI units of length, mass and time, and derive the unit of force from them.","stem_ur":null,"answer_en":"(a) Base quantities are independent and defined by agreement (length, mass, time, current, temperature, amount of substance, luminous intensity). Derived quantities are obtained by combining base quantities, e.g. speed, force, density. (b) Length — metre (m); mass — kilogram (kg); time — second (s). Force = mass × acceleration, so its unit is kg m s⁻², named the newton (N).","options":[],"marks":7,"chapter_no":1,"block_label":null,"block_attempt":3,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":1,"question_id":142,"code":"C-L-019","stem_en":"(a) What is meant by significant figures? (b) Write 0.004 560 and 23 400 (to 3 significant figures) correctly, and explain why significant figures matter in measurement.","stem_ur":null,"answer_en":"(a) Significant figures are the reliably known digits in a measurement, including the last estimated digit. (b) 0.004 560 has 4 significant figures; 23 400 to 3 significant figures is 2.34 × 10⁴. They matter because they communicate how precise a measurement actually is and limit how many digits a calculated result may honestly claim.","options":[],"marks":7,"chapter_no":1,"block_label":null,"block_attempt":3,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":2,"question_id":140,"code":"C-L-017","stem_en":"(a) Explain conduction, convection and radiation. (b) Why is a vacuum flask able to keep both hot and cold liquids near their original temperature?","stem_ur":null,"answer_en":"(a) Conduction is heat transfer by molecular vibration without bulk movement (mainly in solids); convection is heat transfer by the actual movement of a heated fluid; radiation is heat transfer by electromagnetic waves and needs no medium. (b) Its double glass walls are silvered to reflect radiation, the space between them is evacuated to stop conduction and convection, and the stopper prevents convection and evaporation at the top. Since all three modes are suppressed, both hot and cold contents change temperature very slowly.","options":[],"marks":7,"chapter_no":9,"block_label":null,"block_attempt":3,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false},{"sort_order":3,"question_id":141,"code":"C-L-018","stem_en":"(a) What are land and sea breezes? (b) Explain how they are caused.","stem_ur":null,"answer_en":"(a) A sea breeze blows from sea to land during the day; a land breeze blows from land to sea at night. (b) During the day land heats up faster than the sea, so air over the land rises and cooler air from the sea moves in to replace it, producing a sea breeze. At night the land cools faster; the sea is now relatively warmer, so air over the sea rises and cooler air from the land flows out, producing a land breeze.","options":[],"marks":7,"chapter_no":9,"block_label":null,"block_attempt":3,"tier":"C","source_dataset":"Authored content (this project)","attribution_text":"Authored content (original) — this project","upstream_source_name":null,"content_removed":false}],"cognitive_note":null}]}
+E       assert 201 == 422
+E        +  where 201 = <Response [201 Created]>.status_code
+
+tests/test_takedown_end_to_end.py:339: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+[seed] {'schools': ['Demo School', 'Second School'], 'users': {'super_admin': 'super@paperdesk.pk', 'school_admin': 'principal@school.pk', 'teacher': 'teacher@school.pk', 'student': 'student@school.pk', 'other_teacher': 'teacher@second.pk'}, 'tier_a_mcqs': 0, 'tier_b_quarantined': 0, 'slos': 0, 'authored': 0, 'patterns': 0}
+=========================== short test summary info ============================
+FAILED tests/test_slice5_variants.py::test_disjointness_is_achieved_when_the_bank_can_afford_it
+FAILED tests/test_slice5_variants.py::test_the_whole_alphabet_is_a_legal_family
+FAILED tests/test_slice5_variants.py::test_an_impossible_filter_fails_loudly_rather_than_printing_a_hole
+FAILED tests/test_slice5_variants.py::test_each_variant_answers_its_own_questions
+FAILED tests/test_takedown_end_to_end.py::test_takedown_end_to_end - Assertio...
+5 failed, 225 passed in 75.21s (0:01:15)

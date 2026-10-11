@@ -1,0 +1,283 @@
+;
+; Archive created at 2026-10-10 10:04:29 UTC
+;     dbname: paperdesk
+;     TOC Entries: 272
+;     Compression: gzip
+;     Dump Version: 1.15-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 16.15 (Debian 16.15-1.pgdg13+2)
+;     Dumped by pg_dump version: 16.15 (Debian 16.15-1.pgdg13+2)
+;
+;
+; Selected TOC Entries:
+;
+261; 1255 16814 FUNCTION public append_only_guard() paperdesk
+250; 1259 16757 TABLE public ai_generations paperdesk
+249; 1259 16756 SEQUENCE public ai_generations_id_seq paperdesk
+3807; 0 0 SEQUENCE OWNED BY public ai_generations_id_seq paperdesk
+215; 1259 16385 TABLE public alembic_version paperdesk
+239; 1259 16594 TABLE public audit_log paperdesk
+238; 1259 16593 SEQUENCE public audit_log_id_seq paperdesk
+3808; 0 0 SEQUENCE OWNED BY public audit_log_id_seq paperdesk
+225; 1259 16452 TABLE public board_patterns paperdesk
+224; 1259 16451 SEQUENCE public board_patterns_id_seq paperdesk
+3809; 0 0 SEQUENCE OWNED BY public board_patterns_id_seq paperdesk
+258; 1259 16879 TABLE public duplicate_decisions paperdesk
+257; 1259 16878 SEQUENCE public duplicate_decisions_id_seq paperdesk
+3810; 0 0 SEQUENCE OWNED BY public duplicate_decisions_id_seq paperdesk
+237; 1259 16567 TABLE public invitations paperdesk
+236; 1259 16566 SEQUENCE public invitations_id_seq paperdesk
+3811; 0 0 SEQUENCE OWNED BY public invitations_id_seq paperdesk
+235; 1259 16543 TABLE public paper_questions paperdesk
+234; 1259 16542 SEQUENCE public paper_questions_id_seq paperdesk
+3812; 0 0 SEQUENCE OWNED BY public paper_questions_id_seq paperdesk
+256; 1259 16856 TABLE public paper_revisions paperdesk
+255; 1259 16855 SEQUENCE public paper_revisions_id_seq paperdesk
+3813; 0 0 SEQUENCE OWNED BY public paper_revisions_id_seq paperdesk
+233; 1259 16528 TABLE public paper_sections paperdesk
+232; 1259 16527 SEQUENCE public paper_sections_id_seq paperdesk
+3814; 0 0 SEQUENCE OWNED BY public paper_sections_id_seq paperdesk
+231; 1259 16501 TABLE public papers paperdesk
+230; 1259 16500 SEQUENCE public papers_id_seq paperdesk
+3815; 0 0 SEQUENCE OWNED BY public papers_id_seq paperdesk
+229; 1259 16484 TABLE public pattern_baskets paperdesk
+228; 1259 16483 SEQUENCE public pattern_baskets_id_seq paperdesk
+3816; 0 0 SEQUENCE OWNED BY public pattern_baskets_id_seq paperdesk
+227; 1259 16468 TABLE public pattern_sections paperdesk
+226; 1259 16467 SEQUENCE public pattern_sections_id_seq paperdesk
+3817; 0 0 SEQUENCE OWNED BY public pattern_sections_id_seq paperdesk
+248; 1259 16718 TABLE public question_flags paperdesk
+247; 1259 16717 SEQUENCE public question_flags_id_seq paperdesk
+3818; 0 0 SEQUENCE OWNED BY public question_flags_id_seq paperdesk
+223; 1259 16436 TABLE public question_options paperdesk
+222; 1259 16435 SEQUENCE public question_options_id_seq paperdesk
+3819; 0 0 SEQUENCE OWNED BY public question_options_id_seq paperdesk
+246; 1259 16702 TABLE public question_slos paperdesk
+221; 1259 16418 TABLE public questions paperdesk
+220; 1259 16417 SEQUENCE public questions_id_seq paperdesk
+3820; 0 0 SEQUENCE OWNED BY public questions_id_seq paperdesk
+217; 1259 16391 TABLE public schools paperdesk
+216; 1259 16390 SEQUENCE public schools_id_seq paperdesk
+3821; 0 0 SEQUENCE OWNED BY public schools_id_seq paperdesk
+260; 1259 16915 TABLE public slo_certifications paperdesk
+259; 1259 16914 SEQUENCE public slo_certifications_id_seq paperdesk
+3822; 0 0 SEQUENCE OWNED BY public slo_certifications_id_seq paperdesk
+254; 1259 16821 TABLE public slo_tag_proposals paperdesk
+253; 1259 16820 SEQUENCE public slo_tag_proposals_id_seq paperdesk
+3823; 0 0 SEQUENCE OWNED BY public slo_tag_proposals_id_seq paperdesk
+245; 1259 16686 TABLE public slos paperdesk
+244; 1259 16685 SEQUENCE public slos_id_seq paperdesk
+3824; 0 0 SEQUENCE OWNED BY public slos_id_seq paperdesk
+252; 1259 16788 TABLE public source_purges paperdesk
+251; 1259 16787 SEQUENCE public source_purges_id_seq paperdesk
+3825; 0 0 SEQUENCE OWNED BY public source_purges_id_seq paperdesk
+219; 1259 16400 TABLE public users paperdesk
+218; 1259 16399 SEQUENCE public teachers_id_seq paperdesk
+3826; 0 0 SEQUENCE OWNED BY public teachers_id_seq paperdesk
+241; 1259 16626 TABLE public tier_b_consents paperdesk
+240; 1259 16625 SEQUENCE public tier_b_consents_id_seq paperdesk
+3827; 0 0 SEQUENCE OWNED BY public tier_b_consents_id_seq paperdesk
+243; 1259 16644 TABLE public tier_b_usage paperdesk
+242; 1259 16643 SEQUENCE public tier_b_usage_id_seq paperdesk
+3828; 0 0 SEQUENCE OWNED BY public tier_b_usage_id_seq paperdesk
+3434; 2604 16760 DEFAULT public ai_generations id paperdesk
+3424; 2604 16597 DEFAULT public audit_log id paperdesk
+3399; 2604 16455 DEFAULT public board_patterns id paperdesk
+3447; 2604 16882 DEFAULT public duplicate_decisions id paperdesk
+3423; 2604 16570 DEFAULT public invitations id paperdesk
+3419; 2604 16546 DEFAULT public paper_questions id paperdesk
+3446; 2604 16859 DEFAULT public paper_revisions id paperdesk
+3417; 2604 16531 DEFAULT public paper_sections id paperdesk
+3413; 2604 16504 DEFAULT public papers id paperdesk
+3409; 2604 16487 DEFAULT public pattern_baskets id paperdesk
+3406; 2604 16471 DEFAULT public pattern_sections id paperdesk
+3432; 2604 16721 DEFAULT public question_flags id paperdesk
+3396; 2604 16439 DEFAULT public question_options id paperdesk
+3388; 2604 16421 DEFAULT public questions id paperdesk
+3381; 2604 16394 DEFAULT public schools id paperdesk
+3448; 2604 16918 DEFAULT public slo_certifications id paperdesk
+3443; 2604 16824 DEFAULT public slo_tag_proposals id paperdesk
+3427; 2604 16689 DEFAULT public slos id paperdesk
+3441; 2604 16791 DEFAULT public source_purges id paperdesk
+3425; 2604 16629 DEFAULT public tier_b_consents id paperdesk
+3426; 2604 16647 DEFAULT public tier_b_usage id paperdesk
+3385; 2604 16403 DEFAULT public users id paperdesk
+3790; 0 16757 TABLE DATA public ai_generations paperdesk
+3755; 0 16385 TABLE DATA public alembic_version paperdesk
+3779; 0 16594 TABLE DATA public audit_log paperdesk
+3765; 0 16452 TABLE DATA public board_patterns paperdesk
+3798; 0 16879 TABLE DATA public duplicate_decisions paperdesk
+3777; 0 16567 TABLE DATA public invitations paperdesk
+3775; 0 16543 TABLE DATA public paper_questions paperdesk
+3796; 0 16856 TABLE DATA public paper_revisions paperdesk
+3773; 0 16528 TABLE DATA public paper_sections paperdesk
+3771; 0 16501 TABLE DATA public papers paperdesk
+3769; 0 16484 TABLE DATA public pattern_baskets paperdesk
+3767; 0 16468 TABLE DATA public pattern_sections paperdesk
+3788; 0 16718 TABLE DATA public question_flags paperdesk
+3763; 0 16436 TABLE DATA public question_options paperdesk
+3786; 0 16702 TABLE DATA public question_slos paperdesk
+3761; 0 16418 TABLE DATA public questions paperdesk
+3757; 0 16391 TABLE DATA public schools paperdesk
+3800; 0 16915 TABLE DATA public slo_certifications paperdesk
+3794; 0 16821 TABLE DATA public slo_tag_proposals paperdesk
+3785; 0 16686 TABLE DATA public slos paperdesk
+3792; 0 16788 TABLE DATA public source_purges paperdesk
+3781; 0 16626 TABLE DATA public tier_b_consents paperdesk
+3783; 0 16644 TABLE DATA public tier_b_usage paperdesk
+3759; 0 16400 TABLE DATA public users paperdesk
+3829; 0 0 SEQUENCE SET public ai_generations_id_seq paperdesk
+3830; 0 0 SEQUENCE SET public audit_log_id_seq paperdesk
+3831; 0 0 SEQUENCE SET public board_patterns_id_seq paperdesk
+3832; 0 0 SEQUENCE SET public duplicate_decisions_id_seq paperdesk
+3833; 0 0 SEQUENCE SET public invitations_id_seq paperdesk
+3834; 0 0 SEQUENCE SET public paper_questions_id_seq paperdesk
+3835; 0 0 SEQUENCE SET public paper_revisions_id_seq paperdesk
+3836; 0 0 SEQUENCE SET public paper_sections_id_seq paperdesk
+3837; 0 0 SEQUENCE SET public papers_id_seq paperdesk
+3838; 0 0 SEQUENCE SET public pattern_baskets_id_seq paperdesk
+3839; 0 0 SEQUENCE SET public pattern_sections_id_seq paperdesk
+3840; 0 0 SEQUENCE SET public question_flags_id_seq paperdesk
+3841; 0 0 SEQUENCE SET public question_options_id_seq paperdesk
+3842; 0 0 SEQUENCE SET public questions_id_seq paperdesk
+3843; 0 0 SEQUENCE SET public schools_id_seq paperdesk
+3844; 0 0 SEQUENCE SET public slo_certifications_id_seq paperdesk
+3845; 0 0 SEQUENCE SET public slo_tag_proposals_id_seq paperdesk
+3846; 0 0 SEQUENCE SET public slos_id_seq paperdesk
+3847; 0 0 SEQUENCE SET public source_purges_id_seq paperdesk
+3848; 0 0 SEQUENCE SET public teachers_id_seq paperdesk
+3849; 0 0 SEQUENCE SET public tier_b_consents_id_seq paperdesk
+3850; 0 0 SEQUENCE SET public tier_b_usage_id_seq paperdesk
+3520; 2606 16770 CONSTRAINT public ai_generations ai_generations_pkey paperdesk
+3450; 2606 16389 CONSTRAINT public alembic_version alembic_version_pkc paperdesk
+3494; 2606 16601 CONSTRAINT public audit_log audit_log_pkey paperdesk
+3468; 2606 16466 CONSTRAINT public board_patterns board_patterns_code_key paperdesk
+3470; 2606 16464 CONSTRAINT public board_patterns board_patterns_pkey paperdesk
+3541; 2606 16886 CONSTRAINT public duplicate_decisions duplicate_decisions_pkey paperdesk
+3487; 2606 16572 CONSTRAINT public invitations invitations_pkey paperdesk
+3489; 2606 16574 CONSTRAINT public invitations invitations_token_hash_key paperdesk
+3485; 2606 16551 CONSTRAINT public paper_questions paper_questions_pkey paperdesk
+3537; 2606 16863 CONSTRAINT public paper_revisions paper_revisions_pkey paperdesk
+3481; 2606 16536 CONSTRAINT public paper_sections paper_sections_pkey paperdesk
+3477; 2606 16511 CONSTRAINT public papers papers_code_key paperdesk
+3479; 2606 16509 CONSTRAINT public papers papers_pkey paperdesk
+3474; 2606 16494 CONSTRAINT public pattern_baskets pattern_baskets_pkey paperdesk
+3472; 2606 16477 CONSTRAINT public pattern_sections pattern_sections_pkey paperdesk
+3518; 2606 16726 CONSTRAINT public question_flags question_flags_pkey paperdesk
+3466; 2606 16445 CONSTRAINT public question_options question_options_pkey paperdesk
+3513; 2606 16706 CONSTRAINT public question_slos question_slos_pkey paperdesk
+3462; 2606 16434 CONSTRAINT public questions questions_code_key paperdesk
+3464; 2606 16432 CONSTRAINT public questions questions_pkey paperdesk
+3453; 2606 16398 CONSTRAINT public schools schools_pkey paperdesk
+3549; 2606 16920 CONSTRAINT public slo_certifications slo_certifications_pkey paperdesk
+3531; 2606 16830 CONSTRAINT public slo_tag_proposals slo_tag_proposals_pkey paperdesk
+3533; 2606 16832 CONSTRAINT public slo_tag_proposals slo_tag_proposals_question_id_key paperdesk
+3511; 2606 16696 CONSTRAINT public slos slos_pkey paperdesk
+3527; 2606 16796 CONSTRAINT public source_purges source_purges_pkey paperdesk
+3457; 2606 16410 CONSTRAINT public users teachers_email_key paperdesk
+3459; 2606 16408 CONSTRAINT public users teachers_pkey paperdesk
+3499; 2606 16631 CONSTRAINT public tier_b_consents tier_b_consents_pkey paperdesk
+3504; 2606 16649 CONSTRAINT public tier_b_usage tier_b_usage_pkey paperdesk
+3539; 2606 16865 CONSTRAINT public paper_revisions uq_paper_revision_no paperdesk
+3551; 2606 16922 CONSTRAINT public slo_certifications uq_slo_cert_school_q_slo paperdesk
+3521; 1259 16781 INDEX public ix_ai_generations_school_id paperdesk
+3495; 1259 16613 INDEX public ix_audit_log_action paperdesk
+3496; 1259 16612 INDEX public ix_audit_log_school_id paperdesk
+3542; 1259 16909 INDEX public ix_duplicate_decisions_question_high_id paperdesk
+3543; 1259 16908 INDEX public ix_duplicate_decisions_question_low_id paperdesk
+3544; 1259 16907 INDEX public ix_duplicate_decisions_school_id paperdesk
+3490; 1259 16591 INDEX public ix_invitations_email paperdesk
+3491; 1259 16590 INDEX public ix_invitations_school_id paperdesk
+3492; 1259 16592 INDEX public ix_invitations_token_hash paperdesk
+3482; 1259 16803 INDEX public ix_paper_questions_purge_id paperdesk
+3483; 1259 16802 INDEX public ix_paper_questions_source_removed_at paperdesk
+3534; 1259 16877 INDEX public ix_paper_revisions_content_hash paperdesk
+3535; 1259 16876 INDEX public ix_paper_revisions_paper_id paperdesk
+3475; 1259 16755 INDEX public ix_papers_base_paper_id paperdesk
+3514; 1259 16747 INDEX public ix_question_flags_question_id paperdesk
+3515; 1259 16748 INDEX public ix_question_flags_school_id paperdesk
+3516; 1259 16749 INDEX public ix_question_flags_status paperdesk
+3460; 1259 16801 INDEX public ix_questions_purged_at paperdesk
+3451; 1259 16563 INDEX public ix_schools_slug paperdesk
+3545; 1259 16949 INDEX public ix_slo_certifications_question_id paperdesk
+3546; 1259 16948 INDEX public ix_slo_certifications_school_id paperdesk
+3547; 1259 16950 INDEX public ix_slo_certifications_slo_id paperdesk
+3528; 1259 16853 INDEX public ix_slo_tag_proposals_pool paperdesk
+3529; 1259 16854 INDEX public ix_slo_tag_proposals_state paperdesk
+3505; 1259 16700 INDEX public ix_slos_chapter_no paperdesk
+3506; 1259 16698 INDEX public ix_slos_class_level paperdesk
+3507; 1259 16697 INDEX public ix_slos_code paperdesk
+3508; 1259 16701 INDEX public ix_slos_status paperdesk
+3509; 1259 16699 INDEX public ix_slos_subject paperdesk
+3522; 1259 16797 INDEX public ix_source_purges_action paperdesk
+3523; 1259 16800 INDEX public ix_source_purges_created_at paperdesk
+3524; 1259 16798 INDEX public ix_source_purges_manifest_hash paperdesk
+3525; 1259 16799 INDEX public ix_source_purges_source_id paperdesk
+3454; 1259 16416 INDEX public ix_teachers_email paperdesk
+3497; 1259 16642 INDEX public ix_tier_b_consents_school_id paperdesk
+3500; 1259 16672 INDEX public ix_tier_b_usage_paper_id paperdesk
+3501; 1259 16671 INDEX public ix_tier_b_usage_question_id paperdesk
+3502; 1259 16670 INDEX public ix_tier_b_usage_school_id paperdesk
+3455; 1259 16565 INDEX public ix_users_email paperdesk
+3604; 2620 16981 TRIGGER public audit_log trg_audit_log_no_delete paperdesk
+3605; 2620 16980 TRIGGER public audit_log trg_audit_log_no_update paperdesk
+3610; 2620 16987 TRIGGER public duplicate_decisions trg_duplicate_decisions_no_delete paperdesk
+3611; 2620 16986 TRIGGER public duplicate_decisions trg_duplicate_decisions_no_update paperdesk
+3608; 2620 16985 TRIGGER public paper_revisions trg_paper_revisions_no_delete paperdesk
+3609; 2620 16984 TRIGGER public paper_revisions trg_paper_revisions_no_update paperdesk
+3606; 2620 16983 TRIGGER public source_purges trg_source_purges_no_delete paperdesk
+3607; 2620 16982 TRIGGER public source_purges trg_source_purges_no_update paperdesk
+3587; 2606 16771 FK CONSTRAINT public ai_generations ai_generations_school_id_fkey paperdesk
+3588; 2606 16776 FK CONSTRAINT public ai_generations ai_generations_user_id_fkey paperdesk
+3573; 2606 16607 FK CONSTRAINT public audit_log audit_log_actor_user_id_fkey paperdesk
+3574; 2606 16602 FK CONSTRAINT public audit_log audit_log_school_id_fkey paperdesk
+3595; 2606 16902 FK CONSTRAINT public duplicate_decisions duplicate_decisions_actor_user_id_fkey paperdesk
+3596; 2606 16897 FK CONSTRAINT public duplicate_decisions duplicate_decisions_question_high_id_fkey paperdesk
+3597; 2606 16892 FK CONSTRAINT public duplicate_decisions duplicate_decisions_question_low_id_fkey paperdesk
+3598; 2606 16887 FK CONSTRAINT public duplicate_decisions duplicate_decisions_school_id_fkey paperdesk
+3559; 2606 16619 FK CONSTRAINT public board_patterns fk_board_patterns_school_id paperdesk
+3567; 2606 16809 FK CONSTRAINT public paper_questions fk_paper_questions_purge_id paperdesk
+3562; 2606 16750 FK CONSTRAINT public papers fk_papers_base_paper paperdesk
+3553; 2606 16782 FK CONSTRAINT public questions fk_questions_ai_generation paperdesk
+3554; 2606 16675 FK CONSTRAINT public questions fk_questions_created_by_users paperdesk
+3555; 2606 16680 FK CONSTRAINT public questions fk_questions_derived_from paperdesk
+3556; 2606 16804 FK CONSTRAINT public questions fk_questions_purged_by paperdesk
+3557; 2606 16614 FK CONSTRAINT public questions fk_questions_school_id paperdesk
+3570; 2606 16585 FK CONSTRAINT public invitations invitations_accepted_user_id_fkey paperdesk
+3571; 2606 16580 FK CONSTRAINT public invitations invitations_invited_by_fkey paperdesk
+3572; 2606 16575 FK CONSTRAINT public invitations invitations_school_id_fkey paperdesk
+3568; 2606 16552 FK CONSTRAINT public paper_questions paper_questions_paper_section_id_fkey paperdesk
+3569; 2606 16557 FK CONSTRAINT public paper_questions paper_questions_question_id_fkey paperdesk
+3593; 2606 16871 FK CONSTRAINT public paper_revisions paper_revisions_actor_user_id_fkey paperdesk
+3594; 2606 16866 FK CONSTRAINT public paper_revisions paper_revisions_paper_id_fkey paperdesk
+3566; 2606 16537 FK CONSTRAINT public paper_sections paper_sections_paper_id_fkey paperdesk
+3563; 2606 16522 FK CONSTRAINT public papers papers_pattern_id_fkey paperdesk
+3564; 2606 16512 FK CONSTRAINT public papers papers_school_id_fkey paperdesk
+3565; 2606 16517 FK CONSTRAINT public papers papers_teacher_id_fkey paperdesk
+3561; 2606 16495 FK CONSTRAINT public pattern_baskets pattern_baskets_pattern_section_id_fkey paperdesk
+3560; 2606 16478 FK CONSTRAINT public pattern_sections pattern_sections_pattern_id_fkey paperdesk
+3583; 2606 16737 FK CONSTRAINT public question_flags question_flags_flagged_by_user_id_fkey paperdesk
+3584; 2606 16727 FK CONSTRAINT public question_flags question_flags_question_id_fkey paperdesk
+3585; 2606 16742 FK CONSTRAINT public question_flags question_flags_resolved_by_user_id_fkey paperdesk
+3586; 2606 16732 FK CONSTRAINT public question_flags question_flags_school_id_fkey paperdesk
+3558; 2606 16446 FK CONSTRAINT public question_options question_options_question_id_fkey paperdesk
+3581; 2606 16707 FK CONSTRAINT public question_slos question_slos_question_id_fkey paperdesk
+3582; 2606 16712 FK CONSTRAINT public question_slos question_slos_slo_id_fkey paperdesk
+3599; 2606 16938 FK CONSTRAINT public slo_certifications slo_certifications_certified_by_user_id_fkey paperdesk
+3600; 2606 16928 FK CONSTRAINT public slo_certifications slo_certifications_question_id_fkey paperdesk
+3601; 2606 16943 FK CONSTRAINT public slo_certifications slo_certifications_revoked_by_user_id_fkey paperdesk
+3602; 2606 16923 FK CONSTRAINT public slo_certifications slo_certifications_school_id_fkey paperdesk
+3603; 2606 16933 FK CONSTRAINT public slo_certifications slo_certifications_slo_id_fkey paperdesk
+3589; 2606 16848 FK CONSTRAINT public slo_tag_proposals slo_tag_proposals_decided_by_fkey paperdesk
+3590; 2606 16843 FK CONSTRAINT public slo_tag_proposals slo_tag_proposals_final_slo_id_fkey paperdesk
+3591; 2606 16838 FK CONSTRAINT public slo_tag_proposals slo_tag_proposals_proposed_slo_id_fkey paperdesk
+3592; 2606 16833 FK CONSTRAINT public slo_tag_proposals slo_tag_proposals_question_id_fkey paperdesk
+3552; 2606 16411 FK CONSTRAINT public users teachers_school_id_fkey paperdesk
+3575; 2606 16632 FK CONSTRAINT public tier_b_consents tier_b_consents_school_id_fkey paperdesk
+3576; 2606 16637 FK CONSTRAINT public tier_b_consents tier_b_consents_user_id_fkey paperdesk
+3577; 2606 16665 FK CONSTRAINT public tier_b_usage tier_b_usage_paper_id_fkey paperdesk
+3578; 2606 16660 FK CONSTRAINT public tier_b_usage tier_b_usage_question_id_fkey paperdesk
+3579; 2606 16650 FK CONSTRAINT public tier_b_usage tier_b_usage_school_id_fkey paperdesk
+3580; 2606 16655 FK CONSTRAINT public tier_b_usage tier_b_usage_user_id_fkey paperdesk
